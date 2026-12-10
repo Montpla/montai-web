@@ -115,50 +115,60 @@ Ya ha pasado que un artículo quedara commiteado pero sin subir y nadie se enter
 
 ## 3. Reglas de diseño (no negociables)
 
-La home usa **glassmorphism**: paneles translúcidos con `backdrop-filter`, sobre tres luces
-ambientales que derivan lentamente. Fondo `#06070C` (negro con matiz azul, para que el oro lea
-cálido). Marca: **oro `#C9A84C`** sobre negro, tipografía **Inter**.
+Rediseño de diciembre de 2026: se dejó el cristal oscuro (glassmorphism) por una estética **clara y
+editorial**, más cercana para el público real (dueños de clínicas, peluquerías, asesorías).
+
+- **Papel cálido** `#F4EFE6` + **tinta** `#1A1915`. Una o dos **franjas de noche** `#13151B`
+  (sección «Pruébalo» y cierre) que recuerdan que el producto trabaja de noche.
+- Tipografía: **Fraunces** (titulares, cursiva para el acento) + **Onest** (texto). Google Fonts.
+- Oro: `#8A6612` para **texto** sobre papel (4,6:1) y `#C9A84C` (oro de marca) **solo** como
+  decoración o sobre fondo oscuro. El oro de marca sobre papel NO pasa contraste.
+- Logo en texto («Mont*AI*»), sin imagen: pesa 0 KB y se lee nítido a cualquier tamaño.
 
 Tres decisiones deliberadas. **No las "simplifiques":**
 
-1. **El botón de WhatsApp es SÓLIDO, nunca de cristal.** Es el único elemento opaco de la página,
-   a propósito. La translucidez baja el contraste y ese botón es el que convierte.
-2. **El desenfoque baja de 20px a 12px por debajo de 700px de ancho.** `backdrop-filter` es caro
-   para la GPU; sin esto el scroll se entrecorta en móviles modestos.
-3. **Hay un bloque `@supports not (backdrop-filter)`** que opaca todos los paneles. Sin él, en un
-   navegador sin soporte el texto queda flotando sobre las luces, ilegible.
+1. **El botón de WhatsApp es SÓLIDO y es el único verde de la página.** Es el que convierte.
+2. **La demo del teléfono es una conversación de ejemplo con negocios ficticios**, y lo dice debajo.
+   El agente real se prueba por WhatsApp. No la presentes como «el agente real»: no lo es.
+3. **Las animaciones de aparición solo se activan si hay JS** (`html.js`, lo añade un script en el
+   `<head>`). Sin JS todo el contenido es visible.
 
-### ⚠️ Contraste: la trampa del cristal
+### Contraste
 
-El cristal **aclara el fondo efectivo** y rompe la accesibilidad sin que se note. Ya se publicó
-un fallo así: el gris `--tx3` daba **3,97** sobre las tarjetas (el mínimo WCAG AA es **4,5**).
-
-Ahora `--tx3: #8a8a95` → **5,43**. Si cambias colores:
-
-- Mide contra el fondo **compuesto** (≈ `rgb(18,19,24)` detrás de una tarjeta de cristal),
-  **nunca contra `#000`**.
-- Verifica antes de publicar. Objetivo: ≥4,5 en texto normal, ≥3,0 en texto grande.
+Objetivo ≥4,5 en texto normal, ≥3,0 en texto grande. Valores medidos: `--ink3 #5F5A50` sobre papel
+5,98 · `--gold #8A6612` sobre papel 4,60 · gris de noche `#B9B4AA` sobre `#13151B` 8,84.
+Si cambias colores, vuelve a medir antes de publicar.
 
 ### Rendimiento
 
-La home pesa **~38 KB**. Antes pesaba 2,3 MB (una imagen de héroe de 1,4 MB + Tailwind por CDN
-compilando CSS en el navegador). **No vuelvas a meter Tailwind por CDN ni imágenes pesadas.**
+La home pesa ~68 KB de HTML (gran parte es JSON-LD), sin imágenes. Antes llegó a pesar 2,3 MB
+(imagen de héroe + Tailwind por CDN). **No vuelvas a meter Tailwind por CDN ni imágenes pesadas.**
+El teléfono de la demo y el QR son HTML/SVG en línea, no imágenes.
 
-- El "mockup" de conversación de WhatsApp del héroe es **CSS puro**, no una imagen. Mantenlo así.
-- Las imágenes de Cloudinary aceptan transformaciones: `f_auto,q_auto,h_120` bajó el logo de
-  145 KB a 6 KB. Úsalo siempre en URLs de Cloudinary.
+### Piezas interactivas de la home
 
----
+- **Reloj**: muestra la hora real de España (`Europe/Madrid`) y adapta el texto («mañana», «el lunes»…).
+- **Demo por sector**: pestañas Clínica / Peluquería / Asesoría / Restaurante; guiones en el objeto
+  `S` del script final. Las horas de los mensajes salen de la hora actual: nunca quedan desfasadas.
+- **Calculadora** `#calculadora`: consultas/semana × 4,3 × proporción que se va × valor medio.
+  El botón abre WhatsApp **con los números escritos**: llega un lead ya cualificado.
+- **Preguntas de prueba**: cada tarjeta de `#probar` abre WhatsApp con su pregunta ya escrita.
+- **QR** (solo escritorio) para escribir desde el móvil. Generado con `segno`; si cambia el número,
+  regenéralo.
 
 ## 4. Reglas de contenido (no negociables)
 
-**Canal de contacto: WhatsApp.** Todo CTA lleva exactamente este enlace:
+**Canal de contacto: WhatsApp** (y el email como alternativa para quien no quiera escribir por
+WhatsApp). Los CTA genéricos (menú, botón flotante, cierre) llevan este enlace:
 
 ```
 https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio
 ```
 
-- El icono es el símbolo SVG `#wa-icon`; el botón flotante usa la clase `wa-float`.
+- Los CTA específicos (pruebas de `#probar`, calculadora, diagnóstico, «mi sector no está») llevan
+  **su propio texto precargado** a propósito: así se sabe desde dónde escribe cada persona, igual
+  que en las páginas de sector. No los unifiques.
+- El icono es el símbolo SVG `#wa-icon`; el botón flotante usa la clase `wa-float` (home) o `float` (sectores).
 - **Nunca** introduzcas enlaces `t.me` ni clases `tg-icon` / `tg-float`. La web usó Telegram hasta
   julio de 2026 y quedan referencias en documentación antigua: ignóralas.
 - Matiz: en el **texto** de un artículo sí se puede mencionar Telegram como tema (el bot también lo

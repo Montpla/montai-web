@@ -53,7 +53,7 @@ SECTORES = [
      "Respuesta en segundos, también a las 23:00"),
   ],
   "servicios": [
-    ("📅","Da cita y la confirma","Ofrece los huecos que tengas libres, reserva y confirma al momento. Se sincroniza con vuestra agenda para no pisar ninguna cita."),
+    ("📅","Da cita y la confirma","Ofrece los huecos que tengas libres, reserva y confirma al momento. Se sincroniza con tu agenda para no pisar ninguna cita."),
     ("🔔","Recuerda la cita el día antes","El recordatorio automático es lo que más reduce las ausencias. Sin que nadie tenga que llamar uno por uno."),
     ("💬","Resuelve las dudas de siempre","Horarios, si trabajáis con su seguro, qué incluye una primera visita, dónde aparcar. Con la información real de tu clínica."),
     ("🧑‍⚕️","Sabe cuándo pasar la conversación","Ante una urgencia o una consulta clínica, deriva a una persona del equipo con el contexto ya resumido. No improvisa diagnósticos."),
@@ -64,12 +64,12 @@ SECTORES = [
     ("¿Puede dar consejos médicos por su cuenta?",
      "No, y está configurado explícitamente para no hacerlo. Gestiona agenda e información práctica. Cualquier cosa clínica la deriva a un profesional."),
     ("¿Se conecta con el software que ya usamos?",
-     "Se conecta con Google Calendar y con la mayoría de sistemas que tengan API. En el diagnóstico gratuito miramos el vuestro en concreto y te decimos si encaja."),
+     "Se conecta con Google Calendar y con la mayoría de sistemas que tengan API. En el diagnóstico gratuito miramos el tuyo en concreto y te decimos si encaja."),
     ("¿Qué pasa con los datos de los pacientes?",
      "Se tratan conforme al RGPD, con finalidad clara y borrado a petición. No se comparten ni se venden. Puedes leer el detalle en nuestra <a href=\"/privacidad.html\" style=\"color:var(--gold);text-decoration:underline\">política de privacidad</a>."),
   ],
   "cierre": "Menos huecos vacíos en tu agenda",
-  "cierresub": "En 30 minutos miramos cómo lleváis hoy las citas y te decimos si automatizarlo compensa en vuestro caso. Si no lo vemos claro, te lo diremos.",
+  "cierresub": "En 30 minutos miramos cómo llevas hoy las citas y te decimos si automatizarlo compensa en tu caso. Si no lo vemos claro, te lo diremos.",
  },
  {
   "slug": "ia-para-peluquerias-y-estetica",
@@ -243,15 +243,13 @@ def pagina(s):
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/montai.css" />
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
 <body>
 
-<div class="orbs" aria-hidden="true"><span class="orb a"></span><span class="orb b"></span><span class="orb c"></span></div>
-<div class="veil" aria-hidden="true"></div>
 {WA_ICON}
 
 <a class="float" href="{cta}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
@@ -259,11 +257,12 @@ def pagina(s):
 
 <nav>
   <div class="nav-in">
-    <a href="/" aria-label="MontAI, ir al inicio"><img class="logo" src="{LOGO}" alt="MontAI" width="150" height="52" /></a>
+    <a class="logo" href="/" aria-label="MontAI, ir al inicio">Mont<b>AI</b></a>
     <div class="nav-links">
-      <a href="/#servicios">Qué hacemos</a>
+      <a href="/#probar">Pruébalo</a>
+      <a href="/#calculadora">Calculadora</a>
+      <a href="/#sectores">Sectores</a>
       <a href="/#proceso">Cómo trabajamos</a>
-      <a href="/#mentoria">Mentoría</a>
       <a href="/#precio">Precio</a>
       <a href="/blog/">Blog</a>
     </div>
@@ -287,7 +286,7 @@ def pagina(s):
           <svg width="21" height="21" fill="#04240f"><use href="#wa-icon"/></svg> Probar el agente ahora</a>
         <a class="btn btn-gh btn-full" href="#como">Ver cómo funciona →</a>
       </div>
-      <p class="micro">No es una demo grabada: es <b>nuestro agente real</b>. Pregúntale lo que quieras.</p>
+      <p class="micro">La conversación es un ejemplo. El botón verde te lleva a <b>nuestro agente real</b>: pregúntale lo que quieras.</p>
     </div>
     <div class="phone" role="img" aria-label="Ejemplo de conversación con el agente de MontAI">
       <div class="ph-top"><div class="ph-av">M</div>
@@ -333,11 +332,11 @@ def pagina(s):
         <p>30 minutos. Miramos cómo trabajáis hoy y qué se puede quitar de en medio. Si no compensa, te lo decimos.</p>
         <span class="when">Día 1 · Gratis</span></div>
       <div class="step rv"><h3>Lo montamos y lo entrenamos</h3>
-        <p>Configuramos el asistente con vuestra información real: servicios, horarios, precios y tono. Lo conectamos a vuestras herramientas.</p>
-        <span class="when">Días 2-14</span></div>
+        <p>Configuramos el asistente con tu información real: servicios, horarios, precios y tono. Lo conectamos a tus herramientas.</p>
+        <span class="when">7–14 días hábiles</span></div>
       <div class="step rv"><h3>Funciona y lo afinamos</h3>
         <p>Empieza a atender de verdad. Revisamos conversaciones reales y lo ajustamos, con soporte y revisiones mensuales.</p>
-        <span class="when">Desde el día 15</span></div>
+        <span class="when">Después del arranque</span></div>
     </div>
   </div>
 </section>
@@ -380,7 +379,7 @@ def pagina(s):
 
 <section class="final">
   <div class="wrap">
-    <span class="badge"><span class="dot"></span> Respuesta en menos de 2 horas</span>
+    <span class="badge"><span class="dot"></span> Sin formularios · sin compromiso</span>
     <h2>{s['cierre']}</h2>
     <p class="lead" style="margin:16px auto 30px">{s['cierresub']}</p>
     <a class="btn btn-wa btn-full" href="{cta}" target="_blank" rel="noopener">
@@ -391,7 +390,7 @@ def pagina(s):
 
 <footer>
   <div class="wrap f-in">
-    <a href="/"><img src="{LOGO}" alt="MontAI" style="height:34px;opacity:.75" width="98" height="34"/></a>
+    <a class="logo" href="/" style="color:#F2EEE6">Mont<b>AI</b></a>
     <p>© 2026 MontAI · Automatización con IA para negocios en España</p>
     <p><a href="/blog/">Blog</a> · <a href="/#sobre-nosotros">Sobre nosotros</a> · <a href="/#contacto">Contacto</a> · <a href="/privacidad.html#aviso-legal">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></p>
   </div>
