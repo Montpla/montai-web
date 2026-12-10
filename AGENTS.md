@@ -16,7 +16,8 @@ tipos de trabajo, y la web debe presentarlos todos (no solo WhatsApp):
 
 1. **Agentes de IA** — el servicio estrella: un agente que atiende WhatsApp, resuelve dudas y agenda
    citas solo. Es el único que se puede probar en vivo, por eso protagoniza la historia de la portada.
-2. **Desarrollo a medida** con IA: apps, webs y herramientas internas.
+2. **Desarrollo a medida** con IA: automatizaciones (n8n, Make…), apps, webs y herramientas internas.
+   La automatización va aquí dentro, no como servicio aparte.
 3. **Consultoría y estrategia**: diagnóstico y plan de qué hacer con IA.
 4. **Formación y mentoría**.
 
