@@ -13,7 +13,7 @@ Datos clave:
 
 ## Páginas principales
 
-- [Inicio](https://www.montai.es/): qué hace MontAI, cómo probar el agente, proceso, precio y preguntas frecuentes
+- [Inicio](https://www.montai.es/): qué hace MontAI, cómo probar el agente, calculadora de lo que cuesta no contestar a tiempo, proceso, precio y preguntas frecuentes
 - [Sobre MontAI y contacto](https://www.montai.es/#sobre-nosotros): quiénes somos y cómo contactar
 - [Blog](https://www.montai.es/blog/): guías prácticas sobre automatización con IA para negocios
 
