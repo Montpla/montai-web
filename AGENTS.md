@@ -37,12 +37,12 @@ Detalles de acceso, IDs y nombres de credenciales: **`_INFRA-PRIVADO.md`** (loca
 index.html          Home. CSS propio embebido en <style>. NO usa Tailwind.
 privacidad.html     Política de privacidad (RGPD)
 sectores/*.html     Páginas por sector. GENERADAS, no se editan a mano (ver §2.1)
-css/montai.css      Estilos compartidos, usados por sectores/. La home los lleva
+css/montai.css      Estilos compartidos, usados por sectores/, blog/ y privacidad. La home los lleva
                     en línea a propósito: es la página de entrada.
 _generar-sectores.py  Generador de sectores/. Los textos viven aquí.
 blog/index.html     Índice del blog
 blog/*.html         Artículos (misma plantilla, ver §5)
-blog/style.css      Estilos compartidos del blog
+blog/style.css      Lo propio del blog; se carga DESPUÉS de css/montai.css
 sitemap.xml         Hay que añadir cada artículo nuevo a mano
 robots.txt
 llms.txt            Resumen del sitio para asistentes de IA (AI SEO). Ver §2.2
@@ -92,7 +92,7 @@ Se añadió en noviembre de 2026 a raíz de una auditoría SEO (77/100). Mantenl
 ### 2.3. Cabeceras de seguridad (`vercel.json`)
 
 La CSP lista los únicos orígenes externos permitidos: Cloudinary y base44 (imágenes), Google Fonts
-y `cdn.tailwindcss.com` (blog y privacidad). **Si una página nueva carga algo de otro dominio, hay
+y `cdn.tailwindcss.com` (ya no lo usa ninguna página; se puede quitar). **Si una página nueva carga algo de otro dominio, hay
 que añadirlo a la CSP o el navegador lo bloqueará en silencio.** Después de publicar, abre la página
 y mira la consola: un error "Content Security Policy" significa que falta un origen.
 
@@ -198,10 +198,16 @@ Se publica **1 artículo por semana** sin intervención humana.
 
 - **Banco de temas:** `_blog-topics.md` (en `.gitignore`, NO se sube). Formato:
   `[ ] slug | Título | palabra clave`. La rutina coge el primer `[ ]`, escribe y lo marca `[x]`.
-- **Plantilla:** copia `blog/seguimiento-leads-automatico-ia.html` y adapta solo meta, JSON-LD,
-  breadcrumb, `<h1>` y el cuerpo de `<div class="prose">`.
-- **Al publicar hay que tocar 4 ficheros:** el artículo nuevo, `blog/index.html` (añadir tarjeta al
-  grid), `sitemap.xml` (añadir `<url>`) y `llms.txt` (añadir una línea en "Guías del blog").
+- **Plantilla:** copia `blog/seguimiento-leads-automatico-ia.html` (estilo nocturno, sin Tailwind) y
+  adapta solo: meta y JSON-LD del `<head>`, la categoría de `.crumbs`, el `<h1>` (la parte final en
+  `<span class="grad">`), la fecha y los minutos de `.post-meta`, el cuerpo de `<div class="prose">`,
+  el texto del bloque `.post-cta` y las dos filas de «Sigue leyendo».
+  Dentro de `.prose` usa solo `p`, `h2`, `h3`, `ul/ol`, `strong`, `blockquote`, `table` y
+  `<div class="callout"><strong class="hl">Título:</strong> texto</div>`. **No uses clases de Tailwind.**
+- **Al publicar hay que tocar 4 ficheros:** el artículo nuevo, `blog/index.html` (copiar un `<li>` de
+  `<ol class="post-list">` y ponerlo **el primero**: el más reciente va arriba y se ve más grande;
+  sube también el número de «N guías»), `sitemap.xml` (añadir `<url>`) y `llms.txt` (añadir una
+  línea en "Guías del blog").
 - **Cada artículo debe llevar los dos scripts de analítica** en el `<head>` (ver §6). Si faltan,
   ese artículo no se mide.
 

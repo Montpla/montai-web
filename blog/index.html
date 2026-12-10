@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
@@ -9,15 +10,13 @@
   <meta name="keywords" content="blog automatización IA, inteligencia artificial para negocios, chatbot inteligente, automatizar atención al cliente, agendar citas automático, seguimiento de leads" />
   <meta name="author" content="MontAI" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0d0a00" />
+  <meta name="theme-color" content="#070809" />
   <link rel="canonical" href="https://www.montai.es/blog/" />
 
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.montai.es/blog/" />
   <meta property="og:title" content="Blog de Automatización con IA para Negocios | MontAI" />
@@ -25,8 +24,6 @@
   <meta property="og:image" content="https://www.montai.es/og-image.png" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content="MontAI" />
-
-  <!-- Breadcrumb Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,279 +35,178 @@
   }
   </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/blog/style.css" />
-  <script defer src="/_vercel/insights/script.js"></script>
-  <script defer src="/_vercel/speed-insights/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/montai.css" />
+<link rel="stylesheet" href="/blog/style.css" />
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
-<body class="bg-black text-white">
+<body>
 
-<svg style="display:none">
-    <symbol id="wa-icon" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-  </symbol>
-</svg>
+<svg style="display:none"><symbol id="wa-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
 
-<!-- Floating WhatsApp -->
-<a href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" class="wa-float">
-  <div class="btn-gold glow-gold rounded-full p-3.5 flex items-center justify-center w-14 h-14">
-    <svg class="w-7 h-7 text-black"><use href="#wa-icon"/></svg>
-  </div>
-</a>
+<a class="float" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20del%20blog%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg><use href="#wa-icon"/></svg></a>
 
-<!-- Navbar -->
-<nav class="navbar-glass fixed top-0 left-0 right-0 z-50">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-6">
-    <a href="/"><img src="https://res.cloudinary.com/djuqqnrjw/image/upload/v1782304072/WhatsApp_Image_2026-06-24_at_14.25.05_urryde.jpg" alt="MontAI" class="h-20 sm:h-28 w-auto object-contain flex-shrink-0" /></a>
-    <div class="hidden md:flex items-center gap-6">
-      <a href="/#servicios" class="text-white/60 hover:text-white text-sm font-medium transition-colors">Servicios</a>
-      <a href="/#proceso" class="text-white/60 hover:text-white text-sm font-medium transition-colors">Cómo funciona</a>
-      <a href="/blog/" style="color:#C9A84C;" class="text-sm font-medium">Blog</a>
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="/" aria-label="MontAI, ir al inicio">Mont<b>AI</b></a>
+    <div class="nav-links">
+      <a href="/#historia">Cómo funciona</a>
+      <a href="/#probar">Pruébalo</a>
+      <a href="/#calculadora">Calculadora</a>
+      <a href="/#sectores">Sectores</a>
+      <a href="/#proceso">Cómo trabajamos</a>
+      <a href="/#precio">Precio</a>
+      <a href="/blog/" aria-current="page" style="color:var(--gold)">Blog</a>
     </div>
-    <a href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" class="flex items-center gap-2 btn-gold text-black text-xs sm:text-sm font-bold px-3 sm:px-5 py-2 sm:py-2.5 rounded-xl glow-gold flex-shrink-0">
-      <svg class="w-4 h-4 text-black"><use href="#wa-icon"/></svg>
-      <span>Hablar ahora</span>
-    </a>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20del%20blog%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener">
+      <svg width="15" height="15" fill="#04240f"><use href="#wa-icon"/></svg> Escribir al agente</a>
   </div>
 </nav>
 
-<!-- Header -->
-<section class="hero-bg pt-32 sm:pt-40 pb-12 px-4 sm:px-6">
-  <div class="max-w-4xl mx-auto text-center">
-    <div class="inline-flex items-center gap-2 badge-gold rounded-full px-4 py-2 mb-6">
-      <span class="w-2 h-2 rounded-full inline-block" style="background:#C9A84C;"></span>
-      <span class="text-xs sm:text-sm font-medium" style="color:#C9A84C;">Recursos MontAI</span>
-    </div>
-    <h1 class="font-black text-3xl sm:text-5xl leading-tight mb-5">
-      Automatiza tu negocio con <span class="gradient-text">Inteligencia Artificial</span>
-    </h1>
-    <p class="text-gray-400 text-base sm:text-xl max-w-2xl mx-auto leading-relaxed">
-      Guías prácticas para vender más, atender mejor y trabajar menos. Sin tecnicismos, con ejemplos reales.
-    </p>
+<main>
+<header class="blog-hero">
+  <div class="wrap">
+    <p class="eyebrow">Blog · Guías prácticas</p>
+    <h1>Automatiza tu negocio <span class="grad">con inteligencia artificial</span></h1>
+    <p class="lead">Guías para atender mejor, vender más y trabajar menos. Sin tecnicismos y pensadas para negocios de una a diez personas.</p>
+    <p class="blog-count">21 guías · una nueva cada semana</p>
+  </div>
+</header>
+
+<section class="posts" aria-label="Artículos">
+  <div class="wrap">
+    <ol class="post-list">
+<!-- ARTÍCULOS: el más reciente, el primero. Para publicar uno nuevo, copia un <li> y ponlo aquí arriba. -->
+    <li><a class="post-row" href="/blog/atencion-cliente-multicanal-ia.html">
+      <span class="pr-meta"><b>Atención al cliente</b>8 dic 2026</span>
+      <span><h2>Atención al cliente multicanal con IA</h2><span class="pr-d">WhatsApp, web, email y redes en un solo sistema: cómo usar la IA para responder al instante en todos tus canales sin perder ni un mensaje.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/mantener-tono-humano-con-ia.html">
+      <span class="pr-meta"><b>Atención al cliente</b>1 dic 2026</span>
+      <span><h2>Cómo mantener el tono humano usando IA en tu negocio</h2><span class="pr-d">Siete claves para que tu chatbot de IA suene cercano y natural: voz de marca, empatía, transparencia y un buen traspaso a persona.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/automatizacion-asesorias-despachos.html">
+      <span class="pr-meta"><b>Asesorías y despachos</b>17 nov 2026</span>
+      <span><h2>Automatización con IA para asesorías y despachos</h2><span class="pr-d">Consultas repetidas, documentación que no llega y citas por teléfono: qué puede automatizar la IA en tu despacho y cómo empezar sin perder el trato cercano.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/ia-restaurantes-reservas-pedidos.html">
+      <span class="pr-meta"><b>Hostelería</b>10 nov 2026</span>
+      <span><h2>IA para restaurantes: reservas y pedidos automáticos</h2><span class="pr-d">Un asistente que atiende reservas y pedidos por WhatsApp mientras tu equipo está en pleno servicio. Cómo funciona y por dónde empezar.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/errores-al-automatizar-negocio.html">
+      <span class="pr-meta"><b>Estrategia</b>3 nov 2026</span>
+      <span><h2>Errores comunes al automatizar un negocio (y cómo evitarlos)</h2><span class="pr-d">Automatizar un proceso caótico, querer hacerlo todo a la vez u olvidarse del cliente. Los fallos más habituales y cómo esquivarlos desde el primer día.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/integrar-ia-con-tu-crm.html">
+      <span class="pr-meta"><b>Integración de sistemas</b>27 oct 2026</span>
+      <span><h2>Cómo integrar la IA con tu CRM: guía práctica</h2><span class="pr-d">Conecta tu agente de IA con el CRM para que las fichas se rellenen solas y ninguna oportunidad se quede olvidada. Paso a paso y sin tecnicismos.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/cualificar-leads-automaticamente-ia.html">
+      <span class="pr-meta"><b>Leads y ventas</b>20 oct 2026</span>
+      <span><h2>Cómo cualificar leads automáticamente con IA</h2><span class="pr-d">Un asistente que pregunta lo justo, puntúa a cada contacto y te pasa solo los que están listos para comprar. Así se hace sin complicarte.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/captar-leads-redes-sociales-automatico.html">
+      <span class="pr-meta"><b>Leads y ventas</b>13 oct 2026</span>
+      <span><h2>Cómo captar leads desde redes sociales de forma automática</h2><span class="pr-d">Comentarios, mensajes directos y anuncios que se convierten solos en contactos con nombre y necesidad. Así se monta, paso a paso.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/ia-clinicas-dentales-agenda.html">
+      <span class="pr-meta"><b>Casos por sector</b>6 oct 2026</span>
+      <span><h2>IA para clínicas dentales: agenda y pacientes</h2><span class="pr-d">Citas por WhatsApp 24/7, menos ausencias, revisiones que no se olvidan y presupuestos con seguimiento. Así ayuda la IA a tu clínica.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/ia-peluquerias-centros-estetica.html">
+      <span class="pr-meta"><b>Casos por sector</b>29 sep 2026</span>
+      <span><h2>IA para peluquerías y centros de estética: casos de uso</h2><span class="pr-d">Citas por WhatsApp 24/7, recordatorios, huecos que se rellenan solos y clientas que vuelven. Así trabaja la IA en tu salón.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/calcular-roi-automatizacion-ia.html">
+      <span class="pr-meta"><b>ROI y rentabilidad</b>19 sep 2026</span>
+      <span><h2>Cómo calcular el ROI de automatizar tu negocio con IA</h2><span class="pr-d">La fórmula, los costes reales y los ahorros que debes sumar para saber si automatizar tu negocio compensa de verdad.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/chatbot-vs-persona-cuando-usar.html">
+      <span class="pr-meta"><b>Estrategia IA</b>7 sep 2026</span>
+      <span><h2>Chatbot o persona: cuándo usar cada uno en tu negocio</h2><span class="pr-d">No es elegir entre IA o humanos, es saber qué tarea le toca a cada uno. Te explicamos dónde trazar la línea sin perder cercanía.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/reducir-ausencias-citas-recordatorios.html">
+      <span class="pr-meta"><b>Agendamiento</b>31 ago 2026</span>
+      <span><h2>Reducir ausencias en citas con recordatorios automáticos</h2><span class="pr-d">Cada cita a la que no acuden es tiempo y dinero perdidos. Descubre cómo los recordatorios automáticos con IA mantienen tu agenda llena.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/recuperar-clientes-perdidos-ia.html">
+      <span class="pr-meta"><b>Retención de clientes</b>19 ago 2026</span>
+      <span><h2>Cómo recuperar clientes perdidos con automatización e IA</h2><span class="pr-d">Un cliente inactivo no está perdido, está dormido. Descubre cómo detectarlo y reactivarlo con IA sin perseguir a nadie a mano.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/reducir-tiempo-respuesta-clientes-ia.html">
+      <span class="pr-meta"><b>Atención al cliente</b>22 jul 2026</span>
+      <span><h2>Cómo reducir el tiempo de respuesta a clientes con IA</h2><span class="pr-d">Cada minuto de espera enfría una venta. Descubre cómo responder en segundos, a cualquier hora, sin ampliar el equipo.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/ia-para-pequenos-negocios-empezar.html">
+      <span class="pr-meta"><b>Primeros pasos</b>17 jul 2026</span>
+      <span><h2>IA para pequeños negocios: por dónde empezar</h2><span class="pr-d">Sin tecnicismos y sin comprar nada por si acaso: qué automatizar primero, qué evitar y cómo dar el primer paso con cabeza.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/que-es-un-agente-de-ia.html">
+      <span class="pr-meta"><b>Agentes de IA</b>15 jul 2026</span>
+      <span><h2>Qué es un agente de IA y cómo ayuda a tu empresa</h2><span class="pr-d">Un agente de IA no es un chatbot más. Te explicamos la diferencia y qué tareas puede quitarte de encima desde el primer día.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/automatizar-whatsapp-telegram-negocio.html">
+      <span class="pr-meta"><b>Mensajería y canales</b>14 jul 2026</span>
+      <span><h2>Cómo automatizar WhatsApp y Telegram para tu negocio</h2><span class="pr-d">Responde al instante, agenda citas y vende más automatizando tus canales de mensajería con IA, sin perder el trato cercano.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/automatizar-atencion-cliente-ia.html">
+      <span class="pr-meta"><b>Atención al cliente</b>8 jul 2026</span>
+      <span><h2>Cómo automatizar la atención al cliente con IA (24/7)</h2><span class="pr-d">Responde a cada cliente al instante, a cualquier hora, sin contratar más personal. Te explicamos cómo montarlo paso a paso.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/chatbot-agendar-citas-automatico.html">
+      <span class="pr-meta"><b>Agendamiento</b>8 jul 2026</span>
+      <span><h2>Chatbot para agendar citas automáticamente</h2><span class="pr-d">Deja que la IA llene tu agenda mientras duermes. Cómo funciona un agente que reserva citas solo y evita huecos vacíos.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a class="post-row" href="/blog/seguimiento-leads-automatico-ia.html">
+      <span class="pr-meta"><b>Leads y ventas</b>8 jul 2026</span>
+      <span><h2>Seguimiento automático de leads con IA</h2><span class="pr-d">El 80% de las ventas se pierden por falta de seguimiento. Automatízalo con IA y no dejes escapar ni un cliente potencial.</span></span>
+      <span class="pr-go" aria-hidden="true">→</span>
+    </a></li>
+    </ol>
   </div>
 </section>
 
-<div class="section-divider max-w-4xl mx-auto"></div>
-
-<!-- Artículos -->
-<section class="py-14 sm:py-20 px-4 sm:px-6">
-  <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-6">
-
-    <!-- Art 1 -->
-    <a href="/blog/automatizar-atencion-cliente-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">💬</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Atención al cliente</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo automatizar la atención al cliente con IA (24/7)</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Responde a cada cliente al instante, a cualquier hora, sin contratar más personal. Te explicamos cómo montarlo paso a paso.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 2 -->
-    <a href="/blog/chatbot-agendar-citas-automatico.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">📅</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Agendamiento</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Chatbot para agendar citas automáticamente</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Deja que la IA llene tu agenda mientras duermes. Cómo funciona un agente que reserva citas solo y evita huecos vacíos.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 3 -->
-    <a href="/blog/seguimiento-leads-automatico-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🎯</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Leads y ventas</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Seguimiento automático de leads con IA</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">El 80% de las ventas se pierden por falta de seguimiento. Automatízalo con IA y no dejes escapar ni un cliente potencial.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 4 -->
-    <a href="/blog/automatizar-whatsapp-telegram-negocio.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">📲</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Mensajería y canales</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo automatizar WhatsApp y Telegram para tu negocio</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Responde al instante, agenda citas y vende más automatizando tus canales de mensajería con IA, sin perder el trato cercano.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 5 -->
-    <a href="/blog/que-es-un-agente-de-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🤖</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Agentes de IA</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Qué es un agente de IA y cómo ayuda a tu empresa</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Un agente de IA no es un chatbot más. Te explicamos la diferencia y qué tareas puede quitarte de encima desde el primer día.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 6 -->
-    <a href="/blog/ia-para-pequenos-negocios-empezar.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🚀</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Primeros pasos</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">IA para pequeños negocios: por dónde empezar</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Sin tecnicismos y sin comprar nada por si acaso: qué automatizar primero, qué evitar y cómo dar el primer paso con cabeza.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 7 -->
-    <a href="/blog/reducir-tiempo-respuesta-clientes-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">⚡</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Atención al cliente</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo reducir el tiempo de respuesta a clientes con IA</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Cada minuto de espera enfría una venta. Descubre cómo responder en segundos, a cualquier hora, sin ampliar el equipo.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 8 -->
-    <a href="/blog/recuperar-clientes-perdidos-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🔄</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Retención de clientes</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo recuperar clientes perdidos con automatización e IA</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Un cliente inactivo no está perdido, está dormido. Descubre cómo detectarlo y reactivarlo con IA sin perseguir a nadie a mano.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 9 -->
-    <a href="/blog/reducir-ausencias-citas-recordatorios.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🔔</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Agendamiento</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Reducir ausencias en citas con recordatorios automáticos</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Cada cita a la que no acuden es tiempo y dinero perdidos. Descubre cómo los recordatorios automáticos con IA mantienen tu agenda llena.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 10 -->
-    <a href="/blog/chatbot-vs-persona-cuando-usar.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🧭</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Estrategia IA</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Chatbot o persona: cuándo usar cada uno en tu negocio</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">No es elegir entre IA o humanos, es saber qué tarea le toca a cada uno. Te explicamos dónde trazar la línea sin perder cercanía.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 11 -->
-    <a href="/blog/calcular-roi-automatizacion-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">📊</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">ROI y rentabilidad</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo calcular el ROI de automatizar tu negocio con IA</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">La fórmula, los costes reales y los ahorros que debes sumar para saber si automatizar tu negocio compensa de verdad.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 12 -->
-    <a href="/blog/ia-peluquerias-centros-estetica.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">💇</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Casos por sector</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">IA para peluquerías y centros de estética: casos de uso</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Citas por WhatsApp 24/7, recordatorios, huecos que se rellenan solos y clientas que vuelven. Así trabaja la IA en tu salón.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 13 -->
-    <a href="/blog/ia-clinicas-dentales-agenda.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🦷</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Casos por sector</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">IA para clínicas dentales: agenda y pacientes</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Citas por WhatsApp 24/7, menos ausencias, revisiones que no se olvidan y presupuestos con seguimiento. Así ayuda la IA a tu clínica.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 14 -->
-    <a href="/blog/captar-leads-redes-sociales-automatico.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🧲</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Leads y ventas</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo captar leads desde redes sociales de forma automática</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Comentarios, mensajes directos y anuncios que se convierten solos en contactos con nombre y necesidad. Así se monta, paso a paso.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 15 -->
-    <a href="/blog/cualificar-leads-automaticamente-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🎯</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Leads y ventas</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo cualificar leads automáticamente con IA</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Un asistente que pregunta lo justo, puntúa a cada contacto y te pasa solo los que están listos para comprar. Así se hace sin complicarte.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 16 -->
-    <a href="/blog/integrar-ia-con-tu-crm.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🔗</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Integración de sistemas</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo integrar la IA con tu CRM: guía práctica</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Conecta tu agente de IA con el CRM para que las fichas se rellenen solas y ninguna oportunidad se quede olvidada. Paso a paso y sin tecnicismos.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 17 -->
-    <a href="/blog/errores-al-automatizar-negocio.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">⚠️</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Estrategia</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Errores comunes al automatizar un negocio (y cómo evitarlos)</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Automatizar un proceso caótico, querer hacerlo todo a la vez u olvidarse del cliente. Los fallos más habituales y cómo esquivarlos desde el primer día.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 18 -->
-    <a href="/blog/ia-restaurantes-reservas-pedidos.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🍽️</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Hostelería</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">IA para restaurantes: reservas y pedidos automáticos</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Un asistente que atiende reservas y pedidos por WhatsApp mientras tu equipo está en pleno servicio. Cómo funciona y por dónde empezar.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 19 -->
-    <a href="/blog/automatizacion-asesorias-despachos.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">📁</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Asesorías y despachos</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Automatización con IA para asesorías y despachos</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Consultas repetidas, documentación que no llega y citas por teléfono: qué puede automatizar la IA en tu despacho y cómo empezar sin perder el trato cercano.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 20 -->
-    <a href="/blog/mantener-tono-humano-con-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">🤝</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Atención al cliente</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Cómo mantener el tono humano usando IA en tu negocio</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">Siete claves para que tu chatbot de IA suene cercano y natural: voz de marca, empatía, transparencia y un buen traspaso a persona.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
-    <!-- Art 21 -->
-    <a href="/blog/atencion-cliente-multicanal-ia.html" class="card-hover rounded-2xl p-6 bg-black flex flex-col">
-      <div class="w-12 h-12 gold-icon-bg rounded-xl flex items-center justify-center text-2xl mb-4">📲</div>
-      <span class="text-xs font-semibold mb-2" style="color:#C9A84C;">Atención al cliente</span>
-      <h2 class="text-lg font-bold mb-3 leading-snug">Atención al cliente multicanal con IA</h2>
-      <p class="text-gray-400 text-sm leading-relaxed flex-1">WhatsApp, web, email y redes en un solo sistema: cómo usar la IA para responder al instante en todos tus canales sin perder ni un mensaje.</p>
-      <span class="mt-4 text-sm font-medium inline-flex items-center gap-1" style="color:#C9A84C;">Leer guía →</span>
-    </a>
-
+<section class="final">
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span> Sin formularios · sin compromiso</span>
+    <h2>¿Quieres esto <span class="grad">en tu negocio?</span></h2>
+    <p class="lead" style="margin:16px auto 30px">Escríbenos por WhatsApp y te decimos qué puedes automatizar en tu caso y si compensa. Si no lo vemos claro, te lo diremos.</p>
+    <a class="btn btn-wa btn-full" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20del%20blog%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener">
+      <svg width="21" height="21" fill="#04240f"><use href="#wa-icon"/></svg> Escribir por WhatsApp</a>
+    <p class="micro" style="margin-top:14px">O por email: <a href="mailto:montai@montai.es" style="color:var(--ink)">montai@montai.es</a></p>
   </div>
 </section>
+</main>
 
-<!-- CTA -->
-<section class="px-4 sm:px-6 pb-20">
-  <div class="max-w-3xl mx-auto text-center badge-gold rounded-3xl p-8 sm:p-12">
-    <h2 class="font-black text-2xl sm:text-3xl mb-4">¿Quieres esto en tu negocio?</h2>
-    <p class="text-gray-300 mb-7 max-w-xl mx-auto">Te hacemos un diagnóstico gratuito y te decimos exactamente qué puedes automatizar. Resultados en menos de 30 días.</p>
-    <a href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" class="inline-flex items-center justify-center gap-3 btn-gold text-black font-black px-8 py-4 rounded-2xl glow-gold text-base sm:text-lg">
-      <svg class="w-5 h-5 text-black"><use href="#wa-icon"/></svg>
-      Diagnóstico gratuito por WhatsApp
-    </a>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer class="bg-black py-6 sm:py-8 px-4 sm:px-6" style="border-top: 1px solid rgba(201,168,76,0.15);">
-  <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-center sm:text-left">
-    <a href="/"><img src="https://res.cloudinary.com/djuqqnrjw/image/upload/v1782304072/WhatsApp_Image_2026-06-24_at_14.25.05_urryde.jpg" alt="MontAI" class="h-8 sm:h-10 w-auto object-contain opacity-80" /></a>
-    <p class="text-gray-600 text-xs sm:text-sm">© 2026 MontAI · Automatización con IA para negocios en España</p>
-    <a href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" class="font-medium text-sm transition-colors" style="color:#C9A84C;">Contáctanos →</a>
-  </div>
-  <div class="max-w-5xl mx-auto mt-4 pt-4 text-center" style="border-top: 1px solid rgba(255,255,255,0.05);">
-    <a href="/privacidad.html" class="text-gray-600 hover:text-gray-400 text-xs underline">Política de Privacidad y Aviso Legal</a>
+<footer>
+  <div class="wrap f-in">
+    <a class="logo" href="/">Mont<b>AI</b></a>
+    <p>© 2026 MontAI · Automatización con IA para negocios en España</p>
+    <p class="f-links"><a href="/blog/">Blog</a> · <a href="/#sobre-nosotros">Sobre nosotros</a> · <a href="/#contacto">Contacto</a> · <a href="/privacidad.html#aviso-legal">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></p>
   </div>
 </footer>
 
