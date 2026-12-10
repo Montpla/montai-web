@@ -330,9 +330,13 @@ nav.solid{background:rgba(7,8,9,.78);backdrop-filter:blur(14px) saturate(1.2);-w
 .hero-bg{position:absolute;inset:0;z-index:-2}
 .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.12);animation:kb 22s var(--ease) forwards}
 @keyframes kb{to{transform:scale(1.0)}}
+/* La foto se oscurece y lleva una sombra detrás del texto para que el titular blanco no se pierda */
+.hero-bg img{filter:brightness(.62) saturate(.9)}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(180deg,rgba(7,8,9,.55) 0%,rgba(7,8,9,.1) 28%,rgba(7,8,9,.35) 55%,rgba(7,8,9,.96) 92%),
+  background:linear-gradient(90deg,rgba(7,8,9,.78) 0%,rgba(7,8,9,.5) 45%,rgba(7,8,9,.12) 80%),
+             linear-gradient(180deg,rgba(7,8,9,.6) 0%,rgba(7,8,9,.25) 28%,rgba(7,8,9,.45) 55%,rgba(7,8,9,.96) 92%),
              radial-gradient(120% 80% at 0% 100%,rgba(7,8,9,.85),transparent 60%)}
+.hero h1,.hero .lead{text-shadow:0 2px 24px rgba(0,0,0,.6)}
 .rain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35}
 .hero-in{width:100%;padding-bottom:clamp(40px,7vh,90px);padding-top:120px}
 .timecode{position:absolute;top:96px;right:clamp(20px,4vw,48px);text-align:right;font-family:var(--mono);color:var(--tx2);font-size:.78rem;letter-spacing:.14em;line-height:1.8}
@@ -622,6 +626,8 @@ footer a:hover{color:var(--tx)}
   .nav-in{height:64px}
   .nav-in .btn span{display:none}
   .hero h1{font-size:clamp(3rem,15.5vw,5.4rem)}
+  /* en móvil el titular ocupa todo el ancho: la foto queda más apagada */
+  .hero-bg img{filter:brightness(.48) saturate(.85)}
   /* el reloj va en una sola línea a la izquierda y el titular empieza por debajo: no se solapan */
   .timecode{top:84px;left:20px;right:auto;text-align:left;font-size:.7rem;line-height:1}
   .timecode b{display:inline;font-size:.82rem;margin-left:10px}
