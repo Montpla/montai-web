@@ -11,8 +11,16 @@
 
 ## 1. Qué es esto
 
-**MontAI** es una agencia española de automatización con IA para pequeños negocios. Su producto es
-un **agente de IA que atiende WhatsApp**: responde clientes, resuelve dudas y agenda citas solo.
+**MontAI** es una agencia española de **inteligencia artificial** para pequeños negocios. Hace cuatro
+tipos de trabajo, y la web debe presentarlos todos (no solo WhatsApp):
+
+1. **Agentes de IA** — el servicio estrella: un agente que atiende WhatsApp, resuelve dudas y agenda
+   citas solo. Es el único que se puede probar en vivo, por eso protagoniza la historia de la portada.
+2. **Desarrollo a medida** con IA: apps, webs y herramientas internas.
+3. **Consultoría y estrategia**: diagnóstico y plan de qué hacer con IA.
+4. **Formación y mentoría**.
+
+No añadas a la web servicios fuera de esta lista sin que el dueño lo confirme.
 
 Este repositorio es **solo la web** (`montai.es`). El sistema completo tiene más piezas:
 

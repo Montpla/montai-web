@@ -1,19 +1,21 @@
 # MontAI
 
-> MontAI es una agencia española de automatización con inteligencia artificial para pequeños negocios (de una a diez personas), con base en Cáceres. Instala un agente de IA en el WhatsApp del negocio que atiende a los clientes, resuelve dudas y agenda citas solo, 24 horas al día. El agente de WhatsApp de MontAI es real y cualquiera puede probarlo antes de contratar.
+> MontAI es una agencia española de inteligencia artificial para pequeños negocios, con base en Cáceres y clientes en toda España. Hace cuatro tipos de trabajo: agentes de IA que atienden el WhatsApp del negocio (su servicio estrella, que cualquiera puede probar antes de contratar), desarrollo a medida con IA, consultoría y estrategia de IA, y formación y mentoría.
 
 Datos clave:
 
-- Servicio principal: agente de IA para WhatsApp (atención al cliente 24/7, agenda automática de citas, seguimiento de leads), conectado a las herramientas que ya usa el negocio (Google Calendar, CRM, hojas de cálculo, correo, n8n, Make).
-- También: mentoría, formación y acompañamiento 1:1 para que el equipo use la IA en su día a día.
-- Proceso: diagnóstico gratuito de 30 minutos → implantación y entrenamiento del agente → seguimiento y ajustes. Plazo habitual: entre 7 y 14 días hábiles.
-- Precio: presupuesto cerrado tras el diagnóstico gratuito, sin cuotas sorpresa. MontAI no publica tarifas porque dependen de qué se automatice.
+- Agentes de IA (servicio estrella): agente para WhatsApp que atiende 24/7, agenda citas y hace seguimiento de clientes, conectado a Google Calendar, CRM, hojas de cálculo, correo, n8n o Make.
+- Desarrollo a medida: aplicaciones, webs y herramientas internas con IA, conectadas a lo que ya usa el negocio.
+- Consultoría y estrategia: diagnóstico del negocio y plan de qué hacer con IA, con qué herramientas y en qué orden.
+- Formación y mentoría: sesiones individuales o en grupos pequeños para que el equipo use la IA en su día a día.
+- Proceso: diagnóstico gratuito de 30 minutos → implantación y entrenamiento del agente → seguimiento y ajustes. Plazo: un agente de WhatsApp, entre 7 y 14 días hábiles; los desarrollos a medida, con plazo cerrado en el presupuesto.
+- Precio: presupuesto cerrado tras el diagnóstico gratuito, sin cuotas sorpresa. MontAI no publica tarifas porque dependen de cada proyecto.
 - Ámbito: toda España, en remoto. Idioma: español.
 - Contacto: WhatsApp +34 676 08 57 50 (https://wa.me/34676085750) · montai@montai.es
 
 ## Páginas principales
 
-- [Inicio](https://www.montai.es/): qué hace MontAI, cómo probar el agente, calculadora de lo que cuesta no contestar a tiempo, proceso, precio y preguntas frecuentes
+- [Inicio](https://www.montai.es/): los cuatro servicios de MontAI, cómo probar el agente, calculadora de lo que cuesta no contestar a tiempo, proceso, precio y preguntas frecuentes
 - [Sobre MontAI y contacto](https://www.montai.es/#sobre-nosotros): quiénes somos y cómo contactar
 - [Blog](https://www.montai.es/blog/): guías prácticas sobre automatización con IA para negocios
 
