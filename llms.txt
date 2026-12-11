@@ -37,7 +37,7 @@ Datos clave:
 
 - [Qué es un agente de IA y cómo ayuda a tu empresa](https://www.montai.es/blog/que-es-un-agente-de-ia.html)
 - [IA para pequeños negocios: por dónde empezar](https://www.montai.es/blog/ia-para-pequenos-negocios-empezar.html)
-- [Atención al cliente multicanal con IA](https://www.montai.es/blog/atencion-cliente-multicanal-ia.html)
+- [Atención multicanal con IA: empieza por WhatsApp](https://www.montai.es/blog/atencion-cliente-multicanal-ia.html)
 - [Cómo mantener el tono humano usando IA](https://www.montai.es/blog/mantener-tono-humano-con-ia.html)
 - [Automatización con IA para asesorías y despachos](https://www.montai.es/blog/automatizacion-asesorias-despachos.html)
 - [Cómo automatizar la atención al cliente con IA 24/7](https://www.montai.es/blog/automatizar-atencion-cliente-ia.html)
