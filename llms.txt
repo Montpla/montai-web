@@ -8,7 +8,7 @@ Datos clave:
 - Desarrollo a medida: automatizaciones de procesos, aplicaciones, webs y herramientas internas con IA, conectadas a lo que ya usa el negocio.
 - Consultoría y estrategia: diagnóstico del negocio y plan de qué hacer con IA, con qué herramientas y en qué orden.
 - Formación y mentoría: sesiones individuales o en grupos pequeños para que el equipo use la IA en su día a día.
-- Proceso: diagnóstico gratuito de 30 minutos → implantación y entrenamiento del agente → seguimiento y ajustes. Plazo: un agente de WhatsApp, entre 7 y 14 días hábiles; los desarrollos a medida, con plazo cerrado en el presupuesto.
+- Proceso: diagnóstico gratuito de 30 minutos → implantación y entrenamiento del agente → seguimiento y ajustes. Plazos típicos: un agente de WhatsApp, 7–14 días laborables; un desarrollo a medida, 2–4 semanas según las integraciones; el plan de consultoría, 5 días laborables tras el diagnóstico; un taller de formación, en una semana (programa completo en 4 sesiones).
 - Precio: presupuesto cerrado tras el diagnóstico gratuito, sin cuotas sorpresa. MontAI no publica tarifas porque dependen de cada proyecto.
 - Ámbito: toda España, en remoto. Idioma: español.
 - Contacto: WhatsApp +34 676 08 57 50 (https://wa.me/34676085750) · montai@montai.es
