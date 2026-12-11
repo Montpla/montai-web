@@ -221,7 +221,7 @@
    "name": "¿Cuánto tarda en estar funcionando?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Entre 7 y 14 días hábiles en una implantación estándar. El diagnóstico son 30 minutos y puede ser esta misma semana."
+    "text": "Depende del servicio, y te lo decimos antes de empezar: un agente de WhatsApp suele estar en marcha en 7–14 días laborables; un desarrollo a medida, en 2–4 semanas según las integraciones; el plan de consultoría llega en 5 días laborables tras el diagnóstico, y un taller de formación se puede hacer en una semana. Todo incluye pruebas contigo. El diagnóstico son 30 minutos y puede ser esta misma semana."
    }
   },
   {
@@ -266,7 +266,7 @@
   --void:#050508; --glow1:#121521; --glow2:#090a10;
   --bg:#0b0a09; --bg2:#100e0c; --panel:#161310; --panel2:#1c1814;
   --cream:#f3ead9; --cream2:#e9dcc2; --ink:#f6f0e3; --muted:#b9ab94; --faint:#8f826d;
-  --amber:#ffa028; --orange:#ff6b1a; --wa:#25d366; --wa-dark:#128c4b; --red:#ff3b30;
+  --amber:#ffa028; --orange:#ff6b1a; --amber-bright:#ffc15e; --orange-bright:#ff9a4d; --hero-text:#e6d9c0; --wa:#25d366; --wa-dark:#128c4b; --red:#ff3b30;
   --line:rgba(243,234,217,.14); --line2:rgba(243,234,217,.26);
   --cond:'Archivo','Arial Narrow',sans-serif;
   --sans:'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
@@ -274,7 +274,8 @@
   --pad:clamp(20px,5vw,64px); --max:1240px; --r:18px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:74px}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:86px}
 html,body{overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--amber);color:#1a1206}
@@ -287,9 +288,9 @@ button{font-family:inherit;cursor:pointer}
 .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
 .label{font-family:var(--mono);font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--amber);margin:0 0 18px}
 .label::before{content:"— "}
-h1,h2,h3{font-family:var(--cond);font-stretch:70%;text-transform:uppercase;line-height:.94;margin:0;font-weight:800;letter-spacing:.005em;text-wrap:balance}
-h2{font-size:clamp(2.35rem,5.6vw,4.7rem);overflow-wrap:break-word}
-h2 .amber{color:var(--amber)} h2 .orange{color:var(--orange)}
+h1,h2,h3{font-family:var(--cond);font-stretch:70%;text-transform:uppercase;line-height:1.02;margin:0;font-weight:800;letter-spacing:.005em;text-wrap:balance;overflow:visible}
+h2{font-size:clamp(2.35rem,5.6vw,4.7rem);overflow-wrap:break-word;padding-bottom:.08em}
+h2 .amber{color:var(--amber-bright)} h2 .orange{color:var(--orange-bright)}
 .lead{color:var(--muted);font-size:clamp(1.02rem,1.6vw,1.2rem);max-width:38em}
 .lead strong{color:var(--ink)}
 section{padding:clamp(72px,11vw,140px) 0;position:relative}
@@ -309,19 +310,19 @@ section{padding:clamp(72px,11vw,140px) 0;position:relative}
 .topbar-in{display:flex;align-items:center;gap:18px;height:62px}
 .brand{font-family:var(--cond);font-stretch:72%;font-weight:800;font-size:1.6rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;line-height:1}
 .brand i{font-style:normal;color:var(--amber)}
-.topnav{display:flex;gap:26px;margin-left:auto}
+.topnav{display:flex;gap:20px;margin-left:auto}
 .topnav a{color:var(--muted);text-decoration:none;font-size:.92rem;display:inline-flex;align-items:center;min-height:36px}
 .topnav a:hover{color:var(--amber)}
-.top-cta{margin-left:6px;background:var(--wa);color:#062b16;font-weight:700;text-decoration:none;
+.top-cta{margin-left:6px;background:var(--amber);color:#241300;font-weight:700;text-decoration:none;
   border-radius:999px;padding:9px 18px;display:inline-flex;align-items:center;gap:8px;font-size:.92rem}
-.top-cta:hover{background:#3be07c}
+.top-cta:hover{background:#ffb84d}
 .top-cta svg{width:17px;height:17px;fill:currentColor}
-@media(max-width:960px){.topnav{display:none}.top-cta{margin-left:auto}}
+@media(max-width:1140px){.topnav{display:none}.top-cta{margin-left:auto}}
 
 /* ---------- hero ---------- */
 .hero{padding:clamp(30px,5vw,60px) 0 clamp(56px,8vw,96px);overflow:hidden;
-  background:radial-gradient(1100px 620px at 78% 8%,rgba(255,122,26,.13),transparent 60%),
-             radial-gradient(900px 700px at 8% 90%,rgba(255,160,40,.07),transparent 60%),var(--bg)}
+  background:radial-gradient(900px 520px at 92% 0%,rgba(255,122,26,.05),transparent 55%),var(--bg)}
+.hero-copy{background:rgba(11,10,9,.88);border-radius:22px;padding:clamp(4px,1vw,12px) 0}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4.5vw,64px);align-items:center}
 .live{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:.8rem;letter-spacing:.22em;
   text-transform:uppercase;color:var(--muted);flex-wrap:wrap;margin:0}
@@ -331,15 +332,15 @@ section{padding:clamp(72px,11vw,140px) 0;position:relative}
 .clock{white-space:nowrap;font-family:var(--mono);font-size:clamp(2.6rem,6vw,4.4rem);font-weight:500;letter-spacing:.02em;
   color:var(--ink);line-height:1;margin:18px 0 6px;font-variant-numeric:tabular-nums}
 .clock small{font-size:.27em;color:var(--amber);letter-spacing:.18em;vertical-align:.9em;margin-left:10px}
-.clock-note{color:var(--faint);font-size:.95rem;margin:0 0 30px;min-height:1.5em}
-h1{font-size:clamp(3rem,5.6vw,5.4rem);letter-spacing:-.01em;line-height:.9;text-wrap:wrap}
-h1 .l2{color:var(--amber);display:block}
-h1 .l3{color:var(--orange);display:block}
-.hero-sub{color:var(--muted);font-size:clamp(1.05rem,1.7vw,1.22rem);max-width:33em;margin:26px 0 34px}
+.clock-note{color:var(--muted);font-size:.95rem;margin:0 0 30px;min-height:1.5em}
+h1{font-size:clamp(3rem,5.6vw,5.4rem);letter-spacing:-.01em;line-height:.98;text-wrap:wrap}
+h1 .l2{color:var(--amber-bright);display:block}
+h1 .l3{color:var(--orange-bright);display:block}
+.hero-sub{color:var(--hero-text);font-size:clamp(1.05rem,1.7vw,1.22rem);max-width:33em;margin:26px 0 34px}
 .hero-sub strong{color:var(--ink);font-weight:600}
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
 .hero-points{display:flex;gap:26px 34px;flex-wrap:wrap;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
-.hero-points div{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.hero-points div{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#cdbb9c}
 .hero-points b{display:block;font-family:var(--cond);font-stretch:72%;font-size:1.8rem;letter-spacing:.02em;color:var(--ink);text-transform:uppercase;line-height:1.1}
 @media(max-width:560px){.clock{font-size:2.6rem}.clock small{display:none}.label{letter-spacing:.2em}}
 
@@ -373,33 +374,28 @@ h1 .l3{color:var(--orange);display:block}
 .svc .num{font-family:var(--mono);color:var(--amber);font-size:.85rem;letter-spacing:.3em;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
 .svc h3{font-size:clamp(1.9rem,3.4vw,2.7rem);margin:16px 0 12px}
 .svc p{color:var(--muted);margin:0}
-.svc ul{margin:20px 0 0;padding:0;list-style:none}
+.svc ul{margin:20px 0 24px;padding:0;list-style:none}
 .svc li{padding:9px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.97rem;display:flex;gap:10px}
 .svc li::before{content:"→";color:var(--amber);flex:none}
-.svc .go{margin-top:auto;padding-top:22px;color:var(--amber);font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center;align-self:flex-start;min-height:44px}
+.svc .go{padding-top:14px;color:var(--amber);font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center;align-self:flex-start;min-height:44px}
 .svc .go:hover{color:#ffc06b}
-.svc.featured{grid-column:1/-1;background:linear-gradient(120deg,#1e1710,#171310 55%);border-color:rgba(255,160,40,.4);
-  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px)}
-.svc.featured>div:first-child{display:flex;flex-direction:column}
-.svc.featured h3{font-size:clamp(2.4rem,5vw,4rem)}
-.badge{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;
-  color:#1a1206;background:var(--amber);border-radius:999px;padding:5px 13px}
-.chat-mini{background:#0d1512;border:1px solid rgba(37,211,102,.28);border-radius:16px;padding:20px;align-self:center}
-.chat-mini .cm-head{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid rgba(243,234,217,.1);font-size:.9rem;color:var(--muted)}
-.chat-mini .cm-head b{display:block;color:var(--ink);font-size:.95rem}
-.chat-mini .avatar{width:34px;height:34px;border-radius:50%;background:var(--wa-dark);display:flex;align-items:center;justify-content:center;color:#dfffe9;font-weight:800;font-family:var(--cond);flex:none}
-.chat-mini .cm-foot{margin:14px 0 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.svc-example{margin-top:auto;background:rgba(243,234,217,.05);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.svc-example .ex-label{font-family:var(--mono);font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--amber-bright);margin:0 0 8px}
+.svc-example p:last-child{color:var(--hero-text);font-size:.97rem}
+.svc-meta{margin:16px 0 0;font-family:var(--mono);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#cdbb9c}
+.svc-meta b{color:var(--ink)}
+.badge{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:#1a1206;background:var(--amber);border-radius:999px;padding:5px 13px}
 .bubble{max-width:86%;padding:10px 14px;border-radius:14px;margin-top:12px;font-size:.95rem;line-height:1.45;color:var(--ink)}
 .bubble.in{background:#292219;border-bottom-left-radius:4px}
 .bubble.out{background:#5a3a08;margin-left:auto;border-bottom-right-radius:4px}
 .bubble time{display:block;text-align:right;font-size:.68rem;color:rgba(246,240,227,.55);margin-top:4px;font-family:var(--mono)}
-@media(max-width:860px){.svc-grid{grid-template-columns:minmax(0,1fr)}.svc.featured{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- historia / móvil ---------- */
 .story{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .story-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:clamp(32px,6vw,90px);margin-top:20px}
 .chapter{min-height:78vh;display:flex;flex-direction:column;justify-content:center;padding:40px 0}
-.chapter .when{font-family:var(--mono);color:var(--orange);letter-spacing:.3em;font-size:.8rem;text-transform:uppercase;margin:0}
+.chapter .when{font-family:var(--mono);color:var(--orange-bright);letter-spacing:.3em;font-size:.8rem;text-transform:uppercase;margin:0}
 .chapter h3{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:14px 0 14px}
 .chapter p{color:var(--muted);max-width:30em;margin:0;font-size:1.06rem}
 .chapter .bar{width:56px;height:3px;background:var(--line2);margin-top:28px;border-radius:2px;overflow:hidden}
@@ -483,22 +479,22 @@ h1 .l3{color:var(--orange);display:block}
 
 /* ---------- sectores (bloque crema) ---------- */
 .cream{background:var(--cream);color:#221a10}
-.cream .label{color:#a44f00}
+.cream .label{color:#8f4700}
 .cream .lead{color:#5d4f3a}
 .sector-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:52px}
 .sector{display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid rgba(34,26,16,.22);border-radius:var(--r);
   padding:clamp(24px,3vw,36px);background:rgba(255,252,244,.55);transition:border-color .15s ease,transform .15s ease,background .15s ease}
 .sector:hover{border-color:#b25b00;background:rgba(255,252,244,.85);transform:translateY(-2px)}
-.sector .ico{width:46px;height:46px;color:#b25b00}
-.sector h3{font-size:2.1rem;margin:18px 0 10px}
+.sector .ico{width:46px;height:46px;color:#8f4700}
+.sector h3{font-size:2.1rem;margin:18px 0 10px;line-height:1.08;padding-bottom:.08em}
 .sector p{color:#5d4f3a;margin:0}
 .sector .ex{margin-top:18px;padding-top:14px;border-top:1px solid rgba(34,26,16,.16);font-size:.92rem;color:#6f5f45;font-style:italic}
-.sector .more{margin-top:auto;padding-top:18px;font-weight:700;color:#a44f00}
+.sector .more{margin-top:auto;padding-top:18px;font-weight:700;color:#8f4700}
 .sector-more{margin-top:18px;border:1px dashed rgba(34,26,16,.35);border-radius:var(--r);padding:24px clamp(24px,3vw,36px);
   display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
 .sector-more b{font-family:var(--cond);font-stretch:72%;text-transform:uppercase;font-size:1.4rem;margin-right:8px}
 .sector-more span{color:#5d4f3a}
-.sector-more a{margin-left:auto;font-weight:700;color:#a44f00;text-decoration:none}
+.sector-more a{margin-left:auto;font-weight:700;color:#8f4700;text-decoration:none}
 .sector-more a:hover{text-decoration:underline}
 @media(max-width:900px){.sector-grid{grid-template-columns:minmax(0,1fr)}.sector-more a{margin-left:0;flex-basis:100%}}
 
@@ -594,14 +590,25 @@ input[type=range]{width:100%;accent-color:var(--amber);height:36px;cursor:pointe
 .final h2{font-size:clamp(3rem,9vw,7rem)}
 .final .lead{margin:26px auto 40px}
 .final .live{justify-content:center;margin-bottom:26px}
-.final .mail{color:var(--faint);margin:22px 0 0}
-.final .mail a{color:var(--muted)}
+.contact-actions{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.btn-contact{min-width:min(320px,100%);justify-content:center;font-size:1.08rem;padding:17px 30px}
+.btn-email{background:transparent;color:var(--ink);border:2px solid var(--cream)}
+.btn-email:hover{border-color:var(--amber-bright);color:var(--amber-bright)}
+.contact-note{color:var(--hero-text);margin:22px auto 0;max-width:36em}
+.legal{border-top:1px solid var(--line);padding:clamp(56px,8vw,90px) 0}
+.legal h2{font-size:clamp(2rem,4.4vw,3.4rem)}
+.legal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:36px}
+.legal-grid h3{font-size:1.45rem;margin-bottom:10px}
+.legal-grid p{color:var(--muted);margin:0 0 10px;font-size:.97rem}
+.legal-grid a{color:var(--amber-bright)}
+@media(max-width:860px){.legal-grid{grid-template-columns:minmax(0,1fr)}}
 footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area-inset-bottom,0px))}
 .foot{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;color:var(--faint);font-size:.9rem}
 .foot .brand{color:var(--ink);font-size:1.35rem}
 .foot a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:32px}
 .foot a:hover{color:var(--amber)}
-.foot .links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px 22px}
+.foot nav{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px 24px}
+.foot .foot-contact{color:var(--ink);font-weight:700;font-size:1rem;text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:4px}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .dot,.typing i{animation:none}
@@ -626,12 +633,14 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
     <nav class="topnav" aria-label="Principal">
       <a href="#servicios">Servicios</a>
       <a href="#probar">Pruébalo</a>
-      <a href="#orientacion">¿Por dónde empiezo?</a>
       <a href="#sectores">Sectores</a>
-      <a href="#precio">Precio</a>
+      <a href="#formacion">Formación</a>
+      <a href="#sobre-nosotros">Sobre nosotros</a>
+      <a href="#faq">Preguntas</a>
       <a href="/blog/">Blog</a>
+      <a href="#contacto">Contacto</a>
     </nav>
-    <a class="top-cta" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Hablemos<span class="sr"> por WhatsApp</span></a>
+    <a class="top-cta" href="#contacto">Hablemos →</a>
   </div>
 </header>
 
@@ -640,7 +649,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
   <!-- ═══════ HERO ═══════ -->
   <section class="hero">
     <div class="wrap hero-grid">
-      <div>
+      <div class="hero-copy">
         <p class="live"><span class="dot" aria-hidden="true"></span> En directo · Cáceres, España</p>
         <p class="clock"><span id="clock">--:--:--</span><small>HORA LOCAL</small></p>
         <p class="clock-note" id="clockNote">Sea la hora que sea, tu negocio sigue en marcha.</p>
@@ -648,12 +657,12 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
         <p class="hero-sub">Somos una <strong>agencia de inteligencia artificial para negocios pequeños</strong>: agentes que atienden tu WhatsApp, desarrollos a medida —automatizaciones incluidas—, consultoría para saber por dónde empezar y formación para tu equipo. En toda España.</p>
         <div class="hero-ctas">
           <a class="btn btn-wa" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20contaros%20lo%20que%20necesito" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Cuéntanos qué necesitas</a>
-          <a class="btn btn-ghost" href="#servicios">Ver los servicios ↓</a>
+          <a class="btn btn-ghost" href="#contacto">Hablemos de tu caso</a>
         </div>
         <div class="hero-points">
           <div><b>4 servicios</b>Una sola agencia</div>
-          <div><b>24 / 7</b>Tu WhatsApp atendido</div>
-          <div><b>Gratis</b>Diagnóstico de 30 min</div>
+          <div><b>7–14 días</b>Un agente en marcha</div>
+          <div><b>30 min</b>Diagnóstico gratuito</div>
         </div>
       </div>
 
@@ -676,26 +685,21 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
       <p class="lead">Cuatro servicios que se combinan según lo que necesite tu negocio. Puedes empezar por uno solo —un agente, un diagnóstico, una automatización— y crecer desde ahí.</p>
 
       <div class="svc-grid">
-        <article class="svc featured">
-          <div>
-            <span class="num">01 <span class="badge">Servicio estrella</span></span>
-            <h3>Agentes de IA</h3>
-            <p>Un agente que conoce tus servicios, tus precios y tu agenda, y atiende tu WhatsApp las 24 horas: resuelve dudas en segundos, da citas y hace seguimiento de cada cliente. Cuando hace falta una persona, te pasa la conversación ya resumida.</p>
-            <ul>
-              <li>Atención en WhatsApp, también de noche y en festivos</li>
-              <li>Citas en tu Google Calendar, con recordatorio</li>
-              <li>Seguimiento de cada cliente interesado</li>
-            </ul>
-            <a class="go" href="#probar">Pruébalo ahora: escríbele al nuestro <span aria-hidden="true">↓</span></a>
+        <article class="svc">
+          <span class="num">01 <span class="badge">Servicio estrella</span></span>
+          <h3>Agentes de IA</h3>
+          <p>Un agente que conoce tus servicios, tus precios y tu agenda, y atiende tu WhatsApp las 24 horas: resuelve dudas en segundos, da citas y hace seguimiento de cada cliente. Cuando hace falta una persona, te pasa la conversación ya resumida.</p>
+          <ul>
+            <li>Atención en WhatsApp, también de noche y en festivos</li>
+            <li>Reservas y cambios de cita en tu Google Calendar</li>
+            <li>Traspaso a una persona con todo el contexto</li>
+          </ul>
+          <div class="svc-example">
+            <p class="ex-label">Ejemplo</p>
+            <p>Una clienta escribe a las 23:47 pidiendo cita. El agente le ofrece los huecos reales del jueves y el viernes, deja la reserva hecha y le envía el recordatorio el mismo día. Si pide algo fuera de lo habitual, te llega a ti con un resumen.</p>
           </div>
-          <div class="chat-mini" aria-label="Ejemplo de conversación con un agente de IA">
-            <div class="cm-head"><span class="avatar" aria-hidden="true">L</span><span><b>Estudio Lúa · Peluquería</b>agente de IA · en línea</span></div>
-            <div class="bubble in">Holaa, ¿tenéis hueco mañana para mechas y corte? 🙏<time>23:40</time></div>
-            <div class="bubble out">¡Hola Lucía! 😊 Mañana con Marta tengo a las 10:30 o a las 16:00. ¿Cuál te va mejor?<time>23:40 ✓✓</time></div>
-            <div class="bubble in">La de las 10:30 👌<time>23:41</time></div>
-            <div class="bubble out">Reservado ✅ Te mando un recordatorio el día antes.<time>23:41 ✓✓</time></div>
-            <p class="cm-foot">Recreación con un negocio ficticio</p>
-          </div>
+          <p class="svc-meta">Plazo típico · <b>7–14 días laborables</b></p>
+          <a class="go" href="#probar">Pruébalo: escríbele al nuestro <span aria-hidden="true">↓</span></a>
         </article>
 
         <article class="svc">
@@ -707,6 +711,11 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
             <li>Apps, webs y herramientas internas con IA</li>
             <li>Conectado a tu CRM, agenda y hojas de cálculo</li>
           </ul>
+          <div class="svc-example">
+            <p class="ex-label">Ejemplo</p>
+            <p>En una asesoría, las facturas que llegan por correo se leen, se registran en el programa de gestión y quedan archivadas por cliente. Si falta un documento, el sistema lo reclama solo y el lunes tienes un panel con lo pendiente, sin copiar datos a mano.</p>
+          </div>
+          <p class="svc-meta">Plazo típico · <b>2–4 semanas</b>, según integraciones</p>
           <a class="go" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20me%20interesa%20un%20desarrollo%20a%20medida%20con%20IA" target="_blank" rel="noopener">Cuéntanos tu proyecto <span aria-hidden="true">→</span></a>
         </article>
 
@@ -719,6 +728,11 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
             <li>Plan de IA ordenado por prioridades</li>
             <li>Qué herramientas usar y cuáles no</li>
           </ul>
+          <div class="svc-example">
+            <p class="ex-label">Ejemplo</p>
+            <p>En una clínica, la auditoría muestra que el problema no es captar pacientes, sino las ausencias y las revisiones olvidadas. El plan lo ordena así: primero recordatorios automáticos, después seguimiento de revisiones y, solo si hace falta, un agente. Sin comprar tecnología por moda.</p>
+          </div>
+          <p class="svc-meta">Plazo típico · <b>Plan en 5 días laborables</b> tras el diagnóstico</p>
           <a class="go" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito" target="_blank" rel="noopener">Pide tu diagnóstico gratuito <span aria-hidden="true">→</span></a>
         </article>
 
@@ -731,6 +745,11 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
             <li>Para equipos, directivos y profesionales</li>
             <li>Seguimiento cuando ya lo usáis a diario</li>
           </ul>
+          <div class="svc-example">
+            <p class="ex-label">Ejemplo</p>
+            <p>El equipo de una peluquería aprende, con sus mensajes reales, a preparar respuestas, campañas para huecos flojos y resúmenes de la semana. Al salir del taller, cada persona tiene tres usos concretos para el día siguiente.</p>
+          </div>
+          <p class="svc-meta">Plazo típico · <b>Taller en 1 semana</b> · Programa en 4 sesiones</p>
           <a class="go" href="#formacion">Ver cómo es <span aria-hidden="true">↓</span></a>
         </article>
       </div>
@@ -843,7 +862,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
     <div class="wrap">
       <p class="label">¿Por dónde empiezo?</p>
       <h2>Cuéntanos tu problema, <span class="amber">te orientamos</span></h2>
-      <p class="lead">No todo se resuelve con un agente de WhatsApp. Toca el problema que más se parece al tuyo y mira qué servicio encaja, o escríbelo con tus palabras.</p>
+      <p class="lead">No todo se resuelve con un agente de WhatsApp. Hay un ejemplo por cada servicio: toca el problema que más se parece al tuyo y mira qué encaja, con su plazo típico, o escríbelo con tus palabras.</p>
 
       <div class="try-grid">
         <div>
@@ -851,6 +870,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
             <button class="prompt" type="button" data-prompt="0"><span>«Pierdo clientes porque tardo en responder»</span><span class="arr" aria-hidden="true">→</span></button>
             <button class="prompt" type="button" data-prompt="1"><span>«Mi equipo pierde horas en papeleo repetitivo»</span><span class="arr" aria-hidden="true">→</span></button>
             <button class="prompt" type="button" data-prompt="2"><span>«Quiero usar IA pero no sé por dónde empezar»</span><span class="arr" aria-hidden="true">→</span></button>
+            <button class="prompt" type="button" data-prompt="3"><span>«Mi equipo no sabe usar IA en su trabajo diario»</span><span class="arr" aria-hidden="true">→</span></button>
           </div>
           <p class="try-note">Respuestas orientativas escritas por nosotros para esta página. En el diagnóstico gratuito miramos tu caso concreto antes de recomendarte nada.</p>
         </div>
@@ -1065,6 +1085,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
             <p>Para quien quiere meter la IA en su propia forma de trabajar.</p>
           </div>
         </div>
+        <p style="margin-top:26px"><a class="btn btn-ghost" href="#orientacion">Ver cómo es, con un ejemplo ↑</a></p>
       </div>
 
       <div class="about-card" id="sobre-nosotros">
@@ -1072,7 +1093,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
         <p class="big">Pequeños, <em>de Cáceres</em>, para negocios de toda España.</p>
         <p>Somos una agencia de inteligencia artificial para negocios pequeños. No vendemos software genérico: diseñamos cada agente y cada herramienta sobre el día a día real del negocio, los conectamos a lo que ya usa (WhatsApp, calendario, CRM, n8n o Make) y formamos a quien los va a usar.</p>
         <p>Y usamos lo que vendemos: el agente que contesta nuestro WhatsApp es nuestro.</p>
-        <ul class="contact" id="contacto">
+        <ul class="contact">
           <li><small>WhatsApp</small><a href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener">+34 676 08 57 50</a></li>
           <li><small>Email</small><a href="mailto:montai@montai.es?subject=Quiero%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20IA">montai@montai.es</a></li>
           <li><small>Dónde</small><span>Cáceres · en remoto con toda España</span></li>
@@ -1105,7 +1126,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
         </div>
         <div class="faq-item">
           <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-5">¿Cuánto tarda en estar funcionando?</button></h3>
-          <div class="faq-a" id="faq-5"><div><div class="body">Entre <strong>7 y 14 días hábiles</strong> en una implantación estándar. El diagnóstico son 30 minutos y puede ser esta misma semana.</div></div></div>
+          <div class="faq-a" id="faq-5"><div><div class="body">Depende del servicio, y te lo decimos antes de empezar: un agente de WhatsApp suele estar en marcha en <strong>7–14 días laborables</strong>; un desarrollo a medida, en 2–4 semanas según las integraciones; el plan de consultoría llega en 5 días laborables tras el diagnóstico, y un taller de formación se puede hacer en una semana. Todo incluye pruebas contigo. El diagnóstico son 30 minutos y puede ser esta misma semana.</div></div></div>
         </div>
         <div class="faq-item">
           <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-6">¿Se integra con las herramientas que ya uso?</button></h3>
@@ -1123,14 +1144,41 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
     </div>
   </section>
 
-  <!-- ═══════ CIERRE ═══════ -->
-  <section class="final">
+  <!-- ═══════ CIERRE + CONTACTO ═══════ -->
+  <section class="final" id="contacto">
     <div class="wrap">
       <p class="live"><span class="dot" aria-hidden="true"></span> Ahora mismo son las <span id="clock2">--:--</span> en Cáceres</p>
       <h2>Cuéntanos qué<br><span class="amber">te quita tiempo.</span></h2>
       <p class="lead">Mensajes sin responder, papeleo, procesos que se atascan o un equipo que quiere usar IA y no sabe cómo. Cuéntanoslo y te decimos, sin compromiso, qué podríamos hacer por tu negocio.</p>
-      <a class="btn btn-wa" style="font-size:1.1rem;padding:17px 34px" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20el%20diagn%C3%B3stico%20gratuito%20de%2030%20minutos" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Pedir diagnóstico gratuito</a>
-      <p class="mail">¿Prefieres correo? <a href="mailto:montai@montai.es?subject=Quiero%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20IA">montai@montai.es</a></p>
+      <div class="contact-actions">
+        <a class="btn btn-wa btn-contact" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20el%20diagn%C3%B3stico%20gratuito%20de%2030%20minutos" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>WhatsApp · +34 676 08 57 50</a>
+        <a class="btn btn-email btn-contact" href="mailto:montai@montai.es?subject=Diagn%C3%B3stico%20gratuito%20de%2030%20minutos">Correo · montai@montai.es</a>
+      </div>
+      <p class="contact-note">Por WhatsApp o por correo, como te venga mejor: cuéntanos qué te quita tiempo y pedimos el diagnóstico gratuito de 30 minutos.</p>
+    </div>
+  </section>
+
+  <!-- ═══════ AVISO LEGAL (resumen; el completo está en /privacidad.html#aviso-legal) ═══════ -->
+  <section class="legal" id="aviso-legal">
+    <div class="wrap">
+      <p class="label">Aviso legal</p>
+      <h2>Aviso legal</h2>
+      <div class="legal-grid">
+        <div>
+          <h3>Titular</h3>
+          <p>MontAI · Calle Marqués de Oquendo, Cáceres (España).</p>
+          <p>Contacto: <a href="mailto:montai@montai.es">montai@montai.es</a> o WhatsApp +34 676 08 57 50.</p>
+        </div>
+        <div>
+          <h3>Objeto y contenidos</h3>
+          <p>La web presenta servicios de agentes de IA, desarrollo a medida, consultoría y formación para pequeños negocios. Los ejemplos, plazos y cálculos son orientativos y no constituyen una oferta cerrada: cada proyecto se concreta tras el diagnóstico.</p>
+        </div>
+        <div>
+          <h3>Datos y enlaces</h3>
+          <p>Si escribes por WhatsApp o por correo, tus datos se usarán solo para responderte y, en su caso, preparar el diagnóstico. Los enlaces a WhatsApp y al correo abren servicios de terceros, sujetos a sus propias condiciones.</p>
+          <p><a href="/privacidad.html">Política de privacidad</a> · <a href="/privacidad.html#aviso-legal">Aviso legal completo</a></p>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -1139,10 +1187,18 @@ footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area
   <div class="wrap foot">
     <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
     <span>Cáceres · España</span>
-    <a href="https://wa.me/34676085750" target="_blank" rel="noopener">WhatsApp +34 676 08 57 50</a>
-    <a href="mailto:montai@montai.es">montai@montai.es</a>
+    <a class="foot-contact" href="https://wa.me/34676085750" target="_blank" rel="noopener">WhatsApp +34 676 08 57 50</a>
+    <a class="foot-contact" href="mailto:montai@montai.es">montai@montai.es</a>
     <span>© <span id="year">2026</span> MontAI</span>
-    <p class="links"><a href="/blog/">Blog</a><a href="/#sobre-nosotros">Sobre nosotros</a><a href="/#contacto">Contacto</a><a href="/privacidad.html#aviso-legal">Aviso legal</a><a href="/privacidad.html">Privacidad</a></p>
+    <nav aria-label="Pie de página">
+      <a href="#servicios">Servicios</a>
+      <a href="#formacion">Formación</a>
+      <a href="#sobre-nosotros">Sobre nosotros</a>
+      <a href="/blog/">Blog</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#aviso-legal">Aviso legal</a>
+      <a href="/privacidad.html">Privacidad</a>
+    </nav>
   </div>
 </footer>
 
@@ -1169,19 +1225,19 @@ document.getElementById("year").textContent=parts({year:"numeric"})||"2026";
 /* ── historia: el móvil sigue a los capítulos ── */
 var STORY=[
   {clock:"08:12",msgs:[
-    {who:"in",text:"☀️ Resumen de hoy: 6 citas, 2 presupuestos pendientes y 3 mensajes atendidos de madrugada.",time:"08:12"},
+    {who:"in",text:"Resumen de hoy: 6 citas, 2 presupuestos pendientes y 3 mensajes atendidos de madrugada.",time:"08:12"},
     {who:"out",text:"Perfecto. Deja los presupuestos preparados y avísame solo si alguien pide algo fuera de lo habitual.",time:"08:13"}]},
   {clock:"11:40",msgs:[
-    {who:"in",text:"🧾 4 facturas registradas y pasadas a tu programa de gestión. Sin tocar una tecla.",time:"11:40"},
+    {who:"in",text:"4 facturas registradas y pasadas a tu programa de gestión. Sin tocar una tecla.",time:"11:40"},
     {who:"out",text:"Genial, eso antes me llevaba media mañana de los lunes.",time:"11:42"}]},
   {clock:"16:20",msgs:[
-    {who:"in",text:"✍️ Propuesta para el cliente nuevo redactada con vuestra plantilla. Lista para revisar.",time:"16:20"},
+    {who:"in",text:"Propuesta para el cliente nuevo redactada con vuestra plantilla. Lista para revisar.",time:"16:20"},
     {who:"out",text:"La reviso y la envío. Desde la formación, el equipo ya lo hace solo.",time:"16:24"}]},
   {clock:"23:47",msgs:[
     {who:"in",text:"Hola, buenas noches. ¿Podría pedir cita para esta semana?",time:"23:47"},
-    {who:"out",text:"¡Hola! Claro 😊 Queda hueco el jueves a las 18:30 y el viernes a las 17:00. ¿Cuál te encaja mejor?",time:"23:47"},
+    {who:"out",text:"¡Hola! Claro. Queda hueco el jueves a las 18:30 y el viernes a las 17:00. ¿Cuál te encaja mejor?",time:"23:47"},
     {who:"in",text:"El jueves perfecto",time:"23:48"},
-    {who:"out",text:"Hecho ✅ Jueves a las 18:30. Te envío un recordatorio el mismo día. ¡Buenas noches!",time:"23:48"}]}
+    {who:"out",text:"Hecho: jueves a las 18:30. Te envío un recordatorio el mismo día. ¡Buenas noches!",time:"23:48"}]}
 ];
 var phoneBody=document.getElementById("phoneBody"),phoneClock=document.getElementById("phoneClock"),current=-1,timers=[];
 function bubble(m){
@@ -1216,10 +1272,10 @@ if("IntersectionObserver" in window){
 
 /* ── ¿por dónde empiezo?: orientación con respuestas escritas a mano ── */
 var A={
-  agente:"Eso es trabajo para un agente de IA: responde tu WhatsApp en segundos, también de noche, da citas en tu agenda y te pasa solo lo que necesita una persona. Puedes probar el nuestro ahora mismo en este número.",
-  desarrollo:"Ahí entra el desarrollo a medida: automatizaciones que hacen que facturas, documentos y datos se muevan solos entre tus herramientas. Primero miramos dónde se van las horas y empezamos por lo que más tiempo devuelve.",
-  consultoria:"Para eso está la consultoría: un diagnóstico gratuito de 30 minutos para ordenar qué te compensa hacer con IA, con qué herramientas y en qué orden. A veces la respuesta es un agente; a veces, algo mucho más simple.",
-  formacion:"Para eso tenemos formación y mentoría: sesiones individuales o en grupos pequeños con vuestros casos reales, y seguimiento para que lo aprendido se quede en el equipo.",
+  agente:"Eso es trabajo para un agente de IA: responde tu WhatsApp en segundos, también de noche, da citas en tu agenda y te pasa solo lo que necesita una persona. Ejemplo: una cita pedida a las 23:47 queda reservada esa misma noche. Plazo típico: 7–14 días laborables.",
+  desarrollo:"Ahí entra el desarrollo a medida: facturas, documentos y datos que se mueven solos entre tus herramientas. Ejemplo: las facturas que llegan por correo se registran solas en tu programa de gestión y solo te avisa si falta un documento. Plazo típico: 2–4 semanas, según las integraciones.",
+  consultoria:"Para eso está la consultoría y estrategia: miramos atención, procesos y captación, y te entregamos un plan ordenado por impacto. Ejemplo: en una clínica, el plan priorizó recordatorios y revisiones antes que ningún agente. Plazo típico: plan en 5 días laborables tras el diagnóstico gratuito.",
+  formacion:"Eso se resuelve con formación y mentoría: sesiones prácticas con vuestros casos reales, no diapositivas genéricas. Ejemplo: cada persona sale del taller con tres usos concretos para el día siguiente. Plazo típico: taller en una semana; programa completo en 4 sesiones.",
   precio:"Depende de lo que necesites: no es lo mismo un agente que un desarrollo a medida o formar a tu equipo. En el diagnóstico gratuito lo miramos con tu caso delante y te damos un presupuesto cerrado, sin compromiso.",
   hola:"¡Hola! Cuéntame qué te quita tiempo en tu negocio —mensajes, papeleo, procesos, equipo— y te digo qué servicio encaja.",
   otro:"Cuéntame un poco más: ¿el problema es atender a tus clientes, el papeleo repetitivo, formar a tu equipo o no saber por dónde empezar? Con eso te digo qué servicio encaja mejor."
@@ -1227,7 +1283,8 @@ var A={
 var DEMO=[
   {q:"Pierdo clientes porque tardo en responder",a:A.agente},
   {q:"Mi equipo pierde horas en papeleo repetitivo",a:A.desarrollo},
-  {q:"Quiero usar IA pero no sé por dónde empezar",a:A.consultoria}
+  {q:"Quiero usar IA pero no sé por dónde empezar",a:A.consultoria},
+  {q:"Mi equipo no sabe usar IA en su trabajo diario",a:A.formacion}
 ];
 var demoBody=document.getElementById("demoBody"),busy=false;
 function exchange(q,a){
@@ -1429,8 +1486,8 @@ function drawTexture(){
   x.strokeStyle="#7cbc54";x.globalAlpha=.88;x.lineWidth=7;x.beginPath();x.arc(0,0,118,0,7);x.stroke();
   x.lineWidth=2.5;x.beginPath();x.arc(0,0,100,0,7);x.stroke();
   x.fillStyle="#7cbc54";x.textAlign="center";
-  x.font="700 64px "+F;x.fillText("24/7",0,8);
-  x.font="700 28px "+F;x.fillText("EN MARCHA",0,52);
+  x.font="700 64px "+F;x.fillText("4",0,8);
+  x.font="700 28px "+F;x.fillText("SERVICIOS",0,52);
   x.restore();x.globalAlpha=1;
   var bx=64;x.fillStyle="rgba(246,240,227,0.55)";
   while(bx<420){var bw=2+rnd()*7;x.fillRect(bx,H-96,bw,44);bx+=bw+3+rnd()*5}
@@ -1618,7 +1675,7 @@ canvas.addEventListener("webglcontextlost",function(e){e.preventDefault();fail()
             return { sector: a.querySelector('h3').textContent.trim(), url: a.href };
           }),
           proceso: txt('#proceso h3'),
-          plazo: 'Un agente de WhatsApp, entre 7 y 14 días hábiles. Los desarrollos a medida, con plazo cerrado en el presupuesto.',
+          plazo: 'Plazos típicos: agente de WhatsApp, 7–14 días laborables; desarrollo a medida, 2–4 semanas según integraciones; plan de consultoría, 5 días laborables tras el diagnóstico; taller de formación, en una semana (programa de 4 sesiones).',
           precio: 'Presupuesto cerrado tras un diagnóstico gratuito y sin compromiso. Sin cuotas sorpresa.',
           demo: 'El agente de WhatsApp de MontAI es real y se puede probar escribiendo al número de contacto.',
           contacto: { whatsapp: WA, email: 'montai@montai.es', ubicacion: 'Cáceres (España)' },

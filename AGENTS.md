@@ -44,6 +44,7 @@ Detalles de acceso, IDs y nombres de credenciales: **`_INFRA-PRIVADO.md`** (loca
 
 ```
 index.html          Home. CSS propio embebido en <style>. NO usa Tailwind.
+404.html            Página de error (Vercel la sirve sola con estado 404). noindex.
 privacidad.html     Política de privacidad (RGPD)
 sectores/*.html     Páginas por sector. GENERADAS, no se editan a mano (ver §2.1)
 css/montai.css      Estilos compartidos, usados por sectores/, blog/ y privacidad. La home los lleva
@@ -139,7 +140,8 @@ privacidad siguen con `css/montai.css` (misma tipografía, ámbar algo más clar
 
 Decisiones deliberadas. **No las "simplifiques":**
 
-1. **Los botones de WhatsApp son SÓLIDOS y verdes.** Son los que convierten.
+1. **Los botones de WhatsApp son SÓLIDOS y verdes.** Son los que convierten. El botón «Hablemos →» de la
+   barra (ámbar) lleva a `#contacto`, el cierre con dos botones grandes: WhatsApp y correo.
 2. **La lámina del héroe (`#clothStage`) es WebGL nativo, sin Three.js** (la maqueta traía 865 KB de
    Three.js; se reescribió en ~250 líneas con el mismo sombreado). Si no hay WebGL se ve el póster
    `.poster`. En móvil el lienzo usa `touch-action:pan-y` para que el dedo siga desplazando la página.
@@ -162,7 +164,10 @@ pantalla y con la pestaña oculta. **No metas Three.js ni Tailwind por CDN.**
 
 ### Piezas interactivas de la home
 
-- **Servicios** `#servicios`: 4 `article.svc`, el primero `.featured` con un chat de ejemplo.
+- **Servicios** `#servicios`: 4 `article.svc`, cada uno con lista, un `.svc-example` y su plazo típico
+  (`.svc-meta`): agente 7–14 días laborables · desarrollo 2–4 semanas · plan de consultoría 5 días
+  laborables · taller en 1 semana (programa en 4 sesiones). Plazos dados por el dueño; si cambian,
+  cámbialos también en la FAQ, el JSON-LD, la orientación, WebMCP y `llms.txt`.
   WebMCP lee `#servicios h3`: deben ser exactamente los 4 servicios.
 - **Calculadora** `#calculadora`: horas/semana × 4,33 × % automatizable × coste/hora.
   El botón abre WhatsApp con los números escritos.
@@ -170,8 +175,17 @@ pantalla y con la pestaña oculta. **No metas Three.js ni Tailwind por CDN.**
   (generado con `segno`; si cambia el número, regenéralo).
 - **Sectores** `#sectores`: tarjetas crema `a.sector.card` que enlazan a las páginas de sector
   (las lee WebMCP).
+- **Contacto** `#contacto` (cierre) y **aviso legal resumido** `#aviso-legal` al final de la home; el
+  aviso completo sigue en `/privacidad.html#aviso-legal`.
 - **FAQ** `#faq`: acordeón; cada `.faq-item` lleva `h3 > button.faq-q` y `.body`. El texto debe
   coincidir con el `FAQPage` del JSON-LD.
+
+### Redirecciones (vercel.json)
+
+`vercel.json` lleva `redirects` 308 para direcciones que la gente o los buscadores piden y no existen:
+sin `.html` (`/privacidad`, `/sectores/<slug>`, `/blog/<slug>`), secciones sueltas (`/contacto`,
+`/servicios`, `/aviso-legal`…) y `/apple-touch-icon-precomposed.png`. Si en Vercel (Observability →
+404) aparece otra URL rota, añádela ahí en vez de crear una página.
 
 ## 4. Reglas de contenido (no negociables)
 
