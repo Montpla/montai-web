@@ -22,6 +22,22 @@
 <link rel="stylesheet" href="/blog/style.css" />
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
+<script>
+/* Red de seguridad: si alguien llega a una variante de una sección (/Servicios.html, /blog/contacto, /formación…), lo llevamos a su sitio. */
+(function(){
+  var m={servicios:'/#servicios',services:'/#servicios',contacto:'/#contacto',contact:'/#contacto',contactar:'/#contacto',
+    'sobre-nosotros':'/#sobre-nosotros',nosotros:'/#sobre-nosotros','quienes-somos':'/#sobre-nosotros',about:'/#sobre-nosotros','about-us':'/#sobre-nosotros',
+    formacion:'/#formacion',mentoria:'/#formacion','aviso-legal':'/privacidad.html#aviso-legal',legal:'/privacidad.html#aviso-legal',
+    privacidad:'/privacidad.html',privacy:'/privacidad.html',precio:'/#precio',precios:'/#precio',faq:'/#faq',preguntas:'/#faq',
+    probar:'/#probar',pruebalo:'/#probar',sectores:'/#sectores',blog:'/blog/',inicio:'/',home:'/',index:'/'};
+  try{
+    var parts=decodeURIComponent(location.pathname).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+      .replace(/(\/index)?\.html?$/,'').split('/').filter(Boolean);
+    var k=parts[parts.length-1];
+    if(k&&m[k]){location.replace(m[k]);}
+  }catch(e){}
+})();
+</script>
 </head>
 <body>
 

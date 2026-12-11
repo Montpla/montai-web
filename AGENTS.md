@@ -14,7 +14,7 @@
 **MontAI** es una agencia española de **inteligencia artificial** para pequeños negocios. Hace cuatro
 tipos de trabajo, y la web debe presentarlos todos (no solo WhatsApp):
 
-1. **Agentes de IA** — el servicio estrella: un agente que atiende WhatsApp, resuelve dudas y agenda
+1. **Agentes de IA** — el servicio principal (sin etiqueta «Servicio estrella» en la web: el dueño la quitó): un agente que atiende WhatsApp, resuelve dudas y agenda
    citas solo. Es el único que se puede probar en vivo, por eso protagoniza la historia de la portada.
    **Canal: solo WhatsApp** (confirmado por el dueño). No ofrezcas agentes en web, correo, teléfono,
    redes ni Telegram; en el texto de un artículo se pueden explicar como tema, pero no como servicio nuestro.

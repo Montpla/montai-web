@@ -2,7 +2,37 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/Index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Index/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Index/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index/index.html",
       "destination": "/",
       "permanent": true
     },
@@ -12,7 +42,37 @@
       "permanent": true
     },
     {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/Home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Home.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Home/index.html",
       "destination": "/",
       "permanent": true
     },
@@ -22,7 +82,67 @@
       "permanent": true
     },
     {
+      "source": "/inicio/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/inicio.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/inicio/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Inicio",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Inicio/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Inicio.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Inicio/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
       "source": "/Blog",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/Blog.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/index.html",
       "destination": "/blog/",
       "permanent": true
     },
@@ -32,7 +152,72 @@
       "permanent": true
     },
     {
+      "source": "/privacidad/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacidad/index.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacidad",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacidad/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacidad.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacidad/index.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacy",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacy/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacy.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Privacy/index.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
       "source": "/privacy",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/index.html",
       "destination": "/privacidad.html",
       "permanent": true
     },
@@ -42,7 +227,77 @@
       "permanent": true
     },
     {
+      "source": "/politica-de-privacidad/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-de-privacidad.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-de-privacidad/index.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-de-privacidad",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-de-privacidad/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-de-privacidad.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-de-privacidad/index.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-privacidad",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-privacidad/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-privacidad.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/Politica-privacidad/index.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
       "source": "/politica-privacidad",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-privacidad/",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-privacidad.html",
+      "destination": "/privacidad.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-privacidad/index.html",
       "destination": "/privacidad.html",
       "permanent": true
     },
@@ -52,7 +307,77 @@
       "permanent": true
     },
     {
+      "source": "/aviso-legal/",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/aviso-legal.html",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/aviso-legal/index.html",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Aviso-legal",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Aviso-legal/",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Aviso-legal.html",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Aviso-legal/index.html",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
       "source": "/legal",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/legal/",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/legal.html",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/legal/index.html",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Legal",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Legal/",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Legal.html",
+      "destination": "/privacidad.html#aviso-legal",
+      "permanent": true
+    },
+    {
+      "source": "/Legal/index.html",
       "destination": "/privacidad.html#aviso-legal",
       "permanent": true
     },
@@ -62,12 +387,157 @@
       "permanent": true
     },
     {
+      "source": "/contacto/",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contacto.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contacto/index.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contacto",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contacto/",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contacto.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contacto/index.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contact",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contact/",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contact.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contact/index.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
       "source": "/contact",
       "destination": "/#contacto",
       "permanent": true
     },
     {
+      "source": "/contact/",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contact/index.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contactar",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contactar/",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contactar.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/contactar/index.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contactar",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contactar/",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contactar.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Contactar/index.html",
+      "destination": "/#contacto",
+      "permanent": true
+    },
+    {
+      "source": "/Servicios",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Servicios/",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Servicios.html",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Servicios/index.html",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
       "source": "/servicios",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/servicios.html",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/index.html",
       "destination": "/#servicios",
       "permanent": true
     },
@@ -77,7 +547,97 @@
       "permanent": true
     },
     {
+      "source": "/services/",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/services/index.html",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Services",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Services/",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Services.html",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Services/index.html",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/Sobre-nosotros",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Sobre-nosotros/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Sobre-nosotros.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Sobre-nosotros/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
       "source": "/sobre-nosotros",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/sobre-nosotros/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/sobre-nosotros.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/sobre-nosotros/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Nosotros",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Nosotros/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Nosotros.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Nosotros/index.html",
       "destination": "/#sobre-nosotros",
       "permanent": true
     },
@@ -87,12 +647,257 @@
       "permanent": true
     },
     {
+      "source": "/nosotros/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/nosotros.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/nosotros/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Quienes-somos",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Quienes-somos/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Quienes-somos.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Quienes-somos/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/quienes-somos",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/quienes-somos/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/quienes-somos.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/quienes-somos/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about-us.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About-us",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About-us/",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About-us.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/About-us/index.html",
+      "destination": "/#sobre-nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/Formacion",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Formacion/",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Formacion.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Formacion/index.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
       "source": "/formacion",
       "destination": "/#formacion",
       "permanent": true
     },
     {
+      "source": "/formacion/",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/formacion.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/formacion/index.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Mentoria",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Mentoria/",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Mentoria.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Mentoria/index.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/mentoria",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/mentoria/",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/mentoria.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/mentoria/index.html",
+      "destination": "/#formacion",
+      "permanent": true
+    },
+    {
+      "source": "/Precio",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Precio/",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Precio.html",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Precio/index.html",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
       "source": "/precio",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/precio/",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/precio.html",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/precio/index.html",
       "destination": "/#precio",
       "permanent": true
     },
@@ -102,7 +907,97 @@
       "permanent": true
     },
     {
+      "source": "/precios/",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/precios.html",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/precios/index.html",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Precios",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Precios/",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Precios.html",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Precios/index.html",
+      "destination": "/#precio",
+      "permanent": true
+    },
+    {
+      "source": "/Faq",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/Faq/",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/Faq.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/Faq/index.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
       "source": "/faq",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/faq/",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/faq/index.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/Preguntas",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/Preguntas/",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/Preguntas.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/Preguntas/index.html",
       "destination": "/#faq",
       "permanent": true
     },
@@ -112,12 +1007,137 @@
       "permanent": true
     },
     {
+      "source": "/preguntas/",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/preguntas.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/preguntas/index.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/probar",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/probar/",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/probar.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/probar/index.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Probar",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Probar/",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Probar.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Probar/index.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/pruebalo",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/pruebalo/",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/pruebalo.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/pruebalo/index.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Pruebalo",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Pruebalo/",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Pruebalo.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Pruebalo/index.html",
+      "destination": "/#probar",
+      "permanent": true
+    },
+    {
+      "source": "/Sectores",
+      "destination": "/#sectores",
+      "permanent": true
+    },
+    {
+      "source": "/Sectores/",
+      "destination": "/#sectores",
+      "permanent": true
+    },
+    {
+      "source": "/Sectores.html",
+      "destination": "/#sectores",
+      "permanent": true
+    },
+    {
+      "source": "/Sectores/index.html",
+      "destination": "/#sectores",
+      "permanent": true
+    },
+    {
       "source": "/sectores",
       "destination": "/#sectores",
       "permanent": true
     },
     {
       "source": "/sectores/",
+      "destination": "/#sectores",
+      "permanent": true
+    },
+    {
+      "source": "/sectores.html",
+      "destination": "/#sectores",
+      "permanent": true
+    },
+    {
+      "source": "/sectores/index.html",
       "destination": "/#sectores",
       "permanent": true
     },
