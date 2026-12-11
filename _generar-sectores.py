@@ -208,7 +208,7 @@ def pagina(s):
 <meta name="keywords" content="{s['kw']}" />
 <meta name="author" content="MontAI" />
 <meta name="robots" content="index, follow" />
-<meta name="theme-color" content="#06070C" />
+<meta name="theme-color" content="#0b0a09" />
 <link rel="canonical" href="{url}" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -252,33 +252,27 @@ def pagina(s):
 
 {WA_ICON}
 
-<a class="float" href="{cta}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-  <svg><use href="#wa-icon"/></svg></a>
-
-<nav>
-  <div class="nav-in">
-    <a class="logo" href="/" aria-label="MontAI, ir al inicio">Mont<b>AI</b></a>
-    <div class="nav-links">
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
+    <nav class="topnav" aria-label="Principal">
       <a href="/#servicios">Servicios</a>
       <a href="/#probar">Pruébalo</a>
-      <a href="/#calculadora">Calculadora</a>
-      <a href="/#sectores">Sectores</a>
-      <a href="/#proceso">Cómo trabajamos</a>
-      <a href="/#precio">Precio</a>
+      <a href="/#sectores" aria-current="page">Sectores</a>
+      <a href="/#formacion">Formación</a>
+      <a href="/#sobre-nosotros">Sobre nosotros</a>
+      <a href="/#faq">Preguntas</a>
       <a href="/blog/">Blog</a>
-    </div>
-    <a class="btn btn-wa btn-sm" href="{cta}" target="_blank" rel="noopener">
-      <svg width="15" height="15" fill="#04240f"><use href="#wa-icon"/></svg> Probar gratis</a>
+      <a href="/#contacto">Contacto</a>
+    </nav>
+    <a class="top-cta" href="/#contacto">Hablemos →</a>
   </div>
-</nav>
+</header>
 
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <nav class="micro" style="margin-bottom:16px">
-        <a href="/" style="color:var(--tx3)">Inicio</a> <span style="color:var(--tx3)">/</span>
-        <span style="color:var(--gold)">{s['cat']}</span>
-      </nav>
+      <nav class="crumb" aria-label="Ruta"><a href="/">Inicio</a> / <a href="/#sectores">Sectores</a> / <span>{s['cat']}</span></nav>
       <span class="badge"><span class="dot"></span> {s['cat']}</span>
       <h1>{s['h1a']}<br><span class="grad">{s['h1b']}</span></h1>
       <p class="sub">{s['sub']}</p>
@@ -295,12 +289,12 @@ def pagina(s):
       <div class="chat">
         {chat_html(s['chat'])}
       </div>
-      <p class="ph-foot">Respuesta media: <strong style="color:var(--wa)">3 segundos</strong> · 24 h · 365 días</p>
+      <p class="ph-foot">Conversación de ejemplo</p>
     </div>
   </div>
 </header>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <div class="center"><span class="eyebrow">¿Te suena?</span>
       <h2>Lo que te está costando dinero<br><span class="grad">sin que aparezca en ninguna factura</span></h2></div>
@@ -310,9 +304,7 @@ def pagina(s):
   </div>
 </section>
 
-<hr class="hr">
-
-<section id="como">
+<section id="como" class="cream">
   <div class="wrap">
     <div class="center"><span class="eyebrow">Qué hace por ti</span>
       <h2>Un asistente que no duerme,<br><span class="grad">no olvida y no se pone malo</span></h2></div>
@@ -322,19 +314,17 @@ def pagina(s):
   </div>
 </section>
 
-<hr class="hr">
-
 <section>
   <div class="wrap">
     <div class="center"><span class="eyebrow">Cómo trabajamos</span>
-      <h2>De la primera llamada<br><span class="grad">a funcionando en 2 semanas</span></h2></div>
+      <h2>De la primera llamada<br><span class="grad">a funcionando en 7–14 días laborables</span></h2></div>
     <div class="steps">
       <div class="step rv"><h3>Diagnóstico gratuito</h3>
         <p>30 minutos. Miramos cómo trabajáis hoy y qué se puede quitar de en medio. Si no compensa, te lo decimos.</p>
         <span class="when">Día 1 · Gratis</span></div>
       <div class="step rv"><h3>Lo montamos y lo entrenamos</h3>
         <p>Configuramos el asistente con tu información real: servicios, horarios, precios y tono. Lo conectamos a tus herramientas.</p>
-        <span class="when">7–14 días hábiles</span></div>
+        <span class="when">7–14 días laborables</span></div>
       <div class="step rv"><h3>Funciona y lo afinamos</h3>
         <p>Empieza a atender de verdad. Revisamos conversaciones reales y lo ajustamos, con soporte y revisiones mensuales.</p>
         <span class="when">Después del arranque</span></div>
@@ -342,9 +332,7 @@ def pagina(s):
   </div>
 </section>
 
-<hr class="hr">
-
-<section>
+<section class="alt">
   <div class="wrap">
     <div class="center"><span class="eyebrow">Hablemos de dinero</span><h2>¿Cuánto cuesta?</h2>
       <p class="lead">La pregunta que todo el mundo tiene y casi nadie responde en su web.</p></div>
@@ -366,10 +354,8 @@ def pagina(s):
   </div>
 </section>
 
-<hr class="hr">
-
 <section>
-  <div class="wrap" style="max-width:820px">
+  <div class="wrap" style="max-width:900px">
     <div class="center"><span class="eyebrow">Dudas frecuentes</span>
       <h2>Lo que nos preguntáis<br><span class="grad">antes de dar el paso</span></h2></div>
     <div style="margin-top:34px">
@@ -390,10 +376,21 @@ def pagina(s):
 </section>
 
 <footer>
-  <div class="wrap f-in">
-    <a class="logo" href="/">Mont<b>AI</b></a>
-    <p>© 2026 MontAI · Automatización con IA para negocios en España</p>
-    <p><a href="/blog/">Blog</a> · <a href="/#sobre-nosotros">Sobre nosotros</a> · <a href="/#contacto">Contacto</a> · <a href="/privacidad.html#aviso-legal">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></p>
+  <div class="wrap foot">
+    <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
+    <span>Cáceres · España</span>
+    <a class="foot-contact" href="https://wa.me/34676085750" target="_blank" rel="noopener">WhatsApp +34 676 08 57 50</a>
+    <a class="foot-contact" href="mailto:montai@montai.es">montai@montai.es</a>
+    <span>© 2026 MontAI</span>
+    <nav aria-label="Pie de página">
+      <a href="/#servicios">Servicios</a>
+      <a href="/#formacion">Formación</a>
+      <a href="/#sobre-nosotros">Sobre nosotros</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#contacto">Contacto</a>
+      <a href="/privacidad.html#aviso-legal">Aviso legal</a>
+      <a href="/privacidad.html">Privacidad</a>
+    </nav>
   </div>
 </footer>
 
