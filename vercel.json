@@ -1142,6 +1142,186 @@
       "permanent": true
     },
     {
+      "source": "/agencia-ia-caceres",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/agencia-ia-caceres/",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/caceres",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/caceres/",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/Caceres",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/caceres.html",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/agencia-ia-en-caceres",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/agencia-ia-en-caceres.html",
+      "destination": "/agencia-ia-caceres.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes-de-ia",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes-de-ia.html",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes-de-ia/",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes.html",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes/",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes-ia",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes-ia.html",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/agentes-ia/",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/desarrollo-a-medida",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/desarrollo-a-medida.html",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/desarrollo-a-medida/",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/desarrollo",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/desarrollo.html",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/desarrollo/",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/automatizacion",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/automatizacion.html",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/automatizacion/",
+      "destination": "/servicios/desarrollo-a-medida.html",
+      "permanent": true
+    },
+    {
+      "source": "/consultoria",
+      "destination": "/servicios/consultoria-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/consultoria.html",
+      "destination": "/servicios/consultoria-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/consultoria/",
+      "destination": "/servicios/consultoria-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/consultoria-ia",
+      "destination": "/servicios/consultoria-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/consultoria-ia.html",
+      "destination": "/servicios/consultoria-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/consultoria-ia/",
+      "destination": "/servicios/consultoria-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/formacion-ia",
+      "destination": "/servicios/formacion-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/formacion-ia.html",
+      "destination": "/servicios/formacion-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/formacion-ia/",
+      "destination": "/servicios/formacion-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/:slug([a-z0-9-]+)",
+      "destination": "/servicios/:slug.html",
+      "permanent": true
+    },
+    {
       "source": "/sectores/:slug([a-z0-9-]+)",
       "destination": "/sectores/:slug.html",
       "permanent": true

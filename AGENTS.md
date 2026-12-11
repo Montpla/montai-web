@@ -49,16 +49,22 @@ index.html          Home. CSS propio embebido en <style>. NO usa Tailwind.
 404.html            Página de error (Vercel la sirve sola con estado 404). noindex.
 privacidad.html     Política de privacidad (RGPD)
 sectores/*.html     Páginas por sector. GENERADAS, no se editan a mano (ver §2.1)
+servicios/*.html    Una página por servicio (agentes, desarrollo, consultoría, formación). GENERADAS (§2.4)
+agencia-ia-caceres.html  Página local «Agencia de IA en Cáceres». GENERADA (§2.4)
 css/montai.css      Estilos compartidos de sectores/, blog/, privacidad y 404: el MISMO diseño que la
                     portada (paleta, tipografía, botones, cabecera .topbar y pie .foot). La home los
                     lleva en línea a propósito: es la página de entrada. Si cambias la cabecera o el
                     pie de la portada, cámbialos también aquí, en el HTML de esas páginas y en
                     _generar-sectores.py.
 _generar-sectores.py  Generador de sectores/. Los textos viven aquí.
+_generar-servicios.py Generador de servicios/ y de agencia-ia-caceres.html. Los textos viven aquí.
+_comun.py           Cabecera, pie, icono y piezas comunes de los generadores
+_cabecera_pie.py    Copia la cabecera y el pie de _comun.py al blog, privacidad y 404
+_generar-sitemap.py Regenera sitemap.xml (todas las páginas, con su fecha real)
 blog/index.html     Índice del blog
 blog/*.html         Artículos (misma plantilla, ver §5)
 blog/style.css      Lo propio del blog; se carga DESPUÉS de css/montai.css
-sitemap.xml         Hay que añadir cada artículo nuevo a mano
+sitemap.xml         GENERADO: ejecuta `python _generar-sitemap.py` tras añadir o cambiar páginas
 robots.txt
 llms.txt            Resumen del sitio para asistentes de IA (AI SEO). Ver §2.2
 vercel.json         Cabeceras de seguridad (CSP, X-Frame-Options...). Ver §2.3
@@ -83,8 +89,11 @@ clínica dental…`). Así se sabe desde qué página ha escrito cada persona si
 herramientas. No lo unifiques.
 
 **Añadir un sector:** copia un bloque de `SECTORES` en el script, cambia los textos, ejecuta el
-script y luego **cuatro cosas más a mano**: la URL en `sitemap.xml`, la línea en `llms.txt`, una
-tarjeta en la sección `#sectores` de `index.html`, y las comprobaciones de §8.
+script y luego: `python _generar-sitemap.py`, la línea en `llms.txt`, una tarjeta en la sección
+`#sectores` de `index.html`, la entrada en `SECTORES` de `_comun.py` y las comprobaciones de §8.
+Cada sector lleva sus propios títulos de sección, su paso 2, sus guías del blog y sus servicios
+relacionados (campos `pains_h2`, `servs_h2`, `paso2`, `guias`, `servicios_rel`): no los copies
+de otro sector, Google penaliza las páginas casi idénticas.
 
 ### 2.2. AI SEO (llms.txt, WebMCP, datos estructurados)
 
@@ -102,7 +111,10 @@ Se añadió en noviembre de 2026 a raíz de una auditoría SEO (77/100). Mantenl
   preguntas visibles** de `#faq`: si cambias una pregunta, cámbiala en los dos sitios.
 - **El FAQ no es un acordeón** a propósito: Google da menos peso al contenido oculto en
   `<details>`/pestañas. No lo vuelvas a plegar.
-- Title de la home ≤ 60 caracteres y meta description ≤ 160.
+- Title de la home ≤ 60 caracteres y meta description ≤ 160. H1 de la portada:
+  «Agencia de inteligencia artificial para negocios pequeños» (pedido por la auditoría SEO: el H1
+  debe decir qué somos). El JSON-LD de la organización lleva teléfono, calle de Cáceres y el
+  catálogo de los cuatro servicios con su URL, y **ningún `"price"`**.
 
 ### 2.3. Cabeceras de seguridad (`vercel.json`)
 
@@ -110,6 +122,22 @@ La CSP lista los únicos orígenes externos permitidos: Cloudinary y base44 (im�
 y `cdn.tailwindcss.com` (ya no lo usa ninguna página; se puede quitar). **Si una página nueva carga algo de otro dominio, hay
 que añadirlo a la CSP o el navegador lo bloqueará en silencio.** Después de publicar, abre la página
 y mira la consola: un error "Content Security Policy" significa que falta un origen.
+
+### 2.4. Páginas de servicio y de Cáceres
+
+Nacen de la auditoría SEO de diciembre de 2026: Google no tenía una URL propia para posicionar
+«consultoría de IA para pymes», «formación en IA para equipos» o «agencia de IA en Cáceres».
+`servicios/*.html` y `agencia-ia-caceres.html` **están generadas** por `_generar-servicios.py`:
+edita los textos allí y ejecuta `python _generar-servicios.py && python _generar-sitemap.py`.
+
+- Cada página tiene title (≤ 60), meta description (≤ 160), H1 propio y JSON-LD
+  (Service o ProfessionalService + BreadcrumbList + FAQPage que coincide con su FAQ visible).
+- **Sin precios** ni `"price"` en los datos estructurados (ni siquiera `"price": "0"`: Google lo
+  puede leer como servicio gratuito).
+- La portada enlaza a cada servicio desde su tarjeta («Todo sobre…») y el pie de todas las páginas
+  enlaza los cuatro servicios y la página de Cáceres.
+- Dirección pública: «Calle Marqués de Oquendo, Cáceres». No inventes número, código postal ni
+  horario: no los tenemos.
 
 ### Despliegue
 
@@ -241,7 +269,8 @@ Se publica **1 artículo por semana** sin intervención humana.
   `<div class="callout"><strong class="hl">Título:</strong> texto</div>`. **No uses clases de Tailwind.**
 - **Al publicar hay que tocar 4 ficheros:** el artículo nuevo, `blog/index.html` (copiar un `<li>` de
   `<ol class="post-list">` y ponerlo **el primero**: el más reciente va arriba y se ve más grande;
-  sube también el número de «N guías»), `sitemap.xml` (añadir `<url>`) y `llms.txt` (añadir una
+  sube también el número de «N guías», aquí y en la sección `#guias` de la portada),
+  `python _generar-sitemap.py` (usa el `dateModified` del artículo) y `llms.txt` (añadir una
   línea en "Guías del blog").
 - **Cada artículo debe llevar los dos scripts de analítica** en el `<head>` (ver §6). Si faltan,
   ese artículo no se mide.

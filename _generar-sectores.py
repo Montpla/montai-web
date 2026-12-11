@@ -16,6 +16,9 @@ desde que pagina te ha escrito cada persona.
 """
 import io, os, sys, datetime
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _comun import TOPBAR, FOOTER, SERVICIOS, SECTORES as SECTORES_URL, titulo_blog, lista_enlaces
+
 try: sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception: pass
 
@@ -26,6 +29,11 @@ WA = "https://wa.me/34676085750?text="
 SECTORES = [
  {
   "slug": "ia-para-clinicas-dentales",
+  "pains_h2": ('Lo que le cuesta a tu clínica', 'cada hueco que se queda vacío'),
+  "servs_h2": ('Un asistente para tu recepción', 'que no se cansa de dar citas'),
+  "paso2": 'Lo configuramos con los tratamientos, horarios y profesionales de tu clínica y lo conectamos a tu agenda. Lo pruebas tú antes que ningún paciente.',
+  "guias": ['ia-clinicas-dentales-agenda', 'reducir-ausencias-citas-recordatorios', 'chatbot-agendar-citas-automatico'],
+  "servicios_rel": ['/servicios/agentes-de-ia.html', '/servicios/consultoria-ia.html'],
   "cat": "Clínicas dentales",
   "title": "IA para clínicas dentales: menos ausencias | MontAI",
   "desc": "Un asistente de IA atiende el WhatsApp de tu clínica dental: da cita, confirma y recuerda. Menos huecos vacíos y una recepción libre del teléfono.",
@@ -73,6 +81,11 @@ SECTORES = [
  },
  {
   "slug": "ia-para-peluquerias-y-estetica",
+  "pains_h2": ('Lo que se te escapa', 'mientras tienes las manos ocupadas'),
+  "servs_h2": ('Tu salón reservando', 'aunque estés con una clienta'),
+  "paso2": 'Lo configuramos con tus servicios, duraciones, precios y profesionales, y lo conectamos a tu agenda. Lo pruebas tú antes que ninguna clienta.',
+  "guias": ['ia-peluquerias-centros-estetica', 'chatbot-agendar-citas-automatico', 'recuperar-clientes-perdidos-ia'],
+  "servicios_rel": ['/servicios/agentes-de-ia.html', '/servicios/formacion-ia.html'],
   "cat": "Peluquerías y estética",
   "title": "IA para peluquerías y estética: citas automáticas | MontAI",
   "desc": "Un asistente de IA contesta el WhatsApp de tu peluquería y da cita mientras trabajas. Sin parar lo que haces y sin perder clientas por no contestar.",
@@ -120,6 +133,11 @@ SECTORES = [
  },
  {
   "slug": "ia-para-asesorias-y-despachos",
+  "pains_h2": ('Lo que se come', 'tus horas facturables'),
+  "servs_h2": ('Un asistente para el despacho', 'que contesta lo de siempre'),
+  "paso2": 'Lo configuramos con tus servicios, tus plazos y la documentación que pides siempre, y lo conectamos a tus herramientas. Lo pruebas tú antes que ningún cliente.',
+  "guias": ['automatizacion-asesorias-despachos', 'cualificar-leads-automaticamente-ia', 'integrar-ia-con-tu-crm'],
+  "servicios_rel": ['/servicios/agentes-de-ia.html', '/servicios/desarrollo-a-medida.html'],
   "cat": "Asesorías y despachos",
   "title": "IA para asesorías: filtra consultas y gana horas | MontAI",
   "desc": "Un asistente de IA atiende el WhatsApp de tu asesoría, resuelve las preguntas de siempre y agenda el resto. Menos interrupciones, más horas facturables.",
@@ -188,6 +206,16 @@ def chat_html(msgs):
     return "\n        ".join(out)
 
 
+def explorar(s):
+    nombres = {u: l for u, _, l in SERVICIOS}
+    col = lambda t, items: ('    <div class="explore-col"><p class="eyebrow">%s</p>\n    <ul class="links">\n%s\n    </ul></div>'
+                            % (t, lista_enlaces(items)))
+    serv = [(u, nombres[u], "") for u in s["servicios_rel"]] + [("/agencia-ia-caceres.html", "Agencia de IA en Cáceres", "")]
+    otros = [(u, n, "") for u, n in SECTORES_URL if not u.endswith(s["slug"] + ".html")]
+    guias = [("/blog/%s.html" % g, titulo_blog(g), "") for g in s["guias"]] + [("/blog/", "Todas las guías →", "")]
+    return "\n".join([col("Servicios para tu sector", serv), col("Otros sectores", otros), col("Guías para tu sector", guias)])
+
+
 def pagina(s):
     url = "https://www.montai.es/sectores/%s.html" % s["slug"]
     cta = WA + q(s["ctatext"])
@@ -226,10 +254,9 @@ def pagina(s):
 {{"@context":"https://schema.org","@type":"Service",
 "name":"{s['cat']} — automatización con IA","serviceType":"{s['cat']}",
 "description":"{s['desc']}",
-"provider":{{"@type":"ProfessionalService","name":"MontAI","url":"https://www.montai.es"}},
+"provider":{{"@type":"ProfessionalService","@id":"https://www.montai.es/#organization","name":"MontAI","url":"https://www.montai.es/","address":{{"@type":"PostalAddress","addressLocality":"Cáceres","addressRegion":"Extremadura","addressCountry":"ES"}}}},
 "areaServed":{{"@type":"Country","name":"España"}},
-"url":"{url}",
-"offers":{{"@type":"Offer","description":"Diagnóstico gratuito","price":"0","priceCurrency":"EUR"}}}}
+"url":"{url}"}}
 </script>
 <script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -252,22 +279,7 @@ def pagina(s):
 
 {WA_ICON}
 
-<header class="topbar">
-  <div class="wrap topbar-in">
-    <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
-    <nav class="topnav" aria-label="Principal">
-      <a href="/#servicios">Servicios</a>
-      <a href="/#probar">Pruébalo</a>
-      <a href="/#sectores" aria-current="page">Sectores</a>
-      <a href="/#formacion">Formación</a>
-      <a href="/#sobre-nosotros">Sobre nosotros</a>
-      <a href="/#faq">Preguntas</a>
-      <a href="/blog/">Blog</a>
-      <a href="/#contacto">Contacto</a>
-    </nav>
-    <a class="top-cta" href="/#contacto">Hablemos →</a>
-  </div>
-</header>
+{TOPBAR("Sectores")}
 
 <header class="hero">
   <div class="wrap hero-grid">
@@ -297,7 +309,7 @@ def pagina(s):
 <section class="alt">
   <div class="wrap">
     <div class="center"><span class="eyebrow">¿Te suena?</span>
-      <h2>Lo que te está costando dinero<br><span class="grad">sin que aparezca en ninguna factura</span></h2></div>
+      <h2>{s['pains_h2'][0]}<br><span class="grad">{s['pains_h2'][1]}</span></h2></div>
     <div class="g3">
 {pains}
     </div>
@@ -307,7 +319,7 @@ def pagina(s):
 <section id="como" class="cream">
   <div class="wrap">
     <div class="center"><span class="eyebrow">Qué hace por ti</span>
-      <h2>Un asistente que no duerme,<br><span class="grad">no olvida y no se pone malo</span></h2></div>
+      <h2>{s['servs_h2'][0]}<br><span class="grad">{s['servs_h2'][1]}</span></h2></div>
     <div class="g2">
 {servs}
     </div>
@@ -323,7 +335,7 @@ def pagina(s):
         <p>30 minutos. Miramos cómo trabajáis hoy y qué se puede quitar de en medio. Si no compensa, te lo decimos.</p>
         <span class="when">Día 1 · Gratis</span></div>
       <div class="step rv"><h3>Lo montamos y lo entrenamos</h3>
-        <p>Configuramos el asistente con tu información real: servicios, horarios, precios y tono. Lo conectamos a tus herramientas.</p>
+        <p>{s['paso2']}</p>
         <span class="when">7–14 días laborables</span></div>
       <div class="step rv"><h3>Funciona y lo afinamos</h3>
         <p>Empieza a atender de verdad. Revisamos conversaciones reales y lo ajustamos, con soporte y revisiones mensuales.</p>
@@ -364,6 +376,12 @@ def pagina(s):
   </div>
 </section>
 
+<section class="alt explore">
+  <div class="wrap explore-grid">
+{explorar(s)}
+  </div>
+</section>
+
 <section class="final">
   <div class="wrap">
     <span class="badge"><span class="dot"></span> Sin formularios · sin compromiso</span>
@@ -375,24 +393,7 @@ def pagina(s):
   </div>
 </section>
 
-<footer>
-  <div class="wrap foot">
-    <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
-    <span>Cáceres · España</span>
-    <a class="foot-contact" href="https://wa.me/34676085750" target="_blank" rel="noopener">WhatsApp +34 676 08 57 50</a>
-    <a class="foot-contact" href="mailto:montai@montai.es">montai@montai.es</a>
-    <span>© 2026 MontAI</span>
-    <nav aria-label="Pie de página">
-      <a href="/#servicios">Servicios</a>
-      <a href="/#formacion">Formación</a>
-      <a href="/#sobre-nosotros">Sobre nosotros</a>
-      <a href="/blog/">Blog</a>
-      <a href="/#contacto">Contacto</a>
-      <a href="/privacidad.html#aviso-legal">Aviso legal</a>
-      <a href="/privacidad.html">Privacidad</a>
-    </nav>
-  </div>
-</footer>
+{FOOTER()}
 
 <script>
 (function(){{var e=document.querySelectorAll('.rv');

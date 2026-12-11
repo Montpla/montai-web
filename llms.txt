@@ -4,19 +4,27 @@
 
 Datos clave:
 
-- Agentes de IA: agente para WhatsApp que atiende 24/7, agenda citas y hace seguimiento de clientes, conectado a Google Calendar, CRM, hojas de cálculo, correo, n8n o Make.
+- Agentes de IA: agente para WhatsApp (solo WhatsApp: no atiende teléfono, web ni redes) que atiende a cualquier hora, agenda citas y hace seguimiento de clientes, conectado a Google Calendar, CRM, hojas de cálculo, correo, n8n o Make.
 - Desarrollo a medida: automatizaciones de procesos, aplicaciones, webs y herramientas internas con IA, conectadas a lo que ya usa el negocio.
 - Consultoría y estrategia: diagnóstico del negocio y plan de qué hacer con IA, con qué herramientas y en qué orden.
 - Formación y mentoría: sesiones individuales o en grupos pequeños para que el equipo use la IA en su día a día.
 - Proceso: diagnóstico gratuito de 30 minutos → implantación y entrenamiento del agente → seguimiento y ajustes. Plazos típicos: un agente de WhatsApp, 7–14 días laborables; un desarrollo a medida, 2–4 semanas según las integraciones; el plan de consultoría, 5 días laborables tras el diagnóstico; un taller de formación, en una semana (programa completo en 4 sesiones).
 - Precio: presupuesto cerrado tras el diagnóstico gratuito, sin cuotas sorpresa. MontAI no publica tarifas porque dependen de cada proyecto.
-- Ámbito: toda España, en remoto. Idioma: español.
+- Ámbito: base en Cáceres (calle Marqués de Oquendo); trabaja con negocios de Cáceres y, en remoto, de toda España. Idioma: español.
 - Contacto: WhatsApp +34 676 08 57 50 (https://wa.me/34676085750) · montai@montai.es
 
 ## Páginas principales
 
 - [Inicio](https://www.montai.es/): los cuatro servicios de MontAI, cómo probar el agente, calculadora de lo que cuesta no contestar a tiempo, proceso, precio y preguntas frecuentes
 - [Sobre MontAI y contacto](https://www.montai.es/#sobre-nosotros): quiénes somos y cómo contactar
+- [Agencia de IA en Cáceres](https://www.montai.es/agencia-ia-caceres.html): dónde está MontAI, con quién trabaja y cómo empezar
+
+## Servicios
+
+- [Agentes de IA para WhatsApp](https://www.montai.es/servicios/agentes-de-ia.html): atiende el WhatsApp del negocio, da citas en Google Calendar y pasa a una persona lo que lo necesita; 7–14 días laborables
+- [Automatización y desarrollo a medida](https://www.montai.es/servicios/desarrollo-a-medida.html): automatizaciones con n8n, Make o código propio, documentos que se leen solos y herramientas internas; 2–4 semanas
+- [Consultoría y estrategia de IA](https://www.montai.es/servicios/consultoria-ia.html): diagnóstico gratuito de 30 minutos y plan por prioridades en 5 días laborables
+- [Formación y mentoría en IA](https://www.montai.es/servicios/formacion-ia.html): talleres con los casos reales del equipo; taller en una semana, programa en 4 sesiones
 - [Blog](https://www.montai.es/blog/): guías prácticas sobre automatización con IA para negocios
 
 ## Soluciones por sector
@@ -29,6 +37,9 @@ Datos clave:
 
 - [Qué es un agente de IA y cómo ayuda a tu empresa](https://www.montai.es/blog/que-es-un-agente-de-ia.html)
 - [IA para pequeños negocios: por dónde empezar](https://www.montai.es/blog/ia-para-pequenos-negocios-empezar.html)
+- [Atención al cliente multicanal con IA](https://www.montai.es/blog/atencion-cliente-multicanal-ia.html)
+- [Cómo mantener el tono humano usando IA](https://www.montai.es/blog/mantener-tono-humano-con-ia.html)
+- [Automatización con IA para asesorías y despachos](https://www.montai.es/blog/automatizacion-asesorias-despachos.html)
 - [Cómo automatizar la atención al cliente con IA 24/7](https://www.montai.es/blog/automatizar-atencion-cliente-ia.html)
 - [Cómo automatizar WhatsApp y Telegram para tu negocio](https://www.montai.es/blog/automatizar-whatsapp-telegram-negocio.html)
 - [Chatbot para agendar citas automáticamente con IA](https://www.montai.es/blog/chatbot-agendar-citas-automatico.html)

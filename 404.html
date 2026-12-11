@@ -29,7 +29,10 @@
     'sobre-nosotros':'/#sobre-nosotros',nosotros:'/#sobre-nosotros','quienes-somos':'/#sobre-nosotros',about:'/#sobre-nosotros','about-us':'/#sobre-nosotros',
     formacion:'/#formacion',mentoria:'/#formacion','aviso-legal':'/privacidad.html#aviso-legal',legal:'/privacidad.html#aviso-legal',
     privacidad:'/privacidad.html',privacy:'/privacidad.html',precio:'/#precio',precios:'/#precio',faq:'/#faq',preguntas:'/#faq',
-    probar:'/#probar',pruebalo:'/#probar',sectores:'/#sectores',blog:'/blog/',inicio:'/',home:'/',index:'/'};
+    probar:'/#probar',pruebalo:'/#probar',sectores:'/#sectores',blog:'/blog/',inicio:'/',home:'/',index:'/',
+    caceres:'/agencia-ia-caceres.html','agencia-ia-caceres':'/agencia-ia-caceres.html',agentes:'/servicios/agentes-de-ia.html','agentes-de-ia':'/servicios/agentes-de-ia.html',
+    desarrollo:'/servicios/desarrollo-a-medida.html','desarrollo-a-medida':'/servicios/desarrollo-a-medida.html',automatizacion:'/servicios/desarrollo-a-medida.html',
+    consultoria:'/servicios/consultoria-ia.html','consultoria-ia':'/servicios/consultoria-ia.html','formacion-ia':'/servicios/formacion-ia.html'};
   try{
     var parts=decodeURIComponent(location.pathname).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
       .replace(/(\/index)?\.html?$/,'').split('/').filter(Boolean);
@@ -74,7 +77,8 @@
       <p>No pasa nada: esto es lo que probablemente buscabas.</p>
       <ul>
         <li><a href="/">Inicio</a>: qué hacemos y cómo trabajamos.</li>
-        <li><a href="/#servicios">Servicios</a>: agentes de IA, desarrollo a medida, consultoría y formación.</li>
+        <li>Servicios: <a href="/servicios/agentes-de-ia.html">agentes de IA</a>, <a href="/servicios/desarrollo-a-medida.html">desarrollo a medida</a>, <a href="/servicios/consultoria-ia.html">consultoría</a> y <a href="/servicios/formacion-ia.html">formación</a>.</li>
+        <li><a href="/agencia-ia-caceres.html">Agencia de IA en Cáceres</a>: quiénes somos y dónde estamos.</li>
         <li><a href="/#probar">Prueba nuestro agente de WhatsApp</a>.</li>
         <li>Sectores: <a href="/sectores/ia-para-clinicas-dentales.html">clínicas dentales</a>, <a href="/sectores/ia-para-peluquerias-y-estetica.html">peluquerías y estética</a> y <a href="/sectores/ia-para-asesorias-y-despachos.html">asesorías y despachos</a>.</li>
         <li><a href="/blog/">Blog</a>: guías prácticas de IA para negocios.</li>
@@ -90,15 +94,19 @@
 <footer>
   <div class="wrap foot">
     <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
-    <span>Cáceres · España</span>
+    <a href="/agencia-ia-caceres.html">Agencia de IA en Cáceres · España</a>
     <a class="foot-contact" href="https://wa.me/34676085750" target="_blank" rel="noopener">WhatsApp +34 676 08 57 50</a>
     <a class="foot-contact" href="mailto:montai@montai.es">montai@montai.es</a>
-    <span>© 2026 MontAI</span>
-    <nav aria-label="Pie de página">
-      <a href="/#servicios">Servicios</a>
-      <a href="/#formacion">Formación</a>
-      <a href="/#sobre-nosotros">Sobre nosotros</a>
+    <span>© <span id="year">2026</span> MontAI</span>
+    <nav aria-label="Servicios">
+      <a href="/servicios/agentes-de-ia.html">Agentes de IA</a>
+      <a href="/servicios/desarrollo-a-medida.html">Desarrollo a medida</a>
+      <a href="/servicios/consultoria-ia.html">Consultoría</a>
+      <a href="/servicios/formacion-ia.html">Formación</a>
       <a href="/blog/">Blog</a>
+    </nav>
+    <nav aria-label="Pie de página">
+      <a href="/#sobre-nosotros">Sobre nosotros</a>
       <a href="/#contacto">Contacto</a>
       <a href="/privacidad.html#aviso-legal">Aviso legal</a>
       <a href="/privacidad.html">Privacidad</a>
