@@ -49,8 +49,11 @@ index.html          Home. CSS propio embebido en <style>. NO usa Tailwind.
 404.html            Página de error (Vercel la sirve sola con estado 404). noindex.
 privacidad.html     Política de privacidad (RGPD)
 sectores/*.html     Páginas por sector. GENERADAS, no se editan a mano (ver §2.1)
-css/montai.css      Estilos compartidos, usados por sectores/, blog/ y privacidad. La home los lleva
-                    en línea a propósito: es la página de entrada.
+css/montai.css      Estilos compartidos de sectores/, blog/, privacidad y 404: el MISMO diseño que la
+                    portada (paleta, tipografía, botones, cabecera .topbar y pie .foot). La home los
+                    lleva en línea a propósito: es la página de entrada. Si cambias la cabecera o el
+                    pie de la portada, cámbialos también aquí, en el HTML de esas páginas y en
+                    _generar-sectores.py.
 _generar-sectores.py  Generador de sectores/. Los textos viven aquí.
 blog/index.html     Índice del blog
 blog/*.html         Artículos (misma plantilla, ver §5)
@@ -129,8 +132,9 @@ Ya ha pasado que un artículo quedara commiteado pero sin subir y nadie se enter
 
 Portada de diciembre de 2026 hecha sobre **una maqueta que diseñó el propio dueño** («La IA, puesta a
 trabajar en tu negocio») y adaptada a MontAI. Noche cálida: negro tostado, ámbar y naranja, un bloque
-crema para sectores y una lámina holográfica interactiva en el héroe. El blog, los sectores y la
-privacidad siguen con `css/montai.css` (misma tipografía, ámbar algo más claro).
+crema para sectores y una lámina holográfica interactiva en el héroe. El blog, los sectores, la
+privacidad y la 404 usan `css/montai.css`, que replica ese mismo diseño (cabecera y pie idénticos a
+los de la portada, bloque crema en «Qué hace por ti» de cada sector, sin brillos naranjas de fondo).
 
 - Portada: fondo `#0b0a09`, texto `#f6f0e3`, acentos **ámbar** `#ffa028` y **naranja** `#ff6b1a`,
   bloque crema `#f3ead9`. El verde de WhatsApp `#25D366` solo en botones/enlaces de WhatsApp.
@@ -192,7 +196,7 @@ sin `.html` (`/privacidad`, `/sectores/<slug>`, `/blog/<slug>`), secciones suelt
 ## 4. Reglas de contenido (no negociables)
 
 **Canal de contacto: WhatsApp** (y el email como alternativa para quien no quiera escribir por
-WhatsApp). Los CTA genéricos (menú, botón flotante, cierre) llevan este enlace:
+WhatsApp). Los CTA genéricos (cierre, pie) llevan este enlace:
 
 ```
 https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio
@@ -201,7 +205,7 @@ https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20qu
 - Los CTA específicos (pruebas de `#probar`, calculadora, diagnóstico, «mi sector no está») llevan
   **su propio texto precargado** a propósito: así se sabe desde dónde escribe cada persona, igual
   que en las páginas de sector. No los unifiques.
-- El icono es el símbolo SVG `#wa-icon`; en sectores y blog el botón flotante usa la clase `float`; la portada no lleva flotante (el botón «Hablemos» de la barra fija hace ese papel).
+- El icono es el símbolo SVG `#wa-icon`. **Ninguna página lleva botón flotante**: el botón «Hablemos →» de la barra fija (a `/#contacto`) hace ese papel en toda la web.
 - **Nunca** introduzcas enlaces `t.me` ni clases `tg-icon` / `tg-float`. La web usó Telegram hasta
   julio de 2026 y quedan referencias en documentación antigua: ignóralas.
 - Matiz: en el **texto** de un artículo sí se puede mencionar Telegram como tema (el bot también lo
