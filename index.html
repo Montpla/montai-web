@@ -9,7 +9,7 @@
 <meta name="keywords" content="agencia de inteligencia artificial, agencia IA, desarrollo a medida con IA, consultoría de IA, formación en IA, agente IA WhatsApp, automatizar WhatsApp negocio, atención al cliente 24/7, chatbot para empresas, automatización con IA, agendar citas automático, MontAI" />
 <meta name="author" content="MontAI" />
 <meta name="robots" content="index, follow" />
-<meta name="theme-color" content="#070809" />
+<meta name="theme-color" content="#0b0a09" />
 <script>document.documentElement.classList.add('js')</script>
 <link rel="canonical" href="https://www.montai.es/" />
 
@@ -21,13 +21,13 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.montai.es/" />
-<meta property="og:title" content="Tu negocio, cerrado. La IA, trabajando." />
+<meta property="og:title" content="La IA, puesta a trabajar en tu negocio | MontAI" />
 <meta property="og:description" content="Agencia de IA para negocios: agentes de WhatsApp, desarrollo a medida, consultoría y formación. Prueba nuestro agente real." />
 <meta property="og:image" content="https://www.montai.es/og-image.png" />
 <meta property="og:locale" content="es_ES" />
 <meta property="og:site_name" content="MontAI" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Tu negocio, cerrado. La IA, trabajando." />
+<meta name="twitter:title" content="La IA, puesta a trabajar en tu negocio | MontAI" />
 <meta name="twitter:description" content="Agencia de IA para negocios: agentes de WhatsApp, desarrollo a medida, consultoría y formación." />
 <meta name="twitter:image" content="https://www.montai.es/og-image.png" />
 
@@ -254,406 +254,359 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/img/noche-local-cerrado-1920.webp" media="(min-width:701px)">
-<link rel="preload" as="image" href="/img/noche-local-cerrado-900.webp" media="(max-width:700px)">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
 <style>
 /* ─────────────────────────────────────────────────────────────
-   MontAI · portada «Una noche cualquiera»
-   Dirección: cinematográfica nocturna. Ver AGENTS.md §3.
-   Negro de calle mojada, ámbar de farola, verde WhatsApp solo en el CTA.
+   MontAI · portada «La IA, puesta a trabajar» (maqueta del dueño, adaptada)
+   Ver AGENTS.md §3. Noche cálida: negro tostado, ámbar y naranja,
+   bloque crema para sectores, verde WhatsApp solo en los CTA de WhatsApp.
    ───────────────────────────────────────────────────────────── */
 :root{
-  --bg:#070809; --bg2:#0D0F12; --bg3:#14171C;
-  --tx:#F2EEE6; --tx2:#BDB7AC; --tx3:#948E84;
-  --amber:#FFB547; --amber2:#FF8A1F; --amber-dim:rgba(255,181,71,.14);
-  --wa:#25D366; --wa-ink:#05331A;
-  --line:rgba(242,238,230,.12); --line2:rgba(242,238,230,.22);
+  --void:#050508; --glow1:#121521; --glow2:#090a10;
+  --bg:#0b0a09; --bg2:#100e0c; --panel:#161310; --panel2:#1c1814;
+  --cream:#f3ead9; --cream2:#e9dcc2; --ink:#f6f0e3; --muted:#b9ab94; --faint:#8f826d;
+  --amber:#ffa028; --orange:#ff6b1a; --wa:#25d366; --wa-dark:#128c4b; --red:#ff3b30;
+  --line:rgba(243,234,217,.14); --line2:rgba(243,234,217,.26);
   --cond:'Archivo','Arial Narrow',sans-serif;
+  --sans:'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
-  --wrap:1280px;
-  --ease:cubic-bezier(.2,.75,.15,1);
+  --pad:clamp(20px,5vw,64px); --max:1240px; --r:18px;
 }
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{font-family:var(--cond);font-stretch:100%;background:var(--bg);color:var(--tx);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:var(--amber);color:#1a1206}
 a{color:inherit}
-img,svg{display:block;max-width:100%}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
-.skip{position:absolute;left:-9999px;top:8px;background:var(--amber);color:#000;padding:10px 16px;border-radius:6px;z-index:200}
-.skip:focus{left:12px}
-:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:4px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:99;background:var(--amber);color:#241300;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.label{font-family:var(--mono);font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--amber);margin:0 0 18px}
+.label::before{content:"— "}
+h1,h2,h3{font-family:var(--cond);font-stretch:70%;text-transform:uppercase;line-height:.94;margin:0;font-weight:800;letter-spacing:.005em;text-wrap:balance}
+h2{font-size:clamp(2.35rem,5.6vw,4.7rem);overflow-wrap:break-word}
+h2 .amber{color:var(--amber)} h2 .orange{color:var(--orange)}
+.lead{color:var(--muted);font-size:clamp(1.02rem,1.6vw,1.2rem);max-width:38em}
+.lead strong{color:var(--ink)}
+section{padding:clamp(72px,11vw,140px) 0;position:relative}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 26px;font-weight:700;
+  font-size:1rem;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .15s ease,border-color .15s ease,color .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--wa);color:#062b16}
+.btn-wa:hover{background:#3be07c}
+.btn-main{background:var(--amber);color:#241300}
+.btn-main:hover{background:#ffb84d}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+.btn svg{width:20px;height:20px;flex:none;fill:currentColor}
 
-/* grano de película por encima de todo */
-.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:150;opacity:.07;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  animation:grain 1.2s steps(6) infinite}
-@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(11,10,9,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:18px;height:62px}
+.brand{font-family:var(--cond);font-stretch:72%;font-weight:800;font-size:1.6rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;line-height:1}
+.brand i{font-style:normal;color:var(--amber)}
+.topnav{display:flex;gap:26px;margin-left:auto}
+.topnav a{color:var(--muted);text-decoration:none;font-size:.92rem;display:inline-flex;align-items:center;min-height:36px}
+.topnav a:hover{color:var(--amber)}
+.top-cta{margin-left:6px;background:var(--wa);color:#062b16;font-weight:700;text-decoration:none;
+  border-radius:999px;padding:9px 18px;display:inline-flex;align-items:center;gap:8px;font-size:.92rem}
+.top-cta:hover{background:#3be07c}
+.top-cta svg{width:17px;height:17px;fill:currentColor}
+@media(max-width:960px){.topnav{display:none}.top-cta{margin-left:auto}}
 
-/* ── tipografía ── */
-.disp{font-family:var(--cond);font-stretch:68%;font-weight:800;text-transform:uppercase;line-height:.86;letter-spacing:-.01em}
-h2.disp{font-size:clamp(3rem,8.4vw,7.6rem)}
-.amber{color:var(--amber)}
-.outline{color:transparent;-webkit-text-stroke:1.5px var(--tx)}
-.mono{font-family:var(--mono);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
-.kicker{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:28px}
-.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 14px var(--amber)}
-.lead{font-size:clamp(1.08rem,1.4vw,1.28rem);color:var(--tx2);max-width:34em;font-stretch:100%;line-height:1.55}
-.lead strong{color:var(--tx);font-weight:600}
+/* ---------- hero ---------- */
+.hero{padding:clamp(30px,5vw,60px) 0 clamp(56px,8vw,96px);overflow:hidden;
+  background:radial-gradient(1100px 620px at 78% 8%,rgba(255,122,26,.13),transparent 60%),
+             radial-gradient(900px 700px at 8% 90%,rgba(255,160,40,.07),transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4.5vw,64px);align-items:center}
+.live{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:.8rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);flex-wrap:wrap;margin:0}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--red);flex:none;
+  box-shadow:0 0 0 0 rgba(255,59,48,.55);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,59,48,0)}100%{box-shadow:0 0 0 0 rgba(255,59,48,0)}}
+.clock{white-space:nowrap;font-family:var(--mono);font-size:clamp(2.6rem,6vw,4.4rem);font-weight:500;letter-spacing:.02em;
+  color:var(--ink);line-height:1;margin:18px 0 6px;font-variant-numeric:tabular-nums}
+.clock small{font-size:.27em;color:var(--amber);letter-spacing:.18em;vertical-align:.9em;margin-left:10px}
+.clock-note{color:var(--faint);font-size:.95rem;margin:0 0 30px;min-height:1.5em}
+h1{font-size:clamp(3rem,5.6vw,5.4rem);letter-spacing:-.01em;line-height:.9;text-wrap:wrap}
+h1 .l2{color:var(--amber);display:block}
+h1 .l3{color:var(--orange);display:block}
+.hero-sub{color:var(--muted);font-size:clamp(1.05rem,1.7vw,1.22rem);max-width:33em;margin:26px 0 34px}
+.hero-sub strong{color:var(--ink);font-weight:600}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-points{display:flex;gap:26px 34px;flex-wrap:wrap;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
+.hero-points div{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.hero-points b{display:block;font-family:var(--cond);font-stretch:72%;font-size:1.8rem;letter-spacing:.02em;color:var(--ink);text-transform:uppercase;line-height:1.1}
+@media(max-width:560px){.clock{font-size:2.6rem}.clock small{display:none}.label{letter-spacing:.2em}}
 
-/* ── botones ── */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font:600 1.02rem/1 var(--cond);letter-spacing:.01em;padding:19px 28px;border-radius:999px;text-decoration:none;cursor:pointer;border:0;white-space:nowrap;transition:transform .3s var(--ease),box-shadow .3s,background .3s,color .3s}
-/* El botón de WhatsApp es SÓLIDO y es el único verde: es el que convierte. */
-.btn-wa{background:var(--wa);color:var(--wa-ink);box-shadow:0 0 0 0 rgba(37,211,102,.5),0 14px 34px -12px rgba(37,211,102,.7)}
-.btn-wa svg{width:21px;height:21px;fill:var(--wa-ink)}
-.btn-wa:hover{transform:translateY(-3px);background:#35e57c;box-shadow:0 0 0 6px rgba(37,211,102,.16),0 20px 40px -14px rgba(37,211,102,.8)}
-.btn-ghost{color:var(--tx);box-shadow:inset 0 0 0 1px var(--line2);background:rgba(7,8,9,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.btn-ghost:hover{box-shadow:inset 0 0 0 1px var(--tx)}
-.btn-sm{padding:12px 18px;font-size:.92rem}
-.btn-sm svg{width:17px;height:17px}
+/* lámina interactiva */
+.stage{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line2);
+  aspect-ratio:4/3.35;background:radial-gradient(120% 120% at 50% 38%,var(--glow1) 0%,var(--glow2) 62%,var(--void) 100%);
+  box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+.stage canvas.grabbing{cursor:grabbing}
+.stage .grain{position:absolute;inset:0;pointer-events:none;opacity:.44;mix-blend-mode:soft-light;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.stage .vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(115% 115% at 50% 45%,transparent 55%,rgba(0,0,0,.62) 100%)}
+.stage .poster{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;
+  padding:32px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.18em;color:#cbbfa5;line-height:1.9;
+  background:linear-gradient(135deg,#232a3d,#141824 45%,#2a1430 75%,#3a1626)}
+.stage.no-webgl .poster{display:flex}
+.stage-reset{position:absolute;right:14px;bottom:14px;z-index:3;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line2);background:rgba(10,10,14,.55);color:var(--cream);font-size:1.15rem;
+  display:flex;align-items:center;justify-content:center;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.stage-reset:hover{border-color:var(--amber);color:var(--amber)}
+.stage.no-webgl .stage-reset,.stage.no-webgl .stage-hint{display:none}
+.stage-tag,.stage-hint{position:absolute;left:16px;z-index:3;font-family:var(--mono);font-size:.66rem;
+  letter-spacing:.3em;text-transform:uppercase;color:rgba(243,234,217,.62);pointer-events:none;margin:0}
+.stage-tag{top:14px}
+.stage-hint{bottom:18px;letter-spacing:.22em;color:rgba(243,234,217,.5)}
+@media(max-width:960px){.hero-grid{grid-template-columns:minmax(0,1fr)}.stage{aspect-ratio:4/3.1}}
 
-/* ── nav ── */
-nav{position:fixed;inset:0 0 auto;z-index:100;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
-nav.solid{background:rgba(7,8,9,.78);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-color:var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
-.logo{font:800 1.5rem/1 var(--cond);font-stretch:72%;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:2px}
-.logo i{font-style:normal;color:var(--amber)}
-.links{display:flex;gap:30px;font-size:.95rem;font-weight:500}
-.links a{text-decoration:none;color:var(--tx2);transition:color .2s}
-.links a:hover{color:var(--tx)}
-@media(max-width:960px){.links{display:none}}
+/* ---------- servicios ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:52px}
+.svc{border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3.4vw,40px);background:var(--panel);display:flex;flex-direction:column}
+.svc .num{font-family:var(--mono);color:var(--amber);font-size:.85rem;letter-spacing:.3em;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.svc h3{font-size:clamp(1.9rem,3.4vw,2.7rem);margin:16px 0 12px}
+.svc p{color:var(--muted);margin:0}
+.svc ul{margin:20px 0 0;padding:0;list-style:none}
+.svc li{padding:9px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.97rem;display:flex;gap:10px}
+.svc li::before{content:"→";color:var(--amber);flex:none}
+.svc .go{margin-top:auto;padding-top:22px;color:var(--amber);font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center;align-self:flex-start;min-height:44px}
+.svc .go:hover{color:#ffc06b}
+.svc.featured{grid-column:1/-1;background:linear-gradient(120deg,#1e1710,#171310 55%);border-color:rgba(255,160,40,.4);
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px)}
+.svc.featured>div:first-child{display:flex;flex-direction:column}
+.svc.featured h3{font-size:clamp(2.4rem,5vw,4rem)}
+.badge{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;
+  color:#1a1206;background:var(--amber);border-radius:999px;padding:5px 13px}
+.chat-mini{background:#0d1512;border:1px solid rgba(37,211,102,.28);border-radius:16px;padding:20px;align-self:center}
+.chat-mini .cm-head{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid rgba(243,234,217,.1);font-size:.9rem;color:var(--muted)}
+.chat-mini .cm-head b{display:block;color:var(--ink);font-size:.95rem}
+.chat-mini .avatar{width:34px;height:34px;border-radius:50%;background:var(--wa-dark);display:flex;align-items:center;justify-content:center;color:#dfffe9;font-weight:800;font-family:var(--cond);flex:none}
+.chat-mini .cm-foot{margin:14px 0 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.bubble{max-width:86%;padding:10px 14px;border-radius:14px;margin-top:12px;font-size:.95rem;line-height:1.45;color:var(--ink)}
+.bubble.in{background:#292219;border-bottom-left-radius:4px}
+.bubble.out{background:#5a3a08;margin-left:auto;border-bottom-right-radius:4px}
+.bubble time{display:block;text-align:right;font-size:.68rem;color:rgba(246,240,227,.55);margin-top:4px;font-family:var(--mono)}
+@media(max-width:860px){.svc-grid{grid-template-columns:minmax(0,1fr)}.svc.featured{grid-template-columns:minmax(0,1fr)}}
 
-/* ── HERO ── */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.hero-bg{position:absolute;inset:0;z-index:-2}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.12);animation:kb 22s var(--ease) forwards}
-@keyframes kb{to{transform:scale(1.0)}}
-/* La foto se oscurece y lleva una sombra detrás del texto para que el titular blanco no se pierda */
-.hero-bg img{filter:brightness(.62) saturate(.9)}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(90deg,rgba(7,8,9,.78) 0%,rgba(7,8,9,.5) 45%,rgba(7,8,9,.12) 80%),
-             linear-gradient(180deg,rgba(7,8,9,.6) 0%,rgba(7,8,9,.25) 28%,rgba(7,8,9,.45) 55%,rgba(7,8,9,.96) 92%),
-             radial-gradient(120% 80% at 0% 100%,rgba(7,8,9,.85),transparent 60%)}
-.hero h1,.hero .lead{text-shadow:0 2px 24px rgba(0,0,0,.6)}
-.rain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35}
-.hero-in{width:100%;padding-bottom:clamp(40px,7vh,90px);padding-top:120px}
-.timecode{position:absolute;top:96px;right:clamp(20px,4vw,48px);text-align:right;font-family:var(--mono);color:var(--tx2);font-size:.78rem;letter-spacing:.14em;line-height:1.8}
-.timecode b{display:block;font-weight:500;font-size:1.05rem;color:var(--tx);letter-spacing:.06em}
-.rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3b30;margin-right:8px;animation:rec 1.6s infinite}
-@keyframes rec{50%{opacity:.2}}
-.hero h1{font-size:clamp(3.4rem,min(9.2vw,15.5vh),9.6rem);margin-bottom:26px}
-.hero h1 .l{display:block;overflow:hidden;padding-bottom:.04em}
-.hero h1 .l>span{display:block;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
-.hero h1 .l:nth-child(2)>span{animation-delay:.12s}
-.hero h1 .l:nth-child(3)>span{animation-delay:.6s}
-@keyframes up{to{transform:none}}
-.hero-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:30px 60px}
-.hero .lead{opacity:0;animation:fade 1s .9s forwards}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;opacity:0;animation:fade 1s 1.05s forwards}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-/* notificación que entra en escena */
-.notif{width:min(360px,100%);border-radius:20px;padding:14px 16px;background:rgba(30,32,36,.72);backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),0 30px 60px -20px rgba(0,0,0,.8);
-  display:grid;grid-template-columns:38px 1fr;gap:4px 12px;opacity:0;transform:translateY(20px) scale(.96);animation:notif .8s 1.6s var(--ease) forwards}
-@keyframes notif{to{opacity:1;transform:none}}
-.notif .ap{grid-row:span 3;width:38px;height:38px;border-radius:10px;background:var(--wa);display:grid;place-items:center}
-.notif .ap svg{width:22px;height:22px;fill:#fff}
-.notif .top{display:flex;justify-content:space-between;font-size:.8rem;color:var(--tx2)}
-.notif .who{font-weight:600;font-size:.95rem}
-.notif .txt{font-size:.92rem;color:var(--tx2);line-height:1.35}
-.notif .ok{grid-column:2;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.1);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;color:#7EE2A3;opacity:0;animation:fade .6s 3.2s forwards}
-.scroll-cue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-family:var(--mono);font-size:.68rem;letter-spacing:.3em;color:var(--tx3);display:flex;flex-direction:column;align-items:center;gap:8px}
-.scroll-cue::after{content:"";width:1px;height:34px;background:linear-gradient(var(--tx3),transparent);animation:cue 2s infinite}
-@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-
-/* ── HISTORIA (scroll con escenario fijo) ── */
-.story{position:relative;background:var(--bg)}
-.stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
-.scene{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
-.scene.on{opacity:1}
-.scene img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
-.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,9,.94) 0%,rgba(7,8,9,.7) 40%,rgba(7,8,9,.45) 100%)}
-.scene.dawn{background:radial-gradient(120% 90% at 75% 110%,#6b3b12 0%,#2a1a10 35%,#0b0c10 70%)}
-.scene.dawn::after{background:linear-gradient(90deg,rgba(7,8,9,.7),transparent)}
-.stage-in{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.clock{font-family:var(--mono);font-weight:500;font-size:clamp(3.6rem,9vw,8.4rem);letter-spacing:-.03em;line-height:1;color:var(--tx);font-variant-numeric:tabular-nums;text-shadow:0 0 40px rgba(255,181,71,.25)}
-.clock small{font-size:.32em;color:var(--amber);letter-spacing:0;margin-left:.2em;vertical-align:.9em}
-.chapter{font-family:var(--mono);font-size:.78rem;letter-spacing:.18em;color:var(--amber);text-transform:uppercase;margin:18px 0 14px}
-.caption{position:relative;min-height:7.5em;max-width:28em}
-.caption p{position:absolute;inset:0 auto auto 0;font-size:clamp(1.3rem,2.2vw,1.9rem);line-height:1.3;font-weight:500;font-stretch:88%;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s var(--ease)}
-.caption p.on{opacity:1;transform:none}
-.caption p em{font-style:normal;color:var(--amber)}
-.progress{display:flex;gap:8px;margin-top:34px}
-.progress i{height:2px;width:46px;background:var(--line2);position:relative;overflow:hidden}
-.progress i::after{content:"";position:absolute;inset:0;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
-.progress i.on::after{transform:scaleX(1)}
-.steps-track{position:relative;z-index:1;margin-top:-100svh}
-.steps-track .st{height:100svh}
-.steps-track .st:last-child{height:150svh}
-
-/* teléfono */
-.phone{width:min(340px,82vw);margin:0 auto;border-radius:46px;background:#000;padding:11px;position:relative;
-  box-shadow:0 0 0 1.5px #3a3d42,0 0 0 9px #121316,0 0 0 10px #2b2e33,0 60px 120px -40px rgba(0,0,0,.9),0 0 90px -10px rgba(255,181,71,.18)}
-.phone::before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:92px;height:26px;border-radius:20px;background:#000;z-index:3}
-.screen{border-radius:36px;overflow:hidden;background:#0B141A;height:min(640px,70svh);display:flex;flex-direction:column}
-.sb{display:flex;justify-content:space-between;padding:16px 26px 6px;font:600 .82rem var(--cond);color:#E9EDEF}
-.wa-top{display:flex;align-items:center;gap:10px;padding:10px 14px 12px;background:#1F2C33;color:#E9EDEF}
-.wa-top .av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#FFB547,#c06a12);display:grid;place-items:center;font:800 .95rem var(--cond);color:#1a1006}
-.wa-top b{display:block;font-weight:600;font-size:.94rem}
-.wa-top span{font-size:.74rem;color:#8FD9A8}
-.thread{flex:1;padding:14px 10px;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;overflow:hidden;
-  background:#0B141A radial-gradient(rgba(255,255,255,.03) 1px,transparent 1.5px) 0 0/16px 16px}
-.m{max-width:84%;padding:7px 10px 5px;border-radius:9px;font-size:.88rem;line-height:1.4;color:#E9EDEF;font-stretch:100%;display:none}
-.m.in{display:block;animation:pop .45s var(--ease) both}
-@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
-.m.me{align-self:flex-end;background:#005C4B;border-top-right-radius:2px}
-.m.bot{align-self:flex-start;background:#202C33;border-top-left-radius:2px}
-.m .t{display:block;text-align:right;font-size:.66rem;color:rgba(233,237,239,.55);margin-top:1px}
-.m .slot{display:block;margin-top:5px;padding:6px 9px;border-radius:7px;background:rgba(255,255,255,.07);font-size:.84rem}
-.m .slot.pick{background:rgba(37,211,102,.22)}
-.cal{align-self:stretch;margin:4px 6px 0;border-radius:12px;background:#F2EEE6;color:#141414;padding:10px 12px;display:none;grid-template-columns:44px 1fr;gap:10px;align-items:center}
-.cal.in{display:grid;animation:pop .5s var(--ease) both}
-.cal .d{border-radius:8px;background:#fff;text-align:center;font:800 1.2rem/1 var(--cond);padding:6px 0;box-shadow:0 1px 0 rgba(0,0,0,.08)}
-.cal .d small{display:block;font:600 .6rem var(--mono);color:#d33;letter-spacing:.06em;margin-bottom:2px}
-.cal b{display:block;font-size:.88rem}
-.cal span{font-size:.76rem;color:#555}
-/* pantalla de la mañana */
-.lock{position:absolute;inset:11px;border-radius:36px;background:linear-gradient(160deg,#2b1a0f,#120d0b 60%);display:flex;flex-direction:column;align-items:center;padding:70px 14px 20px;opacity:0;pointer-events:none;transition:opacity .8s;z-index:2}
-.lock.in{opacity:1}
-.lock .lt{font:300 4.2rem/1 var(--cond);font-stretch:80%;color:#F2EEE6;letter-spacing:-.02em}
-.lock .ld{font-size:.86rem;color:var(--tx2);margin:6px 0 26px}
-.lock .card{width:100%;border-radius:16px;background:rgba(255,255,255,.1);backdrop-filter:blur(10px);padding:12px 14px;margin-bottom:8px;font-size:.84rem;line-height:1.35;color:#F2EEE6}
-.lock .card b{display:flex;justify-content:space-between;font-size:.76rem;color:var(--tx2);font-weight:500;margin-bottom:3px}
-.lock .card b span{color:var(--amber)}
-
-/* ── secciones ── */
-section{position:relative}
-.pad{padding:clamp(90px,14vw,180px) 0}
-
-/* pruébalo: el número a lo grande */
-.try-head{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-bottom:70px}
-.number{display:block;text-decoration:none;font-family:var(--cond);font-stretch:62%;font-weight:800;font-size:clamp(3.2rem,11vw,10.4rem);line-height:.9;letter-spacing:-.01em;color:var(--tx);margin:18px 0 0;transition:color .3s;white-space:nowrap}
-.number span{color:var(--amber);text-shadow:0 0 60px rgba(255,181,71,.35)}
-.number:hover{color:var(--amber)}
-.qr{background:var(--tx);border-radius:16px;padding:16px;width:180px;text-align:center;color:#111;font-size:.8rem;line-height:1.3}
-.qr svg{width:148px;height:148px;margin:0 auto 10px}
-.prompts{border-top:1px solid var(--line2)}
-.prompt{display:grid;grid-template-columns:110px 1fr auto;gap:30px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line2);text-decoration:none;position:relative;overflow:hidden}
-.prompt::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--amber-dim),transparent 70%);transform:translateX(-101%);transition:transform .6s var(--ease)}
-.prompt:hover::before{transform:none}
-.prompt>*{position:relative}
-.prompt .n{font-family:var(--mono);color:var(--tx3);font-size:.8rem;letter-spacing:.12em}
-.prompt q{font-stretch:75%;font-weight:700;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.05;text-transform:uppercase;quotes:"«" "»"}
-.prompt p{grid-column:2;color:var(--tx2);font-size:1rem;margin-top:-18px}
-.prompt .go{grid-row:1;grid-column:3;width:64px;height:64px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line2);display:grid;place-items:center;transition:background .3s,box-shadow .3s,transform .4s var(--ease)}
-.prompt .go svg{width:24px;height:24px;fill:var(--tx)}
-.prompt:hover .go{background:var(--wa);box-shadow:none;transform:rotate(-12deg) scale(1.06)}
-.prompt:hover .go svg{fill:var(--wa-ink)}
-.try-foot{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 30px;color:var(--tx3);font-size:.92rem}
-.try-foot a{color:var(--tx2)}
-
-/* cinta de sectores */
-.marquee{overflow:hidden;border-block:1px solid var(--line);padding:26px 0;white-space:nowrap;user-select:none}
-.marquee-in{display:inline-flex;gap:50px;animation:mq 38s linear infinite;font:800 clamp(2.2rem,5vw,4.4rem)/1 var(--cond);font-stretch:66%;text-transform:uppercase}
-.marquee-in span:nth-child(odd){color:transparent;-webkit-text-stroke:1.2px var(--tx3)}
-.marquee-in span:nth-child(even){color:var(--tx)}
-.marquee-in i{font-style:normal;color:var(--amber)}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-/* sectores: paneles con foto que se expanden */
-.sec-top{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
-.panels{display:flex;gap:12px;height:clamp(460px,64vh,640px)}
-.panel{position:relative;flex:1;border-radius:18px;overflow:hidden;text-decoration:none;transition:flex 0.8s var(--ease);isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;min-width:0}
-.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .8s;filter:saturate(.7) brightness(.8)}
-.panel::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,8,9,.1) 30%,rgba(7,8,9,.92))}
-.panel:hover,.panel:focus-visible{flex:2.1}
-.panel:hover img{transform:scale(1.05);filter:saturate(1) brightness(.9)}
-.panel .tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
-.panel h3{font:800 clamp(1.6rem,2.4vw,2.3rem)/.95 var(--cond);font-stretch:70%;text-transform:uppercase}
-.panel p{color:var(--tx2);font-size:.98rem;max-width:26em;margin-top:12px;max-height:0;opacity:0;overflow:hidden;transition:max-height .8s var(--ease),opacity .5s}
-.panel:hover p,.panel:focus-visible p{max-height:8em;opacity:1}
-.panel .more{margin-top:16px;font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;display:flex;gap:10px;align-items:center}
-.panel .more::after{content:"→";transition:transform .3s}
-.panel:hover .more::after{transform:translateX(6px)}
-
-/* qué hace: filas */
-/* ============ QUÉ HACEMOS (servicios) ============ */
-.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line2);border:1px solid var(--line2);border-radius:22px;overflow:hidden;margin-top:clamp(40px,6vw,70px)}
-.svc{background:var(--bg);padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;gap:18px;min-height:400px;position:relative;transition:background .4s}
-.svc:hover{background:var(--bg2)}
-.svc .n{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3)}
-.svc .star-tag{display:inline-flex;align-items:center;color:var(--amber)}
-.svc h3{font:800 clamp(2.2rem,3.8vw,3.6rem)/.9 var(--cond);font-stretch:68%;text-transform:uppercase;margin-top:6px}
-.svc p{color:var(--tx2);max-width:44ch}
-.svc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
-.svc .tags span{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2);border:1px solid var(--line2);border-radius:999px;padding:6px 12px}
-.svc-lead{max-width:62ch;margin-top:30px}
-.svc .star-tag .rec{background:var(--wa)}
-.svc .go{text-decoration:none;font-weight:600;color:var(--amber);display:inline-flex;gap:8px;align-items:center;width:max-content}
-.svc .go:hover{color:var(--tx)}
-.svc.star{background:radial-gradient(80% 70% at 100% 0%,rgba(255,181,71,.16),transparent 70%),var(--bg)}
-.svc.star:hover{background:radial-gradient(80% 70% at 100% 0%,rgba(255,181,71,.2),transparent 70%),var(--bg2)}
-.story-intro{padding:clamp(20px,4vw,40px) 0 clamp(40px,6vw,70px)}
-@media(max-width:900px){.svc-grid{grid-template-columns:1fr}.svc{min-height:0}}
-.rows{border-top:1px solid var(--line2)}
-.row{display:grid;grid-template-columns:120px 1.1fr 1fr;gap:30px;padding:38px 0;border-bottom:1px solid var(--line2);align-items:baseline;transition:background .4s}
-.row:hover{background:linear-gradient(90deg,var(--amber-dim),transparent)}
-.row .n{font-family:var(--mono);color:var(--amber);font-size:.85rem;letter-spacing:.1em}
-.row h3{font:700 clamp(1.7rem,3vw,2.6rem)/1 var(--cond);font-stretch:72%;text-transform:uppercase}
-.row p{color:var(--tx2)}
-
-/* calculadora */
-.calc{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:24px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line2);background:var(--bg2)}
-.calc-in{padding:clamp(28px,4vw,54px)}
-.field{margin-bottom:34px}
-.field label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:14px;color:var(--tx2);font-size:1rem}
-.field output{font-family:var(--mono);font-size:1.5rem;color:var(--tx);white-space:nowrap}
-.hint{font-size:.85rem;color:var(--tx3);margin:-22px 0 30px}
-input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--amber) var(--p,50%),var(--line2) var(--p,50%))}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--bg);border:2px solid var(--amber);box-shadow:0 0 18px rgba(255,181,71,.5);cursor:grab}
-input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--bg);border:2px solid var(--amber);cursor:grab}
-.calc-out{padding:clamp(28px,4vw,54px);background:radial-gradient(120% 100% at 100% 0%,rgba(255,138,31,.22),transparent 60%),var(--bg3);display:flex;flex-direction:column;justify-content:space-between;gap:30px;border-left:1px solid var(--line)}
-.big{font:800 clamp(4rem,9vw,8rem)/.9 var(--cond);font-stretch:62%;color:var(--amber);font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin:14px 0;text-shadow:0 0 60px rgba(255,181,71,.3)}
-.calc-out p{color:var(--tx2)}
-.calc-out p strong{color:var(--tx)}
-.fine{font-size:.82rem;color:var(--tx3);margin-top:14px}
-
-/* proceso: línea de tiempo */
-.timeline{display:grid;grid-template-columns:repeat(3,1fr);position:relative;margin-top:70px}
-.timeline::before{content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:var(--line2)}
-.timeline .fill{position:absolute;left:0;top:9px;height:1px;background:var(--amber);width:var(--tl,0%);box-shadow:0 0 12px var(--amber);transition:width .2s linear}
-.tstep{position:relative;padding:44px 34px 0 0}
-.tstep::before{content:"";position:absolute;top:2px;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px var(--amber)}
-.tstep .when{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;color:var(--amber);text-transform:uppercase}
-.tstep h3{font:700 clamp(1.6rem,2.6vw,2.2rem)/1 var(--cond);font-stretch:72%;text-transform:uppercase;margin:14px 0 14px}
-.tstep p{color:var(--tx2);font-size:1rem}
-
-/* precio */
-.price{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:start}
-.checks{list-style:none;border-top:1px solid var(--line2)}
-.checks li{padding:22px 0 22px 44px;border-bottom:1px solid var(--line2);position:relative;color:var(--tx2)}
-.checks li::before{content:"";position:absolute;left:0;top:25px;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--amber);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6.5 11.3l3 3 6-6.2' fill='none' stroke='%23FFB547' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.checks strong{color:var(--tx)}
-.note{margin-top:28px;color:var(--tx2);border-left:2px solid var(--amber);padding:4px 0 4px 20px}
-.note a{color:var(--tx)}
-.mentor{margin-top:clamp(70px,9vw,120px);display:grid;grid-template-columns:1fr 2fr;gap:40px;padding-top:50px;border-top:1px solid var(--line)}
-.mentor h3{font:700 clamp(1.8rem,3vw,2.6rem)/1 var(--cond);font-stretch:72%;text-transform:uppercase}
-.mlist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:26px 34px}
-.mlist b{display:block;font-weight:600;margin-bottom:4px}
-.mlist span{color:var(--tx2);font-size:.98rem}
-
-/* quiénes somos */
-.about{position:relative;overflow:hidden}
-.about .ghost{position:absolute;right:-2vw;top:50%;transform:translateY(-50%);font:900 clamp(7rem,22vw,22rem)/.8 var(--cond);font-stretch:62%;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(242,238,230,.07);pointer-events:none;white-space:nowrap}
-.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(40px,6vw,90px);position:relative}
-.about-grid p+p{margin-top:16px}
-.about-grid p{color:var(--tx2)}
-.about-grid p strong{color:var(--tx)}
-.contact{list-style:none;border-top:1px solid var(--line2)}
-.contact li{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line2)}
-.contact small{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;color:var(--tx3);text-transform:uppercase;padding-top:4px}
-.contact a,.contact span{text-align:right;font-weight:600;text-decoration:none}
-.contact a:hover{color:var(--amber)}
-
-/* FAQ — NO es un acordeón a propósito (AGENTS.md §2.2) */
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;border-top:1px solid var(--line2);margin-top:60px}
-.faq-item{padding:30px 0;border-bottom:1px solid var(--line2)}
-.faq-item h3{font:700 1.28rem/1.15 var(--cond);font-stretch:85%;margin-bottom:12px}
-.faq-item .body{color:var(--tx2);font-size:1rem}
-.faq-item strong{color:var(--tx)}
-.faq-item a{color:var(--amber)}
-
-/* cierre */
-.final{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;text-align:center}
-.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.8)}
-.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(80% 70% at 50% 50%,rgba(7,8,9,.55),rgba(7,8,9,.95))}
-.final h2{font-size:clamp(3rem,8vw,7.8rem);margin:0 auto 26px;max-width:15ch}
-.final .lead{margin:0 auto 38px}
-.final .mail{margin-top:18px;font-size:.92rem;color:var(--tx3)}
-.final .mail a{color:var(--tx2)}
-
-footer{border-top:1px solid var(--line);padding:34px 0;font-size:.88rem;color:var(--tx3)}
-.f-in{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between}
-footer a{color:var(--tx2);text-decoration:none}
-footer a:hover{color:var(--tx)}
-.credit{font-size:.76rem;color:var(--tx3);margin-top:12px}
-.credit a{color:var(--tx3)}
-
-/* flotante móvil */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:120;width:60px;height:60px;border-radius:50%;background:var(--wa);display:none;place-items:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.6);transition:transform .3s var(--ease),opacity .3s}
-.wa-float svg{width:30px;height:30px;fill:var(--wa-ink)}
-
-/* aparición: solo si hay JS */
-.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.js .rv.on{opacity:1;transform:none}
-.js .reveal-line{display:block;overflow:hidden}
-.js .reveal-line>span{display:block;transform:translateY(102%);transition:transform 1.1s var(--ease)}
-.js .on .reveal-line>span,.js .reveal-line.on>span{transform:none}
-.js .on .reveal-line:nth-child(2)>span{transition-delay:.1s}
-.js .on .reveal-line:nth-child(3)>span{transition-delay:.2s}
-
-/* ── responsive ── */
+/* ---------- historia / móvil ---------- */
+.story{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:clamp(32px,6vw,90px);margin-top:20px}
+.chapter{min-height:78vh;display:flex;flex-direction:column;justify-content:center;padding:40px 0}
+.chapter .when{font-family:var(--mono);color:var(--orange);letter-spacing:.3em;font-size:.8rem;text-transform:uppercase;margin:0}
+.chapter h3{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:14px 0 14px}
+.chapter p{color:var(--muted);max-width:30em;margin:0;font-size:1.06rem}
+.chapter .bar{width:56px;height:3px;background:var(--line2);margin-top:28px;border-radius:2px;overflow:hidden}
+.chapter .bar i{display:block;height:100%;width:0;background:var(--amber);transition:width .6s ease}
+.chapter.active .bar i{width:100%}
+.story-note{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:18px 0 0}
+.phone-col{position:relative}
+.phone{position:sticky;top:92px;width:min(380px,100%);margin:0 auto;background:#0d0b09;border:1px solid var(--line2);
+  border-radius:42px;padding:14px;box-shadow:0 50px 100px rgba(0,0,0,.6)}
+.phone-screen{background:#14110d;border-radius:32px;overflow:hidden;min-height:560px;display:flex;flex-direction:column}
+.phone-head{background:#1e1913;padding:16px 18px 12px;display:flex;align-items:center;gap:12px}
+.phone-head .avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--orange));
+  display:flex;align-items:center;justify-content:center;font-family:var(--cond);font-weight:800;color:#241300;font-size:1rem;flex:none}
+.phone-head b{display:block;font-size:.98rem}
+.phone-head span span{font-size:.8rem;color:var(--amber)}
+.phone-clock{margin-left:auto;font-family:var(--mono);color:var(--muted);font-size:.85rem}
+.phone-body{flex:1;padding:18px 16px 10px;display:flex;flex-direction:column;justify-content:flex-end}
+.phone-body .bubble{animation:pop .35s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.day-chip{align-self:center;background:#2a2318;color:var(--muted);font-size:.72rem;font-family:var(--mono);
+  letter-spacing:.14em;padding:4px 12px;border-radius:999px;text-transform:uppercase}
+.typing{display:inline-flex;gap:5px;padding:14px 16px;background:#292219;border-radius:14px;border-bottom-left-radius:4px;margin-top:12px;width:max-content}
+.typing i{width:7px;height:7px;border-radius:50%;background:#c9b48c;animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.phone-input{margin:8px 14px 16px;background:#211b13;border-radius:999px;padding:12px 18px;color:#a08c68;font-size:.9rem;
+  display:flex;justify-content:space-between;align-items:center}
+.phone-input .send{width:34px;height:34px;border-radius:50%;background:var(--amber);color:#241300;display:flex;align-items:center;justify-content:center;font-weight:800}
 @media(max-width:960px){
-  .stage-in{grid-template-columns:1fr;gap:0;align-content:start;padding-top:86px;height:100svh}
-  .stage-text{order:2;padding-top:18px}
-  .phone{order:1;width:min(280px,64vw);border-radius:38px}
-  .screen{height:min(470px,52svh);border-radius:28px}
-  .lock{border-radius:28px}
-  .clock{font-size:clamp(2.6rem,12vw,4rem)}
-  .chapter{margin:6px 0 8px}
-  .caption{min-height:6.2em}
-  .caption p{font-size:1.15rem}
-  .progress{margin-top:10px}
-  .scene::after{background:linear-gradient(0deg,rgba(7,8,9,.96) 0%,rgba(7,8,9,.75) 45%,rgba(7,8,9,.55) 100%)}
-  .try-head,.sec-top,.calc,.price,.about-grid,.mentor{grid-template-columns:1fr}
-  .qr{display:none}
-  .panels{flex-direction:column;height:auto}
-  .panel{min-height:300px;flex:none}
-  .panel p{max-height:none;opacity:1}
-  .panel:hover{flex:none}
-  .calc-out{border-left:0;border-top:1px solid var(--line)}
-  .timeline{grid-template-columns:1fr;gap:0;margin-top:40px}
-  .timeline::before,.timeline .fill{left:7px;right:auto;top:0;bottom:0;width:1px;height:auto}
-  .timeline .fill{height:var(--tl,0%);bottom:auto}
-  .tstep{padding:0 0 46px 44px}
-  .tstep::before{left:0;top:4px}
-  .faq,.mlist{grid-template-columns:1fr}
-  .timecode{top:86px}
+  .story-grid{grid-template-columns:minmax(0,1fr);gap:0}
+  .phone-col{order:-1}
+  .phone{top:74px;width:min(340px,92vw);z-index:5}
+  .phone-screen{min-height:400px}
+  .chapter{min-height:62vh;justify-content:flex-end;padding-bottom:56px}
+  .chapter .card{background:rgba(16,14,12,.94);border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative;z-index:6}
 }
-@media(max-width:700px){
-  body{font-size:17px}
-  .nav-in{height:64px}
-  .nav-in .btn span{display:none}
-  .hero h1{font-size:clamp(3rem,15.5vw,5.4rem)}
-  /* en móvil el titular ocupa todo el ancho: la foto queda más apagada */
-  .hero-bg img{filter:brightness(.48) saturate(.85)}
-  /* el reloj va en una sola línea a la izquierda y el titular empieza por debajo: no se solapan */
-  .timecode{top:84px;left:20px;right:auto;text-align:left;font-size:.7rem;line-height:1}
-  .timecode b{display:inline;font-size:.82rem;margin-left:10px}
-  .hero-in{padding-top:128px}
-  .hero .ctas .btn{width:100%}
-  .notif{display:none}
-  .scroll-cue{display:none}
-  .prompt{grid-template-columns:1fr auto;gap:14px;padding:26px 0}
-  .prompt .n{grid-column:1/-1}
-  .prompt q{grid-column:1}
-  .prompt .go{grid-row:2;grid-column:2;width:52px;height:52px}
-  .prompt p{grid-column:1/-1;margin-top:0}
-  .row{grid-template-columns:1fr;gap:10px;padding:30px 0}
-  .wa-float{display:grid}
-  .number{font-size:clamp(2.6rem,13.4vw,5rem)}
-}
-@media(min-width:701px) and (max-height:760px){
-  /* pantallas bajas (portátiles pequeños, móvil en horizontal): misma solución */
-  .timecode{top:86px;font-size:.7rem;line-height:1}
-  .timecode b{display:inline;font-size:.82rem;margin-left:10px}
-  .hero-in{padding-top:128px}
-}
+
+/* ---------- pruébalo (agente real) ---------- */
+.try-real{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:end}
+.number{display:inline-block;margin-top:30px;font-family:var(--cond);font-stretch:70%;font-weight:800;font-size:clamp(2.6rem,7vw,5.4rem);
+  line-height:1;color:var(--ink);text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+.number span{color:var(--wa)}
+.number:hover span{color:#3be07c}
+.qr{background:var(--cream);border-radius:22px;padding:22px;max-width:260px;justify-self:end;text-align:center;color:#3a2e1d}
+.qr svg{display:block;width:100%;height:auto}
+.qr p{margin:12px 0 0;font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}
+.real-prompts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:52px}
+.real{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--r);padding:26px;transition:border-color .15s ease,transform .15s ease}
+.real:hover{border-color:var(--wa);transform:translateY(-2px)}
+.real .n{font-family:var(--mono);font-size:.7rem;letter-spacing:.3em;color:var(--wa)}
+.real q{font-family:var(--cond);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:1.6rem;line-height:1.02;quotes:"«" "»"}
+.real p{color:var(--muted);margin:0;font-size:.95rem}
+.real .go{margin-top:auto;padding-top:8px;color:var(--wa);font-weight:700;display:inline-flex;align-items:center;gap:8px;font-size:.95rem}
+.real .go svg{width:18px;height:18px;fill:currentColor}
+.try-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:22px;color:var(--faint);font-size:.88rem}
+.try-foot a{color:var(--muted)}
+@media(max-width:900px){.try-real{grid-template-columns:minmax(0,1fr)}.qr{justify-self:start;max-width:200px}.real-prompts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.qr{display:none}}
+
+/* ---------- ¿por dónde empiezo? (orientación) ---------- */
+.orient{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.try-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:48px}
+.prompts{display:flex;flex-direction:column;gap:12px}
+.prompt{text-align:left;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:14px;
+  padding:18px 20px;font-size:1.02rem;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:56px}
+.prompt:hover,.prompt.sel{border-color:var(--amber)}
+.prompt .arr{color:var(--amber);flex:none}
+.try-note{color:var(--faint);font-size:.88rem;margin-top:16px}
+.demo{background:#161310;border:1px solid rgba(255,160,40,.32);border-radius:20px;padding:22px;min-height:360px;display:flex;flex-direction:column}
+.demo-head{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.9rem;padding-bottom:14px;border-bottom:1px solid rgba(243,234,217,.1)}
+.demo-body{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-top:6px}
+.demo-empty{color:#a08c68;text-align:center;padding:44px 12px;font-size:.98rem;margin:0}
+.demo-next{align-self:flex-end;margin-top:14px;display:inline-flex;align-items:center;gap:8px;color:var(--wa);font-weight:700;text-decoration:none;font-size:.95rem;animation:pop .35s ease both}
+.demo-next svg{width:18px;height:18px;fill:currentColor}
+.demo-form{display:flex;gap:10px;margin-top:18px}
+.demo-form input{flex:1;min-width:0;background:#211b13;border:1px solid rgba(243,234,217,.14);border-radius:999px;color:var(--ink);padding:13px 20px;font-size:1rem;font-family:inherit}
+.demo-form input::placeholder{color:#a08c68}
+.demo-form button{background:var(--amber);color:#241300;border:0;border-radius:999px;padding:0 24px;font-weight:700;min-height:48px}
+@media(max-width:860px){.try-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- sectores (bloque crema) ---------- */
+.cream{background:var(--cream);color:#221a10}
+.cream .label{color:#a44f00}
+.cream .lead{color:#5d4f3a}
+.sector-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:52px}
+.sector{display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid rgba(34,26,16,.22);border-radius:var(--r);
+  padding:clamp(24px,3vw,36px);background:rgba(255,252,244,.55);transition:border-color .15s ease,transform .15s ease,background .15s ease}
+.sector:hover{border-color:#b25b00;background:rgba(255,252,244,.85);transform:translateY(-2px)}
+.sector .ico{width:46px;height:46px;color:#b25b00}
+.sector h3{font-size:2.1rem;margin:18px 0 10px}
+.sector p{color:#5d4f3a;margin:0}
+.sector .ex{margin-top:18px;padding-top:14px;border-top:1px solid rgba(34,26,16,.16);font-size:.92rem;color:#6f5f45;font-style:italic}
+.sector .more{margin-top:auto;padding-top:18px;font-weight:700;color:#a44f00}
+.sector-more{margin-top:18px;border:1px dashed rgba(34,26,16,.35);border-radius:var(--r);padding:24px clamp(24px,3vw,36px);
+  display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.sector-more b{font-family:var(--cond);font-stretch:72%;text-transform:uppercase;font-size:1.4rem;margin-right:8px}
+.sector-more span{color:#5d4f3a}
+.sector-more a{margin-left:auto;font-weight:700;color:#a44f00;text-decoration:none}
+.sector-more a:hover{text-decoration:underline}
+@media(max-width:900px){.sector-grid{grid-template-columns:minmax(0,1fr)}.sector-more a{margin-left:0;flex-basis:100%}}
+
+/* ---------- capacidades ---------- */
+.caps{margin-top:52px;border-top:1px solid var(--line)}
+.cap{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.2fr);gap:clamp(18px,4vw,56px);padding:36px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.cap .num{font-family:var(--cond);font-stretch:70%;font-size:3.4rem;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--amber);line-height:1}
+.cap h3{font-size:clamp(1.8rem,3vw,2.5rem)}
+.cap p{color:var(--muted);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:6px 13px;color:var(--muted)}
+@media(max-width:820px){.cap{grid-template-columns:64px minmax(0,1fr)}.cap>p,.cap>div{grid-column:2}.cap .num{font-size:2.6rem}}
+
+/* ---------- calculadora ---------- */
+.calc{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calc-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);margin-top:52px;align-items:start}
+.slider-row{padding:26px 0;border-bottom:1px solid var(--line)}
+.slider-row:first-child{padding-top:6px}
+.slider-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:14px}
+.slider-top label{font-weight:600;font-size:1.05rem}
+.slider-top output{font-family:var(--mono);color:var(--amber);font-size:1.15rem;white-space:nowrap}
+.slider-row p{color:var(--faint);font-size:.9rem;margin:10px 0 0}
+input[type=range]{width:100%;accent-color:var(--amber);height:36px;cursor:pointer;margin:0}
+.calc-out{background:linear-gradient(150deg,#211710,#161310 60%);border:1px solid rgba(255,160,40,.42);border-radius:22px;padding:clamp(26px,3.6vw,42px);position:sticky;top:92px}
+.calc-out .label{margin-bottom:8px}
+.big-money{font-family:var(--cond);font-stretch:70%;font-weight:800;font-size:clamp(3.4rem,7vw,5.6rem);line-height:1;color:var(--amber);font-variant-numeric:tabular-nums;margin:0}
+.big-money small{font-size:.32em;color:var(--muted);letter-spacing:.06em}
+.calc-rows{margin-top:26px;border-top:1px solid var(--line)}
+.calc-rows div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.calc-rows b{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.calc-out .btn{margin-top:26px;width:100%;justify-content:center}
+.calc-fine{color:var(--faint);font-size:.82rem;margin:14px 0 0;text-align:center}
+@media(max-width:900px){.calc-grid{grid-template-columns:minmax(0,1fr)}.calc-out{position:static}}
+
+/* ---------- proceso ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:52px}
+.step{border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,38px);background:var(--panel);position:relative}
+.step .num{font-family:var(--cond);font-stretch:70%;font-size:4.8rem;font-weight:800;line-height:1;color:rgba(255,160,40,.2)}
+.step h3{font-size:2rem;margin:14px 0 10px}
+.step p{color:var(--muted);margin:0}
+.step .tag{margin-top:20px;font-family:var(--mono);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- precio ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.checks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.checks li{padding:20px 0 20px 40px;border-bottom:1px solid var(--line);color:var(--muted);position:relative}
+.checks li::before{content:"✓";position:absolute;left:4px;top:19px;color:var(--amber);font-weight:800}
+.checks strong{color:var(--ink)}
+.price-note{color:var(--faint);margin-top:22px;font-size:.95rem}
+.price-note a{color:var(--amber)}
+
+/* ---------- formación + nosotros ---------- */
+.format-list{margin-top:8px}
+.format{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px}
+.format:first-child{padding-top:6px}
+.format h3{font-size:1.75rem}
+.format p{color:var(--muted);margin:4px 0 0;grid-column:1}
+.format .dur{font-family:var(--mono);color:var(--amber);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;padding-top:6px}
+.about-card{border:1px solid var(--line);border-radius:22px;padding:clamp(26px,3.6vw,44px);
+  background:radial-gradient(600px 340px at 85% 0%,rgba(255,122,26,.14),transparent 60%),var(--panel)}
+.about-card p.big{color:var(--ink);font-family:var(--cond);font-stretch:72%;text-transform:uppercase;font-weight:800;font-size:clamp(2rem,3.6vw,3rem);line-height:1.02;margin:0 0 18px}
+.about-card .big em{color:var(--amber);font-style:normal}
+.about-card p{color:var(--muted)}
+.contact{list-style:none;margin:28px 0 0;padding:24px 0 0;border-top:1px solid var(--line);display:grid;gap:14px}
+.contact li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:baseline}
+.contact small{font-family:var(--mono);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint)}
+.contact a{color:var(--ink);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.contact a:hover{color:var(--amber)}
+.contact span{color:var(--muted)}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- faq ---------- */
+.faq{max-width:860px;margin-top:48px;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item h3{font:inherit;text-transform:none;letter-spacing:0;line-height:inherit;margin:0}
+.faq-q{width:100%;background:none;border:0;color:var(--ink);text-align:left;display:flex;justify-content:space-between;
+  align-items:center;gap:20px;padding:24px 4px;font-size:1.12rem;font-weight:600;min-height:56px;line-height:1.35}
+.faq-q::after{content:"+";font-family:var(--cond);font-size:1.9rem;font-weight:500;color:var(--amber);transition:transform .25s ease;flex:none;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden;color:var(--muted);max-width:44em}
+.faq-a .body{padding:0 4px 26px}
+.faq-a strong{color:var(--ink)}
+.faq-a a{color:var(--amber)}
+.no-js .faq-a{grid-template-rows:1fr}
+
+/* ---------- cierre + pie ---------- */
+.final{text-align:center;padding:clamp(90px,14vw,170px) 0;
+  background:radial-gradient(900px 520px at 50% 110%,rgba(255,107,26,.2),transparent 62%),
+             radial-gradient(700px 420px at 50% -10%,rgba(255,160,40,.1),transparent 60%),var(--bg)}
+.final h2{font-size:clamp(3rem,9vw,7rem)}
+.final .lead{margin:26px auto 40px}
+.final .live{justify-content:center;margin-bottom:26px}
+.final .mail{color:var(--faint);margin:22px 0 0}
+.final .mail a{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:44px 0 calc(44px + env(safe-area-inset-bottom,0px))}
+.foot{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;color:var(--faint);font-size:.9rem}
+.foot .brand{color:var(--ink);font-size:1.35rem}
+.foot a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:32px}
+.foot a:hover{color:var(--amber)}
+.foot .links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px 22px}
 @media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .grain{display:none}
-  .js .rv,.js .reveal-line>span{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+  .dot,.typing i{animation:none}
+  .phone-body .bubble,.demo-next{animation:none}
+  .faq-a,.chapter .bar i{transition:none}
 }
 </style>
 
@@ -662,538 +615,982 @@ footer a:hover{color:var(--tx)}
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<div class="grain" aria-hidden="true"></div>
 
 <svg style="display:none" aria-hidden="true">
   <symbol id="wa-icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
-<a class="wa-float" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener" aria-label="Escribir a MontAI por WhatsApp"><svg><use href="#wa-icon"/></svg></a>
-
-<nav id="nav" aria-label="Principal">
-  <div class="wrap nav-in">
-    <a class="logo" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
-    <div class="links">
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
+    <nav class="topnav" aria-label="Principal">
       <a href="#servicios">Servicios</a>
       <a href="#probar">Pruébalo</a>
+      <a href="#orientacion">¿Por dónde empiezo?</a>
       <a href="#sectores">Sectores</a>
-      <a href="#calculadora">Calculadora</a>
       <a href="#precio">Precio</a>
       <a href="/blog/">Blog</a>
-    </div>
-    <a class="btn btn-wa btn-sm" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener">
-      <svg><use href="#wa-icon"/></svg><span>Escribir al agente</span><b class="sr">por WhatsApp</b>
-    </a>
+    </nav>
+    <a class="top-cta" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Hablemos<span class="sr"> por WhatsApp</span></a>
   </div>
-</nav>
+</header>
 
 <main id="contenido" tabindex="-1">
 
-<!-- ═══════ HERO ═══════ -->
-<header class="hero">
-  <picture class="hero-bg">
-    <source media="(max-width:700px)" srcset="/img/noche-local-cerrado-900.webp">
-    <source media="(min-width:701px)" srcset="/img/noche-local-cerrado-1200.webp 1200w, /img/noche-local-cerrado-1920.webp 1920w" sizes="100vw">
-    <img src="/img/noche-local-cerrado-1920.webp" alt="Un local con la persiana bajada, de noche y bajo la lluvia" width="1920" height="1080" fetchpriority="high">
-  </picture>
-  <canvas class="rain" id="rain" aria-hidden="true"></canvas>
-
-  <div class="timecode" aria-hidden="true">
-    <span class="rec"></span>Ahora en España
-    <b id="tc">23:40:00</b>
-  </div>
-
-  <div class="wrap hero-in">
-    <h1 class="disp">
-      <span class="l"><span>Son las 23:40.</span></span>
-      <span class="l"><span>Tu negocio, cerrado.</span></span>
-      <span class="l"><span class="amber">La IA, trabajando.</span></span>
-    </h1>
-    <div class="hero-row">
+  <!-- ═══════ HERO ═══════ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
       <div>
-        <p class="lead">Somos una agencia de inteligencia artificial para negocios pequeños. Creamos <strong>agentes que atienden tu WhatsApp</strong>, hacemos <strong>desarrollos a medida</strong> y te ayudamos a decidir <strong>dónde te compensa la IA</strong>. En toda España.</p>
-        <div class="ctas">
-          <a class="btn btn-wa" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20contaros%20lo%20que%20necesito" target="_blank" rel="noopener"><svg><use href="#wa-icon"/></svg> Cuéntanos qué necesitas</a>
-          <a class="btn btn-ghost" href="#servicios">Qué hacemos ↓</a>
+        <p class="live"><span class="dot" aria-hidden="true"></span> En directo · Cáceres, España</p>
+        <p class="clock"><span id="clock">--:--:--</span><small>HORA LOCAL</small></p>
+        <p class="clock-note" id="clockNote">Sea la hora que sea, tu negocio sigue en marcha.</p>
+        <h1>La IA, puesta<span class="l2">a trabajar</span><span class="l3">en tu negocio.</span></h1>
+        <p class="hero-sub">Somos una <strong>agencia de inteligencia artificial para negocios pequeños</strong>: agentes que atienden tu WhatsApp, desarrollos a medida —automatizaciones incluidas—, consultoría para saber por dónde empezar y formación para tu equipo. En toda España.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20contaros%20lo%20que%20necesito" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Cuéntanos qué necesitas</a>
+          <a class="btn btn-ghost" href="#servicios">Ver los servicios ↓</a>
+        </div>
+        <div class="hero-points">
+          <div><b>4 servicios</b>Una sola agencia</div>
+          <div><b>24 / 7</b>Tu WhatsApp atendido</div>
+          <div><b>Gratis</b>Diagnóstico de 30 min</div>
         </div>
       </div>
-      <div class="notif" aria-hidden="true">
-        <div class="ap"><svg><use href="#wa-icon"/></svg></div>
-        <div class="top"><span>WhatsApp</span><span>ahora</span></div>
-        <div class="who">Lucía</div>
-        <div class="txt">Holaa, ¿tenéis hueco mañana para mechas y corte? 🙏</div>
-        <div class="ok">✓✓ Respondido en 3 s</div>
+
+      <div class="stage" id="clothStage" role="img" aria-label="Lámina holográfica con el lema «IA aplicada». Se puede arrastrar para deformarla.">
+        <p class="stage-tag">Agencia de IA · Lámina 001</p>
+        <div class="poster"><p>IA aplicada<br>Agentes · Desarrollo a medida<br>Consultoría · Formación<br>MontAI</p></div>
+        <div class="grain" aria-hidden="true"></div>
+        <div class="vignette" aria-hidden="true"></div>
+        <p class="stage-hint" aria-hidden="true">Arrástrala ↔</p>
+        <button class="stage-reset" id="clothReset" type="button" aria-label="Restablecer la lámina" title="Restablecer">↺</button>
       </div>
     </div>
-  </div>
-  <div class="scroll-cue" aria-hidden="true">DESLIZA</div>
-</header>
+  </section>
 
-<!-- ═══════ QUÉ HACEMOS (los 4 servicios; WebMCP lee #servicios h3) ═══════ -->
-<section class="pad" id="servicios">
-  <div class="wrap">
-    <div class="rv">
-      <div class="kicker">Qué hacemos</div>
-      <h2 class="disp"><span class="reveal-line"><span>Todo lo que la IA</span></span><span class="reveal-line"><span class="amber">puede hacer por ti.</span></span></h2>
+  <!-- ═══════ SERVICIOS (WebMCP lee #servicios h3: deben ser los 4 servicios) ═══════ -->
+  <section id="servicios">
+    <div class="wrap">
+      <p class="label">Qué hacemos</p>
+      <h2>Todo lo que hacemos, <span class="amber">de principio a fin</span></h2>
+      <p class="lead">Cuatro servicios que se combinan según lo que necesite tu negocio. Puedes empezar por uno solo —un agente, un diagnóstico, una automatización— y crecer desde ahí.</p>
+
+      <div class="svc-grid">
+        <article class="svc featured">
+          <div>
+            <span class="num">01 <span class="badge">Servicio estrella</span></span>
+            <h3>Agentes de IA</h3>
+            <p>Un agente que conoce tus servicios, tus precios y tu agenda, y atiende tu WhatsApp las 24 horas: resuelve dudas en segundos, da citas y hace seguimiento de cada cliente. Cuando hace falta una persona, te pasa la conversación ya resumida.</p>
+            <ul>
+              <li>Atención en WhatsApp, también de noche y en festivos</li>
+              <li>Citas en tu Google Calendar, con recordatorio</li>
+              <li>Seguimiento de cada cliente interesado</li>
+            </ul>
+            <a class="go" href="#probar">Pruébalo ahora: escríbele al nuestro <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="chat-mini" aria-label="Ejemplo de conversación con un agente de IA">
+            <div class="cm-head"><span class="avatar" aria-hidden="true">L</span><span><b>Estudio Lúa · Peluquería</b>agente de IA · en línea</span></div>
+            <div class="bubble in">Holaa, ¿tenéis hueco mañana para mechas y corte? 🙏<time>23:40</time></div>
+            <div class="bubble out">¡Hola Lucía! 😊 Mañana con Marta tengo a las 10:30 o a las 16:00. ¿Cuál te va mejor?<time>23:40 ✓✓</time></div>
+            <div class="bubble in">La de las 10:30 👌<time>23:41</time></div>
+            <div class="bubble out">Reservado ✅ Te mando un recordatorio el día antes.<time>23:41 ✓✓</time></div>
+            <p class="cm-foot">Recreación con un negocio ficticio</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <span class="num">02</span>
+          <h3>Desarrollo a medida</h3>
+          <p>Si lo que necesitas no existe, lo construimos: automatizaciones, aplicaciones, webs y herramientas internas con IA, conectadas a lo que ya usas. Las tareas que hoy alguien hace a mano pasan a hacerse solas.</p>
+          <ul>
+            <li>Automatización de procesos con n8n y Make</li>
+            <li>Apps, webs y herramientas internas con IA</li>
+            <li>Conectado a tu CRM, agenda y hojas de cálculo</li>
+          </ul>
+          <a class="go" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20me%20interesa%20un%20desarrollo%20a%20medida%20con%20IA" target="_blank" rel="noopener">Cuéntanos tu proyecto <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="svc">
+          <span class="num">03</span>
+          <h3>Consultoría y estrategia</h3>
+          <p>Antes de construir nada, miramos qué tareas te roban más tiempo y te damos un plan claro: qué hacer con IA, con qué herramientas y en qué orden. Si no te compensa, te lo decimos.</p>
+          <ul>
+            <li>Diagnóstico gratuito de 30 minutos</li>
+            <li>Plan de IA ordenado por prioridades</li>
+            <li>Qué herramientas usar y cuáles no</li>
+          </ul>
+          <a class="go" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito" target="_blank" rel="noopener">Pide tu diagnóstico gratuito <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="svc">
+          <span class="num">04</span>
+          <h3>Formación y mentoría</h3>
+          <p>Enseñamos a tu equipo a usar la IA en su día a día, con vuestros casos reales y con las herramientas que usáis de verdad, no con diapositivas genéricas.</p>
+          <ul>
+            <li>Sesiones individuales o en grupos pequeños</li>
+            <li>Para equipos, directivos y profesionales</li>
+            <li>Seguimiento cuando ya lo usáis a diario</li>
+          </ul>
+          <a class="go" href="#formacion">Ver cómo es <span aria-hidden="true">↓</span></a>
+        </article>
+      </div>
     </div>
-    <p class="lead rv svc-lead">Empezamos por entender tu negocio. Después construimos lo que de verdad necesitas: un agente que atiende tu WhatsApp, una herramienta hecha a tu medida o un plan para saber por dónde empezar.</p>
-    <div class="svc-grid">
-      <article class="svc star rv">
-        <div class="n"><span>01</span><span class="star-tag"><i class="rec"></i>Servicio estrella</span></div>
-        <h3>Agentes de IA</h3>
-        <p>Atienden tu WhatsApp las 24 horas: resuelven dudas, dan citas y hacen seguimiento de cada cliente. Puedes probar el nuestro ahora mismo.</p>
-        <div class="tags"><span>WhatsApp</span><span>Citas</span><span>Atención 24/7</span><span>Seguimiento</span></div>
-        <a class="go" href="#historia">Mira cómo trabaja <span aria-hidden="true">↓</span></a>
-      </article>
-      <article class="svc rv">
-        <div class="n"><span>02</span></div>
-        <h3>Desarrollo a medida</h3>
-        <p>Si lo que necesitas no existe, lo construimos: automatizaciones, aplicaciones, webs y herramientas internas con IA, conectadas a lo que ya usas.</p>
-        <div class="tags"><span>Automatizaciones</span><span>Apps y webs</span><span>Herramientas internas</span><span>n8n · Make</span></div>
-        <a class="go" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20me%20interesa%20un%20desarrollo%20a%20medida%20con%20IA" target="_blank" rel="noopener">Cuéntanos tu proyecto <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="svc rv">
-        <div class="n"><span>03</span></div>
-        <h3>Consultoría y estrategia</h3>
-        <p>Analizamos tu negocio, vemos qué tareas te roban más tiempo y te damos un plan claro: qué hacer con IA, con qué herramientas y en qué orden.</p>
-        <div class="tags"><span>Diagnóstico</span><span>Plan de IA</span><span>Herramientas</span><span>Prioridades</span></div>
-        <a class="go" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito" target="_blank" rel="noopener">Pide tu diagnóstico gratuito <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="svc rv">
-        <div class="n"><span>04</span></div>
-        <h3>Formación y mentoría</h3>
-        <p>Enseñamos a tu equipo a usar la IA en su día a día, en sesiones individuales o en grupos pequeños y con las herramientas que usáis de verdad.</p>
-        <div class="tags"><span>1:1</span><span>Equipos</span><span>Directivos</span><span>Seguimiento</span></div>
-        <a class="go" href="#mentoria">Ver cómo es <span aria-hidden="true">↓</span></a>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ═══════ ENTRADA A LA HISTORIA ═══════ -->
-<section class="story-intro" aria-label="Servicio estrella: agentes de IA">
-  <div class="wrap rv">
-    <div class="kicker">01 · Agentes de IA · servicio estrella</div>
-    <h2 class="disp"><span class="reveal-line"><span>Así trabaja un agente</span></span><span class="reveal-line"><span class="amber">en una noche cualquiera.</span></span></h2>
-  </div>
-</section>
+  <!-- ═══════ HISTORIA: UN DÍA CUALQUIERA ═══════ -->
+  <section class="story" id="historia">
+    <div class="wrap">
+      <p class="label">Un día cualquiera</p>
+      <h2>Un día con la IA <span class="orange">trabajando contigo</span></h2>
+      <p class="lead">Cuatro momentos de un martes cualquiera en un negocio pequeño: el día que empieza ordenado, el papeleo que se hace solo, un equipo que trabaja mejor y, sí, también la noche cubierta.</p>
 
-<!-- ═══════ HISTORIA: UNA NOCHE CUALQUIERA ═══════ -->
-<section class="story" id="historia" aria-label="Una noche cualquiera: cómo trabaja el agente">
-  <div class="stage">
-    <div class="scene on" data-scene="0"><img src="/img/clienta-escribe-1800.webp" alt="" loading="lazy" width="1800" height="1200"></div>
-    <div class="scene" data-scene="1"><img src="/img/manos-movil-1800.webp" alt="" loading="lazy" width="1800" height="1200"></div>
-    <div class="scene" data-scene="2"><img src="/img/peluqueria-interior-900.webp" alt="" loading="lazy" width="900" height="600"></div>
-    <div class="scene dawn" data-scene="3"></div>
-
-    <div class="wrap stage-in">
-      <div class="stage-text">
-        <div class="clock" id="clock">23:40</div>
-        <div class="chapter" id="chapter">Capítulo 1 · Ella</div>
-        <div class="caption">
-          <p class="on">Lucía quiere cita para mañana. Desde la cama, escribe a <em>tres peluquerías</em>.</p>
-          <p>La tuya contesta en <em>tres segundos</em>. Las otras dos lo harán mañana, a las diez.</p>
-          <p>Elige hora. Queda en tu agenda, con <em>recordatorio</em> para el día antes. Nadie ha cogido el teléfono.</p>
-          <p>Te despiertas con <em>tres citas nuevas</em> y ningún mensaje sin contestar. Ahora sí: el café.</p>
+      <div class="story-grid">
+        <div class="chapters">
+          <article class="chapter" data-chapter="0">
+            <div class="card">
+              <p class="when">08:12 · La mañana</p>
+              <h3>El día empieza ordenado</h3>
+              <p>Antes de abrir ya tienes el resumen: citas de hoy, presupuestos pendientes y quién espera respuesta. El agente ha atendido lo que llegó de madrugada y te deja solo lo que necesita tu criterio.</p>
+              <div class="bar"><i></i></div>
+            </div>
+          </article>
+          <article class="chapter" data-chapter="1">
+            <div class="card">
+              <p class="when">11:40 · Los procesos</p>
+              <h3>El papeleo se hace solo</h3>
+              <p>Facturas que se registran, documentos que se generan y datos que pasan de tu correo a tu programa de gestión sin que nadie los copie a mano. Es el desarrollo a medida: automatización discreta, de la que se nota en horas.</p>
+              <div class="bar"><i></i></div>
+            </div>
+          </article>
+          <article class="chapter" data-chapter="2">
+            <div class="card">
+              <p class="when">16:20 · El equipo</p>
+              <h3>Tu gente, con superpoderes</h3>
+              <p>Tu equipo prepara propuestas, resume reuniones y responde correos con ayuda de la IA, porque lo ha aprendido con vuestros casos reales. Menos tiempo en lo mecánico, más en el cliente.</p>
+              <div class="bar"><i></i></div>
+            </div>
+          </article>
+          <article class="chapter" data-chapter="3">
+            <div class="card">
+              <p class="when">23:47 · La noche</p>
+              <h3>Y cuando cierras, sigue atendiendo</h3>
+              <p>Alguien quiere cita a las doce menos cuarto de la noche. El agente responde por WhatsApp, propone huecos reales y deja la reserva hecha en tu agenda. Nadie ha cogido el teléfono.</p>
+              <div class="bar"><i></i></div>
+              <p class="story-note">Recreación con un negocio ficticio</p>
+            </div>
+          </article>
         </div>
-        <div class="progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-        <p class="mono" style="color:var(--tx3);margin-top:22px;font-size:.7rem">Recreación con un negocio ficticio</p>
-      </div>
 
-      <div class="phone" aria-hidden="true">
-        <div class="screen">
-          <div class="sb"><span id="sbt">23:40</span><span>●●● 5G</span></div>
-          <div class="wa-top"><div class="av">L</div><div><b>Estudio Lúa · Peluquería</b><span>en línea</span></div></div>
-          <div class="thread">
-            <div class="m me" data-s="0">Holaa, ¿tenéis hueco mañana para mechas y corte? 🙏<span class="t">23:40</span></div>
-            <div class="m bot" data-s="1">¡Hola Lucía! 😊 Mechas + corte son unas 2 h 30 min. Mañana con Marta tengo:
-              <span class="slot">Sáb · 10:30</span><span class="slot">Sáb · 16:00</span><span class="t">23:40</span></div>
-            <div class="m me" data-s="2">La de las 10:30 👌<span class="t">23:41</span></div>
-            <div class="m bot" data-s="2">Reservado ✅ Mañana a las 10:30 con Marta. Si te surge algo, escríbeme por aquí y te la muevo.<span class="t">23:41</span></div>
-            <div class="cal" data-s="2"><div class="d"><small>SÁB</small>14</div><div><b>Mechas + corte · Lucía</b><span>10:30 – 13:00 · Marta · añadido a tu agenda</span></div></div>
+        <div class="phone-col" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="phone-head">
+                <span class="avatar">IA</span>
+                <span><b>Tu negocio</b><span>sistemas en marcha</span></span>
+                <span class="phone-clock" id="phoneClock">08:12</span>
+              </div>
+              <div class="phone-body" id="phoneBody"></div>
+              <div class="phone-input"><span>Todo bajo control</span><span class="send">➤</span></div>
+            </div>
           </div>
         </div>
-        <div class="lock" id="lock">
-          <div class="lt">8:30</div>
-          <div class="ld">sábado</div>
-          <div class="card"><b>MontAI · resumen de la noche <span>ahora</span></b>3 citas nuevas · 5 dudas resueltas · 1 conversación te espera</div>
-          <div class="card"><b>Calendario <span>10:30</span></b>Mechas + corte · Lucía</div>
-          <div class="card"><b>WhatsApp <span>7:52</span></b>Carmen: ¡Gracias! Allí estaré 😊</div>
-        </div>
       </div>
     </div>
-  </div>
-  <div class="steps-track" aria-hidden="true">
-    <div class="st" data-step="0"></div>
-    <div class="st" data-step="1"></div>
-    <div class="st" data-step="2"></div>
-    <div class="st" data-step="3"></div>
-  </div>
-</section>
+  </section>
 
-<!-- ═══════ PRUÉBALO ═══════ -->
-<section class="pad" id="probar">
-  <div class="wrap">
-    <div class="try-head">
-      <div class="rv">
-        <div class="kicker">Pruébalo antes de contratar</div>
-        <h2 class="disp"><span class="reveal-line"><span>No te lo contamos.</span></span><span class="reveal-line"><span class="amber">Escríbele.</span></span></h2>
-        <p class="lead" style="margin-top:28px">Casi todas las agencias te enseñan un vídeo. Nosotros te damos el número: nuestro WhatsApp lo atiende un agente como el que instalaríamos en tu negocio.</p>
-        <a class="number" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20probar%20el%20agente%20de%20MontAI" target="_blank" rel="noopener" aria-label="Escribir al +34 676 08 57 50 por WhatsApp">+34 <span>676 08 57 50</span></a>
-      </div>
-      <div class="qr rv"><svg role="img" aria-label="Código QR para escribir a MontAI por WhatsApp" viewBox="0 0 37 37" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" class="segno"><path class="qrline" stroke="#1b1a17" d="M0 0.5h7m2 0h3m1 0h2m2 0h8m1 0h1m3 0h7m-37 1h1m5 0h1m2 0h2m1 0h3m1 0h1m3 0h2m2 0h1m1 0h2m2 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m5 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h2m7 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h3m3 0h9m1 0h1m3 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h2m5 0h2m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h4m6 0h4m-22 1h1m1 0h5m3 0h2m2 0h4m1 0h1m2 0h1m2 0h4m1 0h5m-34 1h2m6 0h4m1 0h2m3 0h2m2 0h2m1 0h1m2 0h1m1 0h1m3 0h1m-35 1h3m2 0h1m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1m1 0h1m2 0h7m3 0h2m-35 1h1m1 0h1m2 0h5m1 0h3m3 0h4m4 0h3m3 0h1m2 0h1m-31 1h1m1 0h1m1 0h2m1 0h6m3 0h1m2 0h1m1 0h6m1 0h3m-37 1h3m1 0h1m2 0h1m1 0h3m4 0h1m1 0h7m1 0h1m4 0h1m-32 1h3m1 0h1m1 0h2m1 0h1m2 0h2m1 0h1m5 0h2m4 0h7m2 0h1m-36 1h1m1 0h1m1 0h1m2 0h6m2 0h1m1 0h1m2 0h3m4 0h5m2 0h2m-36 1h1m3 0h2m3 0h1m3 0h1m2 0h1m1 0h1m2 0h1m1 0h3m2 0h4m1 0h1m-35 1h1m1 0h3m4 0h1m1 0h1m1 0h4m1 0h4m1 0h2m1 0h1m4 0h1m1 0h1m1 0h1m-35 1h3m1 0h2m1 0h1m1 0h5m5 0h3m1 0h5m1 0h1m2 0h4m-36 1h1m1 0h2m4 0h1m1 0h1m1 0h2m1 0h1m4 0h1m1 0h2m1 0h1m1 0h3m5 0h1m-37 1h1m3 0h1m1 0h2m2 0h1m2 0h1m3 0h2m3 0h1m2 0h1m4 0h1m1 0h2m-32 1h4m1 0h3m1 0h1m1 0h2m1 0h1m3 0h1m2 0h2m1 0h1m6 0h1m2 0h1m-36 1h1m1 0h4m1 0h1m1 0h7m3 0h3m2 0h1m1 0h2m2 0h3m1 0h2m-36 1h1m1 0h1m3 0h1m1 0h2m1 0h1m3 0h1m3 0h2m5 0h6m2 0h2m-34 1h1m1 0h2m1 0h3m2 0h1m2 0h1m1 0h2m5 0h3m1 0h4m1 0h1m1 0h1m-37 1h3m6 0h4m2 0h1m2 0h4m1 0h1m4 0h1m4 0h1m-34 1h1m1 0h3m1 0h1m3 0h1m1 0h2m1 0h4m2 0h2m2 0h3m1 0h1m2 0h1m1 0h3m-37 1h1m1 0h1m2 0h1m2 0h3m1 0h2m1 0h1m2 0h1m2 0h2m1 0h1m8 0h1m1 0h1m-36 1h1m1 0h1m1 0h4m1 0h1m1 0h2m2 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h9m-28 1h3m5 0h1m2 0h1m1 0h8m3 0h2m2 0h1m-37 1h7m3 0h4m1 0h2m1 0h1m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h3m1 0h1m2 0h2m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h2m2 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m3 0h1m1 0h1m2 0h10m1 0h3m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h2m1 0h2m2 0h2m5 0h2m1 0h1m3 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m4 0h1m2 0h1m2 0h1m3 0h1m6 0h2m-37 1h1m5 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h3m1 0h2m2 0h1m-37 1h7m1 0h1m1 0h1m9 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h3"/></svg>Escanea con el móvil y escríbele desde tu WhatsApp</div>
-    </div>
-
-    <div class="prompts">
-      <a class="prompt rv" href="https://wa.me/34676085750?text=Hola%2C%20%C2%BFcu%C3%A1nto%20costar%C3%ADa%20automatizar%20mi%20negocio%3F" target="_blank" rel="noopener">
-        <span class="n">PRUEBA 01</span>
-        <q>¿Cuánto costaría automatizar mi negocio?</q>
-        <span class="go"><svg><use href="#wa-icon"/></svg></span>
-        <p>Fíjate en cómo pregunta por tu sector antes de responder, igual que haría con tus clientes.</p>
-      </a>
-      <a class="prompt rv" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20una%20reuni%C3%B3n%20el%20jueves%20por%20la%20tarde" target="_blank" rel="noopener">
-        <span class="n">PRUEBA 02</span>
-        <q>Quiero una reunión el jueves por la tarde</q>
-        <span class="go"><svg><use href="#wa-icon"/></svg></span>
-        <p>Mira la agenda real, te ofrece huecos libres y reserva. Sin llamadas de por medio.</p>
-      </a>
-      <a class="prompt rv" href="https://wa.me/34676085750?text=Hola%2C%20te%20mando%20un%20audio" target="_blank" rel="noopener">
-        <span class="n">PRUEBA 03</span>
-        <q>Mándale un audio</q>
-        <span class="go"><svg><use href="#wa-icon"/></svg></span>
-        <p>Lo escucha, lo entiende y te contesta por escrito. Porque tus clientes también mandan audios.</p>
-      </a>
-    </div>
-    <div class="try-foot">
-      <span>Pulsa una prueba: se abre WhatsApp con el mensaje escrito y solo tienes que enviarlo.</span>
-      <span>Sin registros ni formularios · <a href="/privacidad.html">Privacidad</a></span>
-    </div>
-  </div>
-</section>
-
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-in">
-    <span>Clínicas</span><i>✦</i><span>Peluquerías</span><i>✦</i><span>Asesorías</span><i>✦</i><span>Restaurantes</span><i>✦</i><span>Talleres</span><i>✦</i><span>Academias</span><i>✦</i><span>Fisios</span><i>✦</i><span>Inmobiliarias</span><i>✦</i>
-    <span>Clínicas</span><i>✦</i><span>Peluquerías</span><i>✦</i><span>Asesorías</span><i>✦</i><span>Restaurantes</span><i>✦</i><span>Talleres</span><i>✦</i><span>Academias</span><i>✦</i><span>Fisios</span><i>✦</i><span>Inmobiliarias</span><i>✦</i>
-  </div>
-</div>
-
-<!-- ═══════ SECTORES ═══════ -->
-<section class="pad" id="sectores">
-  <div class="wrap">
-    <div class="sec-top rv">
-      <h2 class="disp"><span class="reveal-line"><span>Cada negocio pierde</span></span><span class="reveal-line"><span>la noche <span class="amber">a su manera.</span></span></span></h2>
-      <p class="lead">Una clínica pierde citas que nadie confirma. Una peluquería, reservas que llegan mientras tienes las manos ocupadas. Una asesoría, horas contestando lo mismo. Mira el tuyo.</p>
-    </div>
-    <div class="panels rv">
-      <a class="panel card" href="/sectores/ia-para-clinicas-dentales.html">
-        <img src="/img/clinica-dental-900.webp" alt="" loading="lazy" width="900" height="1348">
-        <span class="tag">Salud</span>
-        <h3>Clínicas dentales</h3>
-        <p>Da cita, la confirma y la recuerda el día antes. Menos sillones vacíos y una recepción que deja de vivir pegada al teléfono.</p>
-        <span class="more">Ver cómo</span>
-      </a>
-      <a class="panel card" href="/sectores/ia-para-peluquerias-y-estetica.html">
-        <img src="/img/peluqueria-noche-900.webp" alt="" loading="lazy" width="900" height="1350">
-        <span class="tag">Belleza</span>
-        <h3>Peluquerías y estética</h3>
-        <p>Reserva según la duración de cada servicio y la agenda de cada profesional, sin que sueltes las tijeras.</p>
-        <span class="more">Ver cómo</span>
-      </a>
-      <a class="panel card" href="/sectores/ia-para-asesorias-y-despachos.html">
-        <img src="/img/asesoria-despacho-900.webp" alt="" loading="lazy" width="900" height="1348">
-        <span class="tag">Profesionales</span>
-        <h3>Asesorías y despachos</h3>
-        <p>Resuelve las preguntas de siempre sobre plazos y documentos, filtra lo urgente y agenda el resto.</p>
-        <span class="more">Ver cómo</span>
-      </a>
-      <a class="panel other" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20mi%20sector%20no%20aparece%20en%20la%20web.%20Tengo%20un%20negocio%20de%3A%20" target="_blank" rel="noopener">
-        <img src="/img/restaurante-lluvia-900.webp" alt="" loading="lazy" width="900" height="1600">
-        <span class="tag">¿El tuyo no está?</span>
-        <h3>Restaurantes, talleres, academias…</h3>
-        <p>Si tu negocio recibe consultas por WhatsApp, funciona igual. Cuéntanos a qué te dedicas.</p>
-        <span class="more">Preguntar por WhatsApp</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════ QUÉ HACE EL AGENTE ═══════ -->
-<section class="pad" id="agente" style="padding-top:0">
-  <div class="wrap">
-    <div class="rv" style="margin-bottom:60px">
-      <div class="kicker">Agentes de IA · qué hacen</div>
-      <h2 class="disp"><span class="reveal-line"><span>Lo que hace</span></span><span class="reveal-line"><span class="amber">mientras no estás.</span></span></h2>
-    </div>
-    <div class="rows">
-      <div class="row rv"><span class="n">01 / Atiende</span><h3>Atención al cliente 24/7</h3><p>Resuelve dudas, precios y disponibilidad con la información real de tu negocio. Si hace falta una persona, te pasa la conversación ya resumida.</p></div>
-      <div class="row rv"><span class="n">02 / Agenda</span><h3>Agenda que se llena sola</h3><p>Ofrece tus huecos, reserva, confirma y recuerda la cita el día antes. Se sincroniza con tu Google Calendar.</p></div>
-      <div class="row rv"><span class="n">03 / Persigue</span><h3>Ningún cliente sin seguimiento</h3><p>Cada persona interesada queda apuntada con lo que necesita. Si no vuelve, el sistema le escribe.</p></div>
-      <div class="row rv"><span class="n">04 / Conecta</span><h3>Conectado a lo que ya usas</h3><p>WhatsApp, Google Calendar, tu CRM, hojas de cálculo y correo. Sin cambiar tu forma de trabajar.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════ CALCULADORA ═══════ -->
-<section class="pad" id="calculadora" style="padding-top:0">
-  <div class="wrap">
-    <div class="rv" style="margin-bottom:56px;max-width:900px">
-      <div class="kicker">Haz la cuenta</div>
-      <h2 class="disp"><span class="reveal-line"><span>¿Cuánto te cuesta</span></span><span class="reveal-line"><span class="amber">no contestar?</span></span></h2>
-      <p class="lead" style="margin-top:26px">Mueve los tres valores con los números de tu negocio. Es una estimación hecha con tus datos, no una promesa nuestra.</p>
-    </div>
-    <div class="calc rv">
-      <form class="calc-in" onsubmit="return false">
-        <div class="field">
-          <label for="c-q">Consultas a la semana que no contestas en el momento <output id="o-q" for="c-q">10</output></label>
-          <input type="range" id="c-q" min="1" max="60" value="10" step="1">
-        </div>
-        <p class="hint">Mensajes de noche, en fin de semana o mientras atiendes a otro cliente.</p>
-        <div class="field">
-          <label for="c-p">De cada 10, cuántas acaban yéndose a otro sitio <output id="o-p" for="c-p">2</output></label>
-          <input type="range" id="c-p" min="0" max="10" value="2" step="1">
-        </div>
-        <div class="field" style="margin-bottom:0">
-          <label for="c-v">Lo que te deja de media un cliente nuevo <output id="o-v" for="c-v">60 €</output></label>
-          <input type="range" id="c-v" min="10" max="1500" value="60" step="10">
-        </div>
-      </form>
-      <div class="calc-out" aria-live="polite">
+  <!-- ═══════ PRUÉBALO: EL AGENTE REAL ═══════ -->
+  <section id="probar">
+    <div class="wrap">
+      <div class="try-real">
         <div>
-          <span class="mono" style="color:var(--tx2)">Se te escapan aproximadamente</span>
-          <div class="big" id="o-total">520 €</div>
-          <p>al mes, en <strong id="o-lost">9 clientes</strong> que preguntaron y no esperaron.</p>
+          <p class="label">Pruébalo antes de contratar</p>
+          <h2>No te lo contamos. <span class="amber">Escríbele.</span></h2>
+          <p class="lead" style="margin-top:26px">Casi todas las agencias te enseñan un vídeo. Nosotros te damos el número: nuestro WhatsApp lo atiende un agente como el que instalaríamos en tu negocio.</p>
+          <a class="number" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20probar%20el%20agente%20de%20MontAI" target="_blank" rel="noopener" aria-label="Escribir al +34 676 08 57 50 por WhatsApp">+34 <span>676 08 57 50</span></a>
         </div>
+        <div class="qr"><svg role="img" aria-label="Código QR para escribir a MontAI por WhatsApp" viewBox="0 0 37 37" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" class="segno"><path class="qrline" stroke="#1b1a17" d="M0 0.5h7m2 0h3m1 0h2m2 0h8m1 0h1m3 0h7m-37 1h1m5 0h1m2 0h2m1 0h3m1 0h1m3 0h2m2 0h1m1 0h2m2 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m5 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h2m7 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h3m3 0h9m1 0h1m3 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h2m5 0h2m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h4m6 0h4m-22 1h1m1 0h5m3 0h2m2 0h4m1 0h1m2 0h1m2 0h4m1 0h5m-34 1h2m6 0h4m1 0h2m3 0h2m2 0h2m1 0h1m2 0h1m1 0h1m3 0h1m-35 1h3m2 0h1m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1m1 0h1m2 0h7m3 0h2m-35 1h1m1 0h1m2 0h5m1 0h3m3 0h4m4 0h3m3 0h1m2 0h1m-31 1h1m1 0h1m1 0h2m1 0h6m3 0h1m2 0h1m1 0h6m1 0h3m-37 1h3m1 0h1m2 0h1m1 0h3m4 0h1m1 0h7m1 0h1m4 0h1m-32 1h3m1 0h1m1 0h2m1 0h1m2 0h2m1 0h1m5 0h2m4 0h7m2 0h1m-36 1h1m1 0h1m1 0h1m2 0h6m2 0h1m1 0h1m2 0h3m4 0h5m2 0h2m-36 1h1m3 0h2m3 0h1m3 0h1m2 0h1m1 0h1m2 0h1m1 0h3m2 0h4m1 0h1m-35 1h1m1 0h3m4 0h1m1 0h1m1 0h4m1 0h4m1 0h2m1 0h1m4 0h1m1 0h1m1 0h1m-35 1h3m1 0h2m1 0h1m1 0h5m5 0h3m1 0h5m1 0h1m2 0h4m-36 1h1m1 0h2m4 0h1m1 0h1m1 0h2m1 0h1m4 0h1m1 0h2m1 0h1m1 0h3m5 0h1m-37 1h1m3 0h1m1 0h2m2 0h1m2 0h1m3 0h2m3 0h1m2 0h1m4 0h1m1 0h2m-32 1h4m1 0h3m1 0h1m1 0h2m1 0h1m3 0h1m2 0h2m1 0h1m6 0h1m2 0h1m-36 1h1m1 0h4m1 0h1m1 0h7m3 0h3m2 0h1m1 0h2m2 0h3m1 0h2m-36 1h1m1 0h1m3 0h1m1 0h2m1 0h1m3 0h1m3 0h2m5 0h6m2 0h2m-34 1h1m1 0h2m1 0h3m2 0h1m2 0h1m1 0h2m5 0h3m1 0h4m1 0h1m1 0h1m-37 1h3m6 0h4m2 0h1m2 0h4m1 0h1m4 0h1m4 0h1m-34 1h1m1 0h3m1 0h1m3 0h1m1 0h2m1 0h4m2 0h2m2 0h3m1 0h1m2 0h1m1 0h3m-37 1h1m1 0h1m2 0h1m2 0h3m1 0h2m1 0h1m2 0h1m2 0h2m1 0h1m8 0h1m1 0h1m-36 1h1m1 0h1m1 0h4m1 0h1m1 0h2m2 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h9m-28 1h3m5 0h1m2 0h1m1 0h8m3 0h2m2 0h1m-37 1h7m3 0h4m1 0h2m1 0h1m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h3m1 0h1m2 0h2m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h2m2 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m3 0h1m1 0h1m2 0h10m1 0h3m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h2m1 0h2m2 0h2m5 0h2m1 0h1m3 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m4 0h1m2 0h1m2 0h1m3 0h1m6 0h2m-37 1h1m5 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h3m1 0h2m2 0h1m-37 1h7m1 0h1m1 0h1m9 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h3"/></svg><p>Escanéalo con el móvil</p></div>
+      </div>
+
+      <div class="real-prompts">
+        <a class="real" href="https://wa.me/34676085750?text=Hola%2C%20%C2%BFcu%C3%A1nto%20costar%C3%ADa%20automatizar%20mi%20negocio%3F" target="_blank" rel="noopener">
+          <span class="n">PRUEBA 01</span>
+          <q>¿Cuánto costaría automatizar mi negocio?</q>
+          <p>Fíjate en cómo pregunta por tu sector antes de responder, igual que haría con tus clientes.</p>
+          <span class="go"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Enviar por WhatsApp</span>
+        </a>
+        <a class="real" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20una%20reuni%C3%B3n%20el%20jueves%20por%20la%20tarde" target="_blank" rel="noopener">
+          <span class="n">PRUEBA 02</span>
+          <q>Quiero una reunión el jueves por la tarde</q>
+          <p>Mira la agenda real, te ofrece huecos libres y reserva. Sin llamadas de por medio.</p>
+          <span class="go"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Enviar por WhatsApp</span>
+        </a>
+        <a class="real" href="https://wa.me/34676085750?text=Hola%2C%20te%20mando%20un%20audio" target="_blank" rel="noopener">
+          <span class="n">PRUEBA 03</span>
+          <q>Mándale un audio</q>
+          <p>Lo escucha, lo entiende y te contesta por escrito. Porque tus clientes también mandan audios.</p>
+          <span class="go"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Abrir WhatsApp</span>
+        </a>
+      </div>
+      <div class="try-foot">
+        <span>Pulsa una prueba: se abre WhatsApp con el mensaje escrito y solo tienes que enviarlo.</span>
+        <span>Sin registros ni formularios · <a href="/privacidad.html">Privacidad</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ ¿POR DÓNDE EMPIEZO? ═══════ -->
+  <section class="orient" id="orientacion">
+    <div class="wrap">
+      <p class="label">¿Por dónde empiezo?</p>
+      <h2>Cuéntanos tu problema, <span class="amber">te orientamos</span></h2>
+      <p class="lead">No todo se resuelve con un agente de WhatsApp. Toca el problema que más se parece al tuyo y mira qué servicio encaja, o escríbelo con tus palabras.</p>
+
+      <div class="try-grid">
         <div>
-          <a class="btn btn-wa" id="calc-wa" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20he%20hecho%20el%20c%C3%A1lculo%20en%20la%20web%20y%20quiero%20verlo%20con%20vosotros" target="_blank" rel="noopener"><svg><use href="#wa-icon"/></svg> Revisar mi caso gratis</a>
-          <p class="fine">Se abre WhatsApp con tus números ya escritos. Cálculo: consultas × 4,3 semanas × proporción que se va × valor medio.</p>
+          <div class="prompts" id="prompts">
+            <button class="prompt" type="button" data-prompt="0"><span>«Pierdo clientes porque tardo en responder»</span><span class="arr" aria-hidden="true">→</span></button>
+            <button class="prompt" type="button" data-prompt="1"><span>«Mi equipo pierde horas en papeleo repetitivo»</span><span class="arr" aria-hidden="true">→</span></button>
+            <button class="prompt" type="button" data-prompt="2"><span>«Quiero usar IA pero no sé por dónde empezar»</span><span class="arr" aria-hidden="true">→</span></button>
+          </div>
+          <p class="try-note">Respuestas orientativas escritas por nosotros para esta página. En el diagnóstico gratuito miramos tu caso concreto antes de recomendarte nada.</p>
+        </div>
+        <div class="demo">
+          <div class="demo-head"><span class="dot" aria-hidden="true"></span> MontAI · orientación</div>
+          <div class="demo-body" id="demoBody" aria-live="polite">
+            <p class="demo-empty">Elige un problema de la izquierda<br>y te decimos qué servicio encaja.</p>
+          </div>
+          <form class="demo-form" id="demoForm">
+            <label class="sr" for="demoInput">Escribe tu problema</label>
+            <input id="demoInput" type="text" placeholder="Escribe tu problema…" autocomplete="off" maxlength="140">
+            <button type="submit">Enviar</button>
+          </form>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ═══════ PROCESO ═══════ -->
-<section class="pad" id="proceso" style="padding-top:0">
-  <div class="wrap">
-    <div class="rv">
-      <div class="kicker">Cómo trabajamos</div>
-      <h2 class="disp"><span class="reveal-line"><span>Sin sorpresas,</span></span><span class="reveal-line"><span class="amber">de principio a fin.</span></span></h2>
-    </div>
-    <div class="timeline" id="timeline">
-      <span class="fill" aria-hidden="true"></span>
-      <div class="tstep rv"><span class="when">Día 1 · Gratis</span><h3>Diagnóstico gratuito</h3><p>30 minutos. Miramos tu negocio y vemos dónde te compensa la IA y qué tarea te está robando más tiempo. Si no creemos que te compense, te lo decimos.</p></div>
-      <div class="tstep rv"><span class="when">Plazo cerrado en el presupuesto</span><h3>Lo construimos y lo probamos</h3><p>Configuramos el agente o desarrollamos la herramienta con tus datos, tus procesos y tu forma de hablar. Lo conectamos a lo que ya usas y lo pruebas tú antes que nadie. Un agente de WhatsApp suele estar listo en 7–14 días hábiles.</p></div>
-      <div class="tstep rv"><span class="when">Después del arranque</span><h3>Funciona y lo seguimos afinando</h3><p>Empieza a trabajar de verdad. Revisamos cómo va con casos reales y lo ajustamos, con soporte y revisiones mensuales incluidas.</p></div>
-    </div>
-  </div>
-</section>
+  <!-- ═══════ SECTORES (WebMCP lee #sectores a.card) ═══════ -->
+  <section class="cream" id="sectores">
+    <div class="wrap">
+      <p class="label">Sectores</p>
+      <h2>Negocios con mucho trabajo <span style="color:#b25b00">repetitivo</span></h2>
+      <p class="lead">Si tu día se va entre mensajes, citas, documentos y tareas que se repiten, hay algo que la IA puede quitarte de encima. Estos son tres ejemplos; el tuyo se parece a alguno.</p>
 
-<!-- ═══════ PRECIO + MENTORÍA ═══════ -->
-<section class="pad" id="precio" style="padding-top:0">
-  <div class="wrap">
-    <div class="price">
-      <div class="rv">
-        <div class="kicker">Hablemos de dinero</div>
-        <h2 class="disp"><span class="reveal-line"><span>¿Cuánto</span></span><span class="reveal-line"><span class="amber">cuesta?</span></span></h2>
+      <div class="sector-grid">
+        <a class="sector card" href="/sectores/ia-para-clinicas-dentales.html">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3.5C4.8 3.5 3 5.4 3 7.8c0 3.4 1.7 4.6 2.2 7.3.4 2 .7 5.4 2.3 5.4 1.8 0 1.3-4.2 4.5-4.2s2.7 4.2 4.5 4.2c1.6 0 1.9-3.4 2.3-5.4C19.3 12.4 21 11.2 21 7.8c0-2.4-1.8-4.3-4-4.3-1.9 0-2.7 1-5 1s-3.1-1-5-1Z"/></svg>
+          <h3>Clínicas dentales</h3>
+          <p>Da cita, la confirma y la recuerda el día antes. Menos sillones vacíos y una recepción que deja de vivir pegada al teléfono.</p>
+          <p class="ex">Primeras visitas, higienes y revisiones, también fuera de horario.</p>
+          <span class="more">Ver cómo →</span>
+        </a>
+        <a class="sector card" href="/sectores/ia-para-peluquerias-y-estetica.html">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 7.9 20 19M8.1 16.1 20 5"/></svg>
+          <h3>Peluquerías y estética</h3>
+          <p>Reserva según la duración de cada servicio y la agenda de cada profesional, sin que sueltes las tijeras.</p>
+          <p class="ex">Agenda llena sin estar pendiente del teléfono todo el día.</p>
+          <span class="more">Ver cómo →</span>
+        </a>
+        <a class="sector card" href="/sectores/ia-para-asesorias-y-despachos.html">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V6a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M14 4v6h6M8 14h8M8 17.5h5"/></svg>
+          <h3>Asesorías y despachos</h3>
+          <p>Resuelve las preguntas de siempre sobre plazos y documentos, filtra lo urgente y agenda el resto.</p>
+          <p class="ex">Menos tiempo contestando lo mismo, más tiempo para asesorar.</p>
+          <span class="more">Ver cómo →</span>
+        </a>
+      </div>
+      <div class="sector-more">
+        <b>Y también</b>
+        <span>Restaurantes</span><span>Talleres</span><span>Academias</span><span>Fisioterapia</span><span>Inmobiliarias</span><span>Clínicas veterinarias</span>
+        <a href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20mi%20sector%20no%20aparece%20en%20la%20web.%20Tengo%20un%20negocio%20de%3A%20" target="_blank" rel="noopener">¿El tuyo no está? Pregúntanos →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CAPACIDADES ═══════ -->
+  <section id="capacidades">
+    <div class="wrap">
+      <p class="label">Qué cambia en tu día</p>
+      <h2>Cuatro cambios que <span class="orange">se notan</span></h2>
+
+      <div class="caps">
+        <article class="cap">
+          <span class="num">01</span>
+          <h3>Clientes atendidos siempre</h3>
+          <p>El agente responde en WhatsApp de madrugada, en festivos y mientras estás con otro cliente, con la información real de tu negocio. Si la conversación necesita a una persona, te la pasa con un resumen.</p>
+        </article>
+        <article class="cap">
+          <span class="num">02</span>
+          <h3>Horas que vuelven</h3>
+          <p>Facturas, documentos, avisos y datos que se mueven solos entre tus herramientas. Las horas que se iban en lo repetitivo vuelven a donde aportan: el cliente.</p>
+        </article>
+        <article class="cap">
+          <span class="num">03</span>
+          <h3>Un equipo que sabe usarla</h3>
+          <p>Formación práctica y mentoría para que la IA no sea «eso que instaló alguien», sino una herramienta que tu gente usa cada día con criterio.</p>
+        </article>
+        <article class="cap">
+          <span class="num">04</span>
+          <h3>Conectado a lo que ya usas</h3>
+          <div>
+            <p>Nada de copiar y pegar entre pantallas: agentes y automatizaciones leen y escriben donde ya trabajas, sin cambiar tu forma de trabajar.</p>
+            <div class="chips"><span>WhatsApp</span><span>Google Calendar</span><span>CRM</span><span>Hojas de cálculo</span><span>Correo</span><span>n8n</span><span>Make</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CALCULADORA ═══════ -->
+  <section class="calc" id="calculadora">
+    <div class="wrap">
+      <p class="label">Haz tus cuentas</p>
+      <h2>¿Cuánto tiempo se va en <span class="amber">tareas repetitivas?</span></h2>
+      <p class="lead">Mensajes, citas, documentos, datos que se copian a mano… Mueve los tres controles con tus números aproximados y mira cuánto vale el tiempo que podrías recuperar.</p>
+
+      <div class="calc-grid">
+        <form class="calc-in" onsubmit="return false">
+          <div class="slider-row">
+            <div class="slider-top">
+              <label for="sHoras">Horas a la semana en tareas repetitivas</label>
+              <output id="oHoras" for="sHoras">12</output>
+            </div>
+            <input type="range" id="sHoras" min="0" max="60" step="1" value="12">
+            <p>Entre tú y tu equipo: responder lo mismo, dar citas, pasar datos, preparar documentos.</p>
+          </div>
+          <div class="slider-row">
+            <div class="slider-top">
+              <label for="sCoste">Coste medio de una hora de trabajo</label>
+              <output id="oCoste" for="sCoste">25&nbsp;€</output>
+            </div>
+            <input type="range" id="sCoste" min="10" max="80" step="1" value="25">
+            <p>Lo que te cuesta, de media, una hora de tu tiempo o del de tu equipo.</p>
+          </div>
+          <div class="slider-row">
+            <div class="slider-top">
+              <label for="sPct">Parte que crees que se podría automatizar</label>
+              <output id="oPct" for="sPct">50&nbsp;%</output>
+            </div>
+            <input type="range" id="sPct" min="0" max="90" step="5" value="50">
+            <p>Sé prudente: no todo se puede automatizar. En el diagnóstico lo miramos tarea por tarea.</p>
+          </div>
+        </form>
+
+        <div class="calc-out" aria-live="polite">
+          <p class="label">Valor del tiempo liberado</p>
+          <p class="big-money"><span id="moneyMonth">650&nbsp;€</span><small> / mes</small></p>
+          <div class="calc-rows">
+            <div><span>Horas liberadas al mes</span><b id="hoursMonth">26</b></div>
+            <div><span>Horas liberadas al año</span><b id="hoursYear">312</b></div>
+            <div><span>Valor del tiempo al año</span><b id="moneyYear">7.800&nbsp;€</b></div>
+          </div>
+          <a class="btn btn-wa" id="calcWa" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20he%20hecho%20las%20cuentas%20en%20la%20web%20y%20quiero%20hablar%20de%20automatizar%20tareas" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Revisar mi caso gratis</a>
+          <p class="calc-fine">Estimación orientativa con tus datos; no es una promesa de resultados. Se abre WhatsApp con tus números ya escritos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ PROCESO (WebMCP lee #proceso h3) ═══════ -->
+  <section id="proceso">
+    <div class="wrap">
+      <p class="label">Cómo trabajamos</p>
+      <h2>Sin sorpresas, <span class="orange">de principio a fin</span></h2>
+      <div class="steps">
+        <article class="step">
+          <span class="num">1</span>
+          <h3>Diagnóstico gratuito</h3>
+          <p>Treinta minutos para mirar cómo trabajáis hoy: dónde se va el tiempo y qué tarea te compensa más quitarte de encima. Si no creemos que te compense, te lo decimos.</p>
+          <p class="tag">30 min · Sin compromiso</p>
+        </article>
+        <article class="step">
+          <span class="num">2</span>
+          <h3>Lo construimos y lo probamos</h3>
+          <p>Configuramos el agente o desarrollamos la herramienta con tus datos, tus procesos y tu forma de hablar. Lo conectamos a lo que ya usas y lo pruebas tú antes que nadie.</p>
+          <p class="tag">Agente de WhatsApp: 7–14 días hábiles</p>
+        </article>
+        <article class="step">
+          <span class="num">3</span>
+          <h3>Funciona y lo seguimos afinando</h3>
+          <p>Empieza a trabajar de verdad. Revisamos cómo va con casos reales y lo ajustamos, con soporte y revisiones mensuales incluidas.</p>
+          <p class="tag">Soporte · Revisiones mensuales</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ PRECIO ═══════ -->
+  <section id="precio" style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <p class="label">Hablemos de dinero</p>
+        <h2>¿Cuánto <span class="amber">cuesta?</span></h2>
         <p class="lead" style="margin-top:26px"><strong>Depende de lo que necesites.</strong> Quien te dé un precio cerrado sin conocer tu negocio se lo está inventando. Lo que sí te garantizamos es cómo funciona.</p>
-        <p class="note">La referencia útil no es el precio, sino lo que te cuesta hoy el problema. Si no la tienes, <a href="#calculadora">haz la cuenta</a>.</p>
+        <p class="price-note">La referencia útil no es el precio, sino lo que te cuesta hoy el problema. Si no la tienes, <a href="#calculadora">haz la cuenta</a>.</p>
       </div>
-      <div class="rv">
+      <div>
         <ul class="checks">
           <li><strong>Presupuesto cerrado antes de empezar.</strong> Sabes lo que pagas y lo que recibes.</li>
           <li><strong>Sin cuotas sorpresa</strong> ni letra pequeña a los tres meses.</li>
           <li><strong>El diagnóstico es gratis</strong> y no te compromete a nada.</li>
           <li><strong>Si no lo vemos rentable, te lo decimos.</strong> Preferimos eso a un cliente descontento.</li>
         </ul>
-        <a class="btn btn-wa" style="margin-top:34px" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito" target="_blank" rel="noopener"><svg><use href="#wa-icon"/></svg> Pedir mi diagnóstico gratuito</a>
+        <a class="btn btn-wa" style="margin-top:30px" href="https://wa.me/34676085750?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Pedir mi diagnóstico gratuito</a>
       </div>
     </div>
+  </section>
 
-    <div class="mentor rv" id="mentoria">
-      <div>
-        <div class="kicker">04 · Formación y mentoría</div>
-        <h3>Mentoría y acompañamiento 1:1</h3>
+  <!-- ═══════ FORMACIÓN + QUIÉNES SOMOS ═══════ -->
+  <section id="formacion">
+    <div class="wrap split">
+      <div id="mentoria">
+        <p class="label">Formación y mentoría</p>
+        <h2>Que tu equipo también <span class="amber">sepa usarla</span></h2>
+        <p class="lead">La IA funciona mejor cuando el equipo entiende qué hace y qué no. Formamos a personas, no a diapositivas.</p>
+        <div class="format-list">
+          <div class="format">
+            <h3>A la medida de cada persona</h3><span class="dur">1:1 o grupos</span>
+            <p>Sesiones individuales o en grupos pequeños, según el nivel de cada uno.</p>
+          </div>
+          <div class="format">
+            <h3>Con vuestras herramientas</h3><span class="dur">Casos reales</span>
+            <p>Sobre el CRM, las automatizaciones (n8n, Make) y los asistentes que usáis de verdad.</p>
+          </div>
+          <div class="format">
+            <h3>Seguimiento tras el arranque</h3><span class="dur">Mentoría</span>
+            <p>Resolvemos dudas y ajustamos procesos cuando ya lo usáis en el día a día.</p>
+          </div>
+          <div class="format">
+            <h3>Para directivos y profesionales</h3><span class="dur">Uso propio</span>
+            <p>Para quien quiere meter la IA en su propia forma de trabajar.</p>
+          </div>
+        </div>
       </div>
-      <ul class="mlist">
-        <li><b>A la medida de cada persona</b><span>Sesiones individuales o en grupos pequeños, según el nivel de cada uno.</span></li>
-        <li><b>Con vuestras herramientas</b><span>Sobre el CRM, las automatizaciones (n8n, Make) y los asistentes que usáis de verdad.</span></li>
-        <li><b>Seguimiento tras el arranque</b><span>Resolvemos dudas y ajustamos procesos cuando ya lo usáis en el día a día.</span></li>
-        <li><b>Para directivos y profesionales</b><span>Para quien quiere meter la IA en su propia forma de trabajar.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
 
-<!-- ═══════ QUIÉNES SOMOS + CONTACTO ═══════ -->
-<section class="pad about" id="sobre-nosotros" style="padding-top:0">
-  <span class="ghost" aria-hidden="true">Cáceres</span>
-  <div class="wrap">
-    <div class="rv" style="margin-bottom:56px">
-      <div class="kicker">Quiénes somos</div>
-      <h2 class="disp"><span class="reveal-line"><span>Pequeños,</span></span><span class="reveal-line"><span class="amber">de Cáceres.</span></span></h2>
-    </div>
-    <div class="about-grid">
-      <div class="rv">
-        <p class="lead" style="margin-bottom:20px">Somos una agencia de inteligencia artificial para negocios pequeños de toda España.</p>
-        <p>No vendemos software genérico: diseñamos cada agente y cada herramienta sobre el día a día real del negocio, los conectamos a lo que ya usa (WhatsApp, calendario, CRM, n8n o Make) y formamos a quien los va a usar.</p>
+      <div class="about-card" id="sobre-nosotros">
+        <p class="label">Quiénes somos</p>
+        <p class="big">Pequeños, <em>de Cáceres</em>, para negocios de toda España.</p>
+        <p>Somos una agencia de inteligencia artificial para negocios pequeños. No vendemos software genérico: diseñamos cada agente y cada herramienta sobre el día a día real del negocio, los conectamos a lo que ya usa (WhatsApp, calendario, CRM, n8n o Make) y formamos a quien los va a usar.</p>
         <p>Y usamos lo que vendemos: el agente que contesta nuestro WhatsApp es nuestro.</p>
-      </div>
-      <div class="rv" id="contacto">
-        <ul class="contact">
+        <ul class="contact" id="contacto">
           <li><small>WhatsApp</small><a href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener">+34 676 08 57 50</a></li>
           <li><small>Email</small><a href="mailto:montai@montai.es?subject=Quiero%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20IA">montai@montai.es</a></li>
           <li><small>Dónde</small><span>Cáceres · en remoto con toda España</span></li>
         </ul>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ═══════ FAQ (debe coincidir con el FAQPage del JSON-LD) ═══════ -->
-<section class="pad" id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div class="rv">
-      <div class="kicker">Dudas frecuentes</div>
-      <h2 class="disp"><span class="reveal-line"><span>Lo que nos preguntáis</span></span><span class="reveal-line"><span class="amber">antes de dar el paso.</span></span></h2>
+  <!-- ═══════ FAQ (debe coincidir con el FAQPage del JSON-LD; WebMCP lee .faq-item h3 y .body) ═══════ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <p class="label">Preguntas frecuentes</p>
+      <h2>Lo que nos preguntáis <span class="orange">antes de dar el paso</span></h2>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1">¿Solo hacéis agentes de WhatsApp?</button></h3>
+          <div class="faq-a" id="faq-1"><div><div class="body"><strong>No.</strong> El agente de WhatsApp es nuestro servicio más conocido porque puedes probarlo al momento, pero también desarrollamos herramientas a medida con IA, hacemos consultoría para decidir dónde te compensa usarla y formamos a tu equipo. Cuéntanos qué necesitas y te decimos si podemos ayudarte.</div></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2">¿El cliente se dará cuenta de que habla con una IA?</button></h3>
+          <div class="faq-a" id="faq-2"><div><div class="body">No lo escondemos, pero tampoco lo disfrazamos de persona. El agente se presenta como asistente y resuelve en segundos. Cuando la conversación necesita a alguien de tu equipo, te la pasa con el contexto ya resumido. <strong>Un cliente que descubre un engaño pierde la confianza; uno al que le resuelven en 10 segundos, la gana.</strong></div></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3">¿Necesito saber de tecnología?</button></h3>
+          <div class="faq-a" id="faq-3"><div><div class="body">No. Nosotros lo montamos, lo conectamos a tu WhatsApp y a tu calendario, y te lo entregamos funcionando. Tú solo revisas las conversaciones si te apetece.</div></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4">¿Y si no me convence?</button></h3>
+          <div class="faq-a" id="faq-4"><div><div class="body">El diagnóstico es gratuito y sin compromiso. Y antes de contratar nada, <strong>puedes probar nuestro propio agente</strong> escribiéndole por WhatsApp: es el mismo tipo de sistema que instalamos en tu negocio.</div></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-5">¿Cuánto tarda en estar funcionando?</button></h3>
+          <div class="faq-a" id="faq-5"><div><div class="body">Entre <strong>7 y 14 días hábiles</strong> en una implantación estándar. El diagnóstico son 30 minutos y puede ser esta misma semana.</div></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-6">¿Se integra con las herramientas que ya uso?</button></h3>
+          <div class="faq-a" id="faq-6"><div><div class="body">Sí: WhatsApp, Telegram, Google Calendar, CRMs, hojas de cálculo, correo y la mayoría de aplicaciones con API. Si usas algo poco común, lo miramos en el diagnóstico.</div></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-7">¿Mi negocio es demasiado pequeño para esto?</button></h3>
+          <div class="faq-a" id="faq-7"><div><div class="body">Justo al revés: cuanto más pequeño es el equipo, <strong>más duele cada hora perdida</strong> y más se nota quitarse el trabajo repetitivo. Trabajamos sobre todo con negocios de una a diez personas.</div></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-8">¿Qué pasa con los datos de mis clientes?</button></h3>
+          <div class="faq-a" id="faq-8"><div><div class="body">Se tratan conforme al RGPD, con finalidad clara y borrado a petición. No compartimos ni vendemos datos a terceros. Puedes leer los detalles en nuestra <a href="/privacidad.html">política de privacidad</a>.</div></div></div>
+        </div>
+      </div>
     </div>
-    <div class="faq">
-      <article class="faq-item">
-        <h3>¿Solo hacéis agentes de WhatsApp?</h3>
-        <div class="body"><strong>No.</strong> El agente de WhatsApp es nuestro servicio más conocido porque puedes probarlo al momento, pero también desarrollamos herramientas a medida con IA, hacemos consultoría para decidir dónde te compensa usarla y formamos a tu equipo. Cuéntanos qué necesitas y te decimos si podemos ayudarte.</div>
-      </article>
-      <article class="faq-item">
-        <h3>¿El cliente se dará cuenta de que habla con una IA?</h3>
-        <div class="body">No lo escondemos, pero tampoco lo disfrazamos de persona. El agente se presenta como asistente y resuelve en segundos. Cuando la conversación necesita a alguien de tu equipo, te la pasa con el contexto ya resumido. <strong>Un cliente que descubre un engaño pierde la confianza; uno al que le resuelven en 10 segundos, la gana.</strong></div>
-      </article>
-      <article class="faq-item">
-        <h3>¿Necesito saber de tecnología?</h3>
-        <div class="body">No. Nosotros lo montamos, lo conectamos a tu WhatsApp y a tu calendario, y te lo entregamos funcionando. Tú solo revisas las conversaciones si te apetece.</div>
-      </article>
-      <article class="faq-item">
-        <h3>¿Y si no me convence?</h3>
-        <div class="body">El diagnóstico es gratuito y sin compromiso. Y antes de contratar nada, <strong>puedes probar nuestro propio agente</strong> escribiéndole por WhatsApp: es el mismo tipo de sistema que instalamos en tu negocio.</div>
-      </article>
-      <article class="faq-item">
-        <h3>¿Cuánto tarda en estar funcionando?</h3>
-        <div class="body">Entre <strong>7 y 14 días hábiles</strong> en una implantación estándar. El diagnóstico son 30 minutos y puede ser esta misma semana.</div>
-      </article>
-      <article class="faq-item">
-        <h3>¿Se integra con las herramientas que ya uso?</h3>
-        <div class="body">Sí: WhatsApp, Telegram, Google Calendar, CRMs, hojas de cálculo, correo y la mayoría de aplicaciones con API. Si usas algo poco común, lo miramos en el diagnóstico.</div>
-      </article>
-      <article class="faq-item">
-        <h3>¿Mi negocio es demasiado pequeño para esto?</h3>
-        <div class="body">Justo al revés: cuanto más pequeño es el equipo, <strong>más duele cada hora perdida</strong> y más se nota quitarse el trabajo repetitivo. Trabajamos sobre todo con negocios de una a diez personas.</div>
-      </article>
-      <article class="faq-item">
-        <h3>¿Qué pasa con los datos de mis clientes?</h3>
-        <div class="body">Se tratan conforme al RGPD, con finalidad clara y borrado a petición. No compartimos ni vendemos datos a terceros. Puedes leer los detalles en nuestra <a href="/privacidad.html">política de privacidad</a>.</div>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ═══════ CIERRE ═══════ -->
-<section class="final">
-  <img src="/img/calle-farolas-1800.webp" alt="" loading="lazy" width="1800" height="1350">
-  <div class="wrap rv">
-    <div class="kicker" style="justify-content:center">Sin formularios · sin compromiso</div>
-    <h2 class="disp">Esta noche alguien te va a <span class="amber">escribir.</span></h2>
-    <p class="lead">La pregunta es quién le contesta. Y si lo que necesitas es otra cosa, cuéntanoslo: también hacemos desarrollos a medida, consultoría y formación.</p>
-    <a class="btn btn-wa" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20quiero%20automatizar%20mi%20negocio" target="_blank" rel="noopener"><svg><use href="#wa-icon"/></svg> Escribir al agente por WhatsApp</a>
-    <p class="mail">¿Prefieres correo? <a href="mailto:montai@montai.es?subject=Quiero%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20IA">montai@montai.es</a></p>
-  </div>
-</section>
+  <!-- ═══════ CIERRE ═══════ -->
+  <section class="final">
+    <div class="wrap">
+      <p class="live"><span class="dot" aria-hidden="true"></span> Ahora mismo son las <span id="clock2">--:--</span> en Cáceres</p>
+      <h2>Cuéntanos qué<br><span class="amber">te quita tiempo.</span></h2>
+      <p class="lead">Mensajes sin responder, papeleo, procesos que se atascan o un equipo que quiere usar IA y no sabe cómo. Cuéntanoslo y te decimos, sin compromiso, qué podríamos hacer por tu negocio.</p>
+      <a class="btn btn-wa" style="font-size:1.1rem;padding:17px 34px" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20el%20diagn%C3%B3stico%20gratuito%20de%2030%20minutos" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Pedir diagnóstico gratuito</a>
+      <p class="mail">¿Prefieres correo? <a href="mailto:montai@montai.es?subject=Quiero%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20IA">montai@montai.es</a></p>
+    </div>
+  </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="f-in">
-      <a class="logo" href="/" aria-label="MontAI, inicio" style="font-size:1.3rem">Mont<i>AI</i></a>
-      <p>© 2026 MontAI · Automatización con IA para negocios en España</p>
-      <p><a href="/blog/">Blog</a> · <a href="/#sobre-nosotros">Sobre nosotros</a> · <a href="/#contacto">Contacto</a> · <a href="/privacidad.html#aviso-legal">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></p>
-    </div>
-    <p class="credit">Fotografías: <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> (licencia libre).</p>
+  <div class="wrap foot">
+    <a class="brand" href="/" aria-label="MontAI, inicio">Mont<i>AI</i></a>
+    <span>Cáceres · España</span>
+    <a href="https://wa.me/34676085750" target="_blank" rel="noopener">WhatsApp +34 676 08 57 50</a>
+    <a href="mailto:montai@montai.es">montai@montai.es</a>
+    <span>© <span id="year">2026</span> MontAI</span>
+    <p class="links"><a href="/blog/">Blog</a><a href="/#sobre-nosotros">Sobre nosotros</a><a href="/#contacto">Contacto</a><a href="/privacidad.html#aviso-legal">Aviso legal</a><a href="/privacidad.html">Privacidad</a></p>
   </div>
 </footer>
 
 <script>
 (function(){
-  var d=document, w=window, reduce=w.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+"use strict";
+var WA="https://wa.me/34676085750";
+var reduced=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ── nav sólida al hacer scroll ── */
-  var nav=d.getElementById('nav');
-  function onScroll(){nav.classList.toggle('solid',scrollY>40);tl();}
-  addEventListener('scroll',onScroll,{passive:true});
+/* ── hora real en Cáceres (Europe/Madrid) ── */
+var clockEl=document.getElementById("clock"),clock2=document.getElementById("clock2"),note=document.getElementById("clockNote");
+function parts(opts){try{return new Intl.DateTimeFormat("es-ES",Object.assign({timeZone:"Europe/Madrid",hourCycle:"h23"},opts)).format(new Date())}catch(e){return ""}}
+function tickClock(){
+  var hms=parts({hour:"2-digit",minute:"2-digit",second:"2-digit"})||new Date().toTimeString().slice(0,8);
+  clockEl.textContent=hms; clock2.textContent=hms.slice(0,5);
+  var h=parseInt(hms,10);
+  note.textContent=(h>=22||h<8)?"Tu negocio está cerrado. Tus sistemas, en marcha."
+    :(h<14?"Mientras atiendes en persona, lo repetitivo se hace solo."
+          :"Aunque estés en plena faena, nada se queda esperando.");
+}
+tickClock(); setInterval(tickClock,1000);
+document.getElementById("year").textContent=parts({year:"numeric"})||"2026";
 
-  /* ── hora real en España ── */
-  function es(){
-    try{var p=new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).formatToParts(new Date()),o={};
-      p.forEach(function(x){o[x.type]=x.value});return (o.hour==='24'?'00':o.hour)+':'+o.minute+':'+o.second}
-    catch(e){return new Date().toTimeString().slice(0,8)}
+/* ── historia: el móvil sigue a los capítulos ── */
+var STORY=[
+  {clock:"08:12",msgs:[
+    {who:"in",text:"☀️ Resumen de hoy: 6 citas, 2 presupuestos pendientes y 3 mensajes atendidos de madrugada.",time:"08:12"},
+    {who:"out",text:"Perfecto. Deja los presupuestos preparados y avísame solo si alguien pide algo fuera de lo habitual.",time:"08:13"}]},
+  {clock:"11:40",msgs:[
+    {who:"in",text:"🧾 4 facturas registradas y pasadas a tu programa de gestión. Sin tocar una tecla.",time:"11:40"},
+    {who:"out",text:"Genial, eso antes me llevaba media mañana de los lunes.",time:"11:42"}]},
+  {clock:"16:20",msgs:[
+    {who:"in",text:"✍️ Propuesta para el cliente nuevo redactada con vuestra plantilla. Lista para revisar.",time:"16:20"},
+    {who:"out",text:"La reviso y la envío. Desde la formación, el equipo ya lo hace solo.",time:"16:24"}]},
+  {clock:"23:47",msgs:[
+    {who:"in",text:"Hola, buenas noches. ¿Podría pedir cita para esta semana?",time:"23:47"},
+    {who:"out",text:"¡Hola! Claro 😊 Queda hueco el jueves a las 18:30 y el viernes a las 17:00. ¿Cuál te encaja mejor?",time:"23:47"},
+    {who:"in",text:"El jueves perfecto",time:"23:48"},
+    {who:"out",text:"Hecho ✅ Jueves a las 18:30. Te envío un recordatorio el mismo día. ¡Buenas noches!",time:"23:48"}]}
+];
+var phoneBody=document.getElementById("phoneBody"),phoneClock=document.getElementById("phoneClock"),current=-1,timers=[];
+function bubble(m){
+  var d=document.createElement("div");d.className="bubble "+m.who;
+  d.appendChild(document.createTextNode(m.text));
+  var t=document.createElement("time");t.textContent=m.time+(m.who==="out"?" ✓✓":"");d.appendChild(t);
+  phoneBody.appendChild(d);
+}
+function renderStory(idx){
+  if(idx===current)return; current=idx;
+  timers.forEach(clearTimeout);timers=[];
+  phoneClock.textContent=STORY[idx].clock;
+  var all=[];for(var c=0;c<=idx;c++)all=all.concat(STORY[c].msgs);
+  var fresh=all.length-STORY[idx].msgs.length;
+  phoneBody.innerHTML='<span class="day-chip">Hoy · tu negocio en marcha</span>';
+  all.forEach(function(m,i){
+    if(reduced||i<fresh)bubble(m);
+    else timers.push(setTimeout(function(){bubble(m)},(i-fresh+1)*420));
+  });
+}
+renderStory(0);
+var chapters=document.querySelectorAll(".chapter");
+chapters[0].classList.add("active");
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){
+    if(!e.isIntersecting)return;
+    chapters.forEach(function(ch){ch.classList.toggle("active",ch===e.target)});
+    renderStory(+e.target.getAttribute("data-chapter"));
+  })},{rootMargin:"-42% 0px -42% 0px",threshold:0});
+  chapters.forEach(function(ch){io.observe(ch)});
+}
+
+/* ── ¿por dónde empiezo?: orientación con respuestas escritas a mano ── */
+var A={
+  agente:"Eso es trabajo para un agente de IA: responde tu WhatsApp en segundos, también de noche, da citas en tu agenda y te pasa solo lo que necesita una persona. Puedes probar el nuestro ahora mismo en este número.",
+  desarrollo:"Ahí entra el desarrollo a medida: automatizaciones que hacen que facturas, documentos y datos se muevan solos entre tus herramientas. Primero miramos dónde se van las horas y empezamos por lo que más tiempo devuelve.",
+  consultoria:"Para eso está la consultoría: un diagnóstico gratuito de 30 minutos para ordenar qué te compensa hacer con IA, con qué herramientas y en qué orden. A veces la respuesta es un agente; a veces, algo mucho más simple.",
+  formacion:"Para eso tenemos formación y mentoría: sesiones individuales o en grupos pequeños con vuestros casos reales, y seguimiento para que lo aprendido se quede en el equipo.",
+  precio:"Depende de lo que necesites: no es lo mismo un agente que un desarrollo a medida o formar a tu equipo. En el diagnóstico gratuito lo miramos con tu caso delante y te damos un presupuesto cerrado, sin compromiso.",
+  hola:"¡Hola! Cuéntame qué te quita tiempo en tu negocio —mensajes, papeleo, procesos, equipo— y te digo qué servicio encaja.",
+  otro:"Cuéntame un poco más: ¿el problema es atender a tus clientes, el papeleo repetitivo, formar a tu equipo o no saber por dónde empezar? Con eso te digo qué servicio encaja mejor."
+};
+var DEMO=[
+  {q:"Pierdo clientes porque tardo en responder",a:A.agente},
+  {q:"Mi equipo pierde horas en papeleo repetitivo",a:A.desarrollo},
+  {q:"Quiero usar IA pero no sé por dónde empezar",a:A.consultoria}
+];
+var demoBody=document.getElementById("demoBody"),busy=false;
+function exchange(q,a){
+  if(busy)return; busy=true;
+  demoBody.innerHTML="";
+  var u=document.createElement("div");u.className="bubble in";u.textContent=q;demoBody.appendChild(u);
+  var ty=document.createElement("div");ty.className="typing";ty.setAttribute("aria-label","Escribiendo");ty.innerHTML="<i></i><i></i><i></i>";demoBody.appendChild(ty);
+  setTimeout(function(){
+    ty.remove();
+    var r=document.createElement("div");r.className="bubble out";r.textContent=a;demoBody.appendChild(r);
+    var l=document.createElement("a");l.className="demo-next";l.target="_blank";l.rel="noopener";
+    l.href=WA+"?text="+encodeURIComponent("Hola MontAI, vengo de la web. Mi problema: "+q);
+    l.innerHTML='<svg aria-hidden="true"><use href="#wa-icon"/></svg>Cuéntaselo a nuestro agente →';
+    demoBody.appendChild(l);
+    busy=false;
+  },reduced?60:900);
+}
+document.getElementById("prompts").addEventListener("click",function(e){
+  var b=e.target.closest(".prompt");if(!b)return;
+  document.querySelectorAll(".prompt").forEach(function(p){p.classList.toggle("sel",p===b)});
+  var d=DEMO[+b.getAttribute("data-prompt")];exchange(d.q,d.a);
+});
+document.getElementById("demoForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var input=document.getElementById("demoInput"),q=input.value.trim();
+  if(!q)return; input.value="";
+  var s=q.toLowerCase(),a;
+  if(/precio|cuesta|cuánto|cuanto|tarifa|presupuesto/.test(s))a=A.precio;
+  else if(/whatsapp|mensaje|respond|cliente|cita|reserv|teléfono|telefono|llamad/.test(s))a=A.agente;
+  else if(/factura|papeleo|documento|repetitiv|automatiz|datos|proceso|horas|app|web|herramienta|crm|excel/.test(s))a=A.desarrollo;
+  else if(/equipo|formaci|aprender|taller|curso|emplead|mentor/.test(s))a=A.formacion;
+  else if(/empezar|no sé|no se|consultor|estrategia|duda|plan/.test(s))a=A.consultoria;
+  else if(/^(hola|buenas)/.test(s))a=A.hola;
+  else a=A.otro;
+  exchange(q,a);
+});
+
+/* ── calculadora ── */
+var sH=document.getElementById("sHoras"),sC=document.getElementById("sCoste"),sP=document.getElementById("sPct"),calcWa=document.getElementById("calcWa");
+var eur=new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:0});
+var num=new Intl.NumberFormat("es-ES",{maximumFractionDigits:0});
+function calc(){
+  var h=+sH.value,c=+sC.value,p=+sP.value;
+  document.getElementById("oHoras").textContent=num.format(h);
+  document.getElementById("oCoste").textContent=eur.format(c);
+  document.getElementById("oPct").textContent=p+" %";
+  var hm=Math.round(h*4.33*p/100),mm=Math.round(h*4.33*p/100*c);
+  document.getElementById("moneyMonth").textContent=eur.format(mm);
+  document.getElementById("hoursMonth").textContent=num.format(hm);
+  document.getElementById("hoursYear").textContent=num.format(hm*12);
+  document.getElementById("moneyYear").textContent=eur.format(mm*12);
+  calcWa.href=WA+"?text="+encodeURIComponent("Hola MontAI, he hecho las cuentas en la web: unas "+h+" horas a la semana en tareas repetitivas, a unos "+eur.format(c)+" la hora. Si se automatiza un "+p+" %, salen unos "+eur.format(mm)+" al mes. ¿Lo vemos?");
+}
+[sH,sC,sP].forEach(function(s){s.addEventListener("input",calc)});calc();
+
+/* ── preguntas frecuentes ── */
+document.getElementById("faqList").addEventListener("click",function(e){
+  var b=e.target.closest(".faq-q");if(!b)return;
+  var item=b.closest(".faq-item"),was=item.classList.contains("open");
+  document.querySelectorAll(".faq-item.open").forEach(function(it){it.classList.remove("open");it.querySelector(".faq-q").setAttribute("aria-expanded","false")});
+  if(!was){item.classList.add("open");b.setAttribute("aria-expanded","true")}
+});
+})();
+</script>
+
+<script>
+/* ═══════ Lámina holográfica (WebGL nativo, sin librerías) ═══════
+   Tela Verlet 42×42 sin gravedad, amortiguación 0,972, 6 pasadas de
+   restricciones a rigidez 0,22. Se agarra el punto más cercano con caída
+   gaussiana 5×5; al soltar conserva el impulso. Fondo orbitable, doble toque
+   o botón para restablecer. Paso fijo a 60 Hz; se pausa fuera de pantalla. */
+(function(){
+"use strict";
+var stage=document.getElementById("clothStage");if(!stage)return;
+var reduced=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var canvas=document.createElement("canvas"),gl=null;
+try{gl=canvas.getContext("webgl",{antialias:true,alpha:true})||canvas.getContext("experimental-webgl")}catch(e){}
+if(!gl){stage.classList.add("no-webgl");return;}
+canvas.setAttribute("aria-hidden","true");
+stage.insertBefore(canvas,stage.firstChild);
+
+/* ---------- partículas ---------- */
+var N=42,PW=3.6,PH=2.7,COUNT=N*N;
+var pos=new Float32Array(COUNT*3),prev=new Float32Array(COUNT*3),rest=new Float32Array(COUNT*3),nor=new Float32Array(COUNT*3);
+for(var j=0;j<N;j++)for(var i=0;i<N;i++){
+  var u=i/(N-1),v=j/(N-1),o=(j*N+i)*3,pz=0;
+  for(var k=1;k<=11;k++){
+    var fx=1.4+((k*37)%10)*.55,fy=1.1+((k*53)%10)*.5,ph=k*1.618;
+    pz+=Math.sin(u*fx*Math.PI+ph)*Math.cos(v*fy*Math.PI-ph*.7)*(.075/Math.pow(k,.72));
   }
-  var tc=d.getElementById('tc'); function tick(){tc.textContent=es()} tick(); setInterval(tick,1000);
+  pz+=.16*Math.pow(Math.abs(u-.5)*2,3);
+  pz-=.10*Math.pow(Math.max(0,v-.72)/.28,2);
+  rest[o]=(u-.5)*PW;rest[o+1]=(.5-v)*PH;rest[o+2]=pz;
+}
+pos.set(rest);prev.set(rest);
+var CA=[],CB=[];
+for(j=0;j<N;j++)for(i=0;i<N;i++){var a=j*N+i;if(i<N-1){CA.push(a);CB.push(a+1)}if(j<N-1){CA.push(a);CB.push(a+N)}}
+var NC=CA.length,restLen=new Float32Array(NC);
+for(k=0;k<NC;k++){var pa=CA[k]*3,pb=CB[k]*3;restLen[k]=Math.hypot(rest[pa]-rest[pb],rest[pa+1]-rest[pb+1],rest[pa+2]-rest[pb+2])}
 
-  /* ── lluvia ── */
-  var cv=d.getElementById('rain');
-  if(cv&&!reduce&&cv.getContext){
-    var cx=cv.getContext('2d'),drops=[],W,H,run=true;
-    function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;drops=[];var n=Math.round(W*H/9000);for(var i=0;i<n;i++)drops.push({x:Math.random()*W,y:Math.random()*H,l:8+Math.random()*16,v:7+Math.random()*9,a:.08+Math.random()*.22})}
-    size(); addEventListener('resize',size);
-    new IntersectionObserver(function(e){run=e[0].isIntersecting;if(run)loop()}).observe(cv);
-    function loop(){ if(!run)return; cx.clearRect(0,0,W,H); cx.lineWidth=1;
-      for(var i=0;i<drops.length;i++){var p=drops[i];cx.strokeStyle='rgba(220,225,235,'+p.a+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(p.x-p.l*.18,p.y+p.l);cx.stroke();p.y+=p.v;p.x-=p.v*.18;if(p.y>H){p.y=-20;p.x=Math.random()*W*1.1}}
-      requestAnimationFrame(loop)}
+/* ---------- malla ---------- */
+var uv=new Float32Array(COUNT*2),idx=new Uint16Array((N-1)*(N-1)*6),q=0;
+for(j=0;j<N;j++)for(i=0;i<N;i++){uv[(j*N+i)*2]=i/(N-1);uv[(j*N+i)*2+1]=1-j/(N-1)}
+for(j=0;j<N-1;j++)for(i=0;i<N-1;i++){
+  var A0=j*N+i,B0=A0+N,C0=B0+1,D0=A0+1;
+  idx[q++]=A0;idx[q++]=B0;idx[q++]=D0;idx[q++]=B0;idx[q++]=C0;idx[q++]=D0;
+}
+function computeNormals(){
+  nor.fill(0);
+  for(var t=0;t<idx.length;t+=3){
+    var a=idx[t]*3,b=idx[t+1]*3,c=idx[t+2]*3;
+    var e1x=pos[b]-pos[a],e1y=pos[b+1]-pos[a+1],e1z=pos[b+2]-pos[a+2];
+    var e2x=pos[c]-pos[a],e2y=pos[c+1]-pos[a+1],e2z=pos[c+2]-pos[a+2];
+    var nx=e1y*e2z-e1z*e2y,ny=e1z*e2x-e1x*e2z,nz=e1x*e2y-e1y*e2x;
+    nor[a]+=nx;nor[a+1]+=ny;nor[a+2]+=nz;nor[b]+=nx;nor[b+1]+=ny;nor[b+2]+=nz;nor[c]+=nx;nor[c+1]+=ny;nor[c+2]+=nz;
   }
+  for(var p=0;p<nor.length;p+=3){var l=Math.hypot(nor[p],nor[p+1],nor[p+2])||1;nor[p]/=l;nor[p+1]/=l;nor[p+2]/=l}
+}
 
-  /* ── historia por capítulos ── */
-  var CH=[['23:40','Capítulo 1 · Ella'],['23:40:03','Capítulo 2 · Tu negocio'],['23:41','Capítulo 3 · La cita'],['08:30','Capítulo 4 · Tú']];
-  var scenes=d.querySelectorAll('.scene'),caps=d.querySelectorAll('.caption p'),bars=d.querySelectorAll('.progress i'),
-      msgs=d.querySelectorAll('.thread [data-s]'),lock=d.getElementById('lock'),clock=d.getElementById('clock'),chap=d.getElementById('chapter'),sbt=d.getElementById('sbt'),cur=-1;
-  function step(n){
-    if(n===cur)return; cur=n;
-    clock.innerHTML=n===1?'23:40<small>:03</small>':CH[n][0];
-    chap.textContent=CH[n][1]; sbt.textContent=CH[n][0].slice(0,5);
-    scenes.forEach(function(s,i){s.classList.toggle('on',i===n)});
-    caps.forEach(function(c,i){c.classList.toggle('on',i===n)});
-    bars.forEach(function(b,i){b.classList.toggle('on',i<=n)});
-    msgs.forEach(function(m){m.classList.toggle('in',+m.dataset.s<=n)});
-    lock.classList.toggle('in',n===3);
+/* ---------- shaders (mismo acabado holográfico que la maqueta) ---------- */
+var VS=[
+"attribute vec3 aPos;attribute vec3 aNor;attribute vec2 aUv;",
+"uniform mat4 uVP;uniform float uY;",
+"varying vec2 vUv;varying vec3 vN;varying vec3 vW;",
+"void main(){vUv=aUv;vec3 w=aPos+vec3(0.0,uY,0.0);vW=w;vN=aNor;gl_Position=uVP*vec4(w,1.0);}"].join("\n");
+var FS=[
+"#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#else\nprecision mediump float;\n#endif",
+"uniform sampler2D uMap;uniform float uTime;uniform vec3 uCam;",
+"varying vec2 vUv;varying vec3 vN;varying vec3 vW;",
+"vec3 wash(float t){t=fract(t);",
+" vec3 c1=vec3(0.85,0.15,0.55),c2=vec3(1.0,0.45,0.12),c3=vec3(0.45,0.20,0.95),c4=vec3(0.10,0.45,1.0);",
+" vec3 col=mix(c1,c2,smoothstep(0.0,0.33,t));col=mix(col,c3,smoothstep(0.33,0.66,t));col=mix(col,c4,smoothstep(0.66,1.0,t));return col;}",
+"float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}",
+"void main(){",
+" vec3 tex=pow(texture2D(uMap,vUv).rgb,vec3(2.2));",
+" vec3 N=normalize(vN)*(gl_FrontFacing?1.0:-1.0);",
+" vec3 V=normalize(uCam-vW);",
+" float ndv=clamp(dot(N,V),0.0,1.0);",
+" float fres=pow(1.0-ndv,2.2);",
+" float phase=ndv*1.9+vUv.x*1.35-vUv.y*0.85+uTime*0.015;",
+" vec3 holo=wash(phase)*0.55+wash(phase*1.7+0.33)*0.30+wash(phase*0.6+0.66)*0.35;",
+" vec3 film=0.5+0.5*cos(6.2831*(ndv*1.6+vec3(0.0,0.33,0.67)));",
+" holo*=0.65+0.55*film;",
+" float glint=pow(ndv,26.0)*0.26;",
+" float spark=step(0.985,hash(floor(vUv*vec2(340.0,255.0))))*pow(ndv,7.0)*0.45;",
+" vec3 col=tex*(0.82+0.38*ndv);",
+" col+=holo*(0.06+fres*0.42);",
+" col+=wash(phase+0.5)*fres*0.22;",
+" col+=vec3(1.0,0.96,0.90)*(glint+spark);",
+" gl_FragColor=vec4(col,1.0);}"].join("\n");
+function sh(type,src){var s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return gl.getShaderParameter(s,gl.COMPILE_STATUS)?s:null}
+var vs=sh(gl.VERTEX_SHADER,VS),fs=sh(gl.FRAGMENT_SHADER,FS),prog=gl.createProgram();
+if(!vs||!fs){fail();return;}
+gl.attachShader(prog,vs);gl.attachShader(prog,fs);gl.linkProgram(prog);
+if(!gl.getProgramParameter(prog,gl.LINK_STATUS)){fail();return;}
+function fail(){stage.classList.add("no-webgl");canvas.remove();}
+gl.useProgram(prog);
+var loc={pos:gl.getAttribLocation(prog,"aPos"),nor:gl.getAttribLocation(prog,"aNor"),uv:gl.getAttribLocation(prog,"aUv"),
+  vp:gl.getUniformLocation(prog,"uVP"),y:gl.getUniformLocation(prog,"uY"),time:gl.getUniformLocation(prog,"uTime"),cam:gl.getUniformLocation(prog,"uCam"),map:gl.getUniformLocation(prog,"uMap")};
+function buf(target,data,usage){var b=gl.createBuffer();gl.bindBuffer(target,b);gl.bufferData(target,data,usage);return b}
+computeNormals();
+var bPos=buf(gl.ARRAY_BUFFER,pos,gl.DYNAMIC_DRAW),bNor=buf(gl.ARRAY_BUFFER,nor,gl.DYNAMIC_DRAW),bUv=buf(gl.ARRAY_BUFFER,uv,gl.STATIC_DRAW);
+buf(gl.ELEMENT_ARRAY_BUFFER,idx,gl.STATIC_DRAW);
+function attr(b,l,n){gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,0,0)}
+attr(bPos,loc.pos,3);attr(bNor,loc.nor,3);attr(bUv,loc.uv,2);
+function syncGeometry(){
+  computeNormals();
+  gl.bindBuffer(gl.ARRAY_BUFFER,bPos);gl.bufferSubData(gl.ARRAY_BUFFER,0,pos);
+  gl.bindBuffer(gl.ARRAY_BUFFER,bNor);gl.bufferSubData(gl.ARRAY_BUFFER,0,nor);
+}
+gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.clearColor(0,0,0,0);
+
+/* ---------- textura impresa (marca MontAI) ---------- */
+var tex=gl.createTexture(),texReady=false;
+function drawTexture(){
+  var W=1024,H=768,c=document.createElement("canvas");c.width=1024;c.height=1024;
+  var x=c.getContext("2d");x.scale(1,1024/768);
+  x.fillStyle="#1e232f";x.fillRect(0,0,W,H);
+  var seed=7;function rnd(){seed=(seed*16807)%2147483647;return(seed-1)/2147483646}
+  for(var i=0;i<900;i++){var gx=rnd()*W;x.strokeStyle="rgba(255,255,255,"+(rnd()*.045)+")";x.beginPath();x.moveTo(gx,0);x.lineTo(gx+(rnd()*8-4),H);x.stroke()}
+  x.fillStyle="rgba(243,234,217,0.10)";
+  for(var dx=48;dx<W;dx+=48)for(var dy=48;dy<H;dy+=48){x.beginPath();x.arc(dx,dy,1.6,0,7);x.fill()}
+  x.strokeStyle="rgba(243,234,217,0.34)";x.lineWidth=2;x.strokeRect(36,36,W-72,H-72);
+  x.strokeStyle="rgba(243,234,217,0.6)";x.lineWidth=3;
+  [[36,36,1,1],[W-36,36,-1,1],[36,H-36,1,-1],[W-36,H-36,-1,-1]].forEach(function(k){x.beginPath();x.moveTo(k[0]+44*k[2],k[1]);x.lineTo(k[0],k[1]);x.lineTo(k[0],k[1]+44*k[3]);x.stroke()});
+  var F="'IBM Plex Mono','Courier New',monospace";
+  function stamped(t,px,py,size,ink,align){
+    x.font="700 "+size+"px "+F;x.textAlign=align||"left";x.textBaseline="alphabetic";
+    x.fillStyle="rgba(246,240,227,0.48)";x.fillText(t,px+2,py+2);
+    x.globalAlpha=.8;x.fillStyle=ink;x.fillText(t,px,py);x.fillText(t,px,py);x.globalAlpha=1;
   }
-  step(0);
-  if('IntersectionObserver' in w){
-    var so=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting)step(+e.target.dataset.step)})},{rootMargin:'-45% 0px -45% 0px'});
-    d.querySelectorAll('.st').forEach(function(s){so.observe(s)});
+  stamped("MONTAI — AGENCIA DE IA",64,104,30,"#941c52");
+  stamped("IA",60,300,168,"#1c0a34");
+  stamped("APLICADA",60,452,150,"#5c262a");
+  stamped("AGENTES · DESARROLLO",64,540,30,"#941c52");
+  stamped("CONSULTORÍA · FORMACIÓN",64,596,30,"#1c0a34");
+  stamped("PARA TU NEGOCIO.",64,640,30,"#5c262a");
+  x.save();x.translate(812,560);x.rotate(-.21);
+  x.strokeStyle="#7cbc54";x.globalAlpha=.88;x.lineWidth=7;x.beginPath();x.arc(0,0,118,0,7);x.stroke();
+  x.lineWidth=2.5;x.beginPath();x.arc(0,0,100,0,7);x.stroke();
+  x.fillStyle="#7cbc54";x.textAlign="center";
+  x.font="700 64px "+F;x.fillText("24/7",0,8);
+  x.font="700 28px "+F;x.fillText("EN MARCHA",0,52);
+  x.restore();x.globalAlpha=1;
+  var bx=64;x.fillStyle="rgba(246,240,227,0.55)";
+  while(bx<420){var bw=2+rnd()*7;x.fillRect(bx,H-96,bw,44);bx+=bw+3+rnd()*5}
+  stamped("Nº 001 · CÁCERES",W-64,H-64,30,"#941c52","right");
+  gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);
+  gl.generateMipmap(gl.TEXTURE_2D);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  var an=gl.getExtension("EXT_texture_filter_anisotropic")||gl.getExtension("WEBKIT_EXT_texture_filter_anisotropic");
+  if(an)gl.texParameterf(gl.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(4,gl.getParameter(an.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
+  gl.uniform1i(loc.map,0);texReady=true;
+}
+var fontsOk=document.fonts&&document.fonts.load?Promise.all([document.fonts.load("700 30px 'IBM Plex Mono'"),document.fonts.load("700 168px 'IBM Plex Mono'")]):Promise.resolve();
+var drawn=false;function once(){if(!drawn){drawn=true;drawTexture()}}
+fontsOk.then(once,once);setTimeout(once,2500);
+
+/* ---------- cámara ---------- */
+var FOV=32*Math.PI/180,az=-.30,pol=1.42,dist=5.4,tAz=az,tPol=pol,tDist=dist,userZoomed=false,aspect=4/3;
+var eye=[0,0,5],VP=new Float32Array(16),fwd=[0,0,-1],right=[1,0,0],up=[0,1,0];
+function norm3(a){var l=Math.hypot(a[0],a[1],a[2])||1;return[a[0]/l,a[1]/l,a[2]/l]}
+function cross(a,b){return[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]}
+function updateCamera(){
+  eye=[dist*Math.sin(pol)*Math.sin(az),dist*Math.cos(pol),dist*Math.sin(pol)*Math.cos(az)];
+  fwd=norm3([-eye[0],-eye[1],-eye[2]]);right=norm3(cross(fwd,[0,1,0]));up=cross(right,fwd);
+  var f=1/Math.tan(FOV/2),n=.1,fa=60,
+      P=[f/aspect,0,0,0, 0,f,0,0, 0,0,(fa+n)/(n-fa),-1, 0,0,2*fa*n/(n-fa),0],
+      Vw=[right[0],up[0],-fwd[0],0, right[1],up[1],-fwd[1],0, right[2],up[2],-fwd[2],0,
+          -(right[0]*eye[0]+right[1]*eye[1]+right[2]*eye[2]),-(up[0]*eye[0]+up[1]*eye[1]+up[2]*eye[2]),(fwd[0]*eye[0]+fwd[1]*eye[1]+fwd[2]*eye[2]),1];
+  for(var c=0;c<4;c++)for(var r=0;r<4;r++){var s=0;for(var k=0;k<4;k++)s+=P[k*4+r]*Vw[c*4+k];VP[c*4+r]=s}
+}
+function fitDistance(){return Math.min(8.8,Math.max(4.4,(PW+.55)/(2*Math.tan(16*Math.PI/180)*aspect)))}
+var cw=1,ch=1;
+function resize(){
+  var r=stage.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+  cw=Math.max(1,r.width);ch=Math.max(1,r.height);aspect=cw/ch;
+  canvas.width=Math.round(cw*dpr);canvas.height=Math.round(ch*dpr);
+  gl.viewport(0,0,canvas.width,canvas.height);
+  if(!userZoomed){tDist=dist=fitDistance()}
+}
+resize();window.addEventListener("resize",resize);
+
+/* ---------- agarrar ---------- */
+var grab=null,bobY=0;
+function project(p){
+  var x=p[0],y=p[1]+bobY,z=p[2];
+  var cx=VP[0]*x+VP[4]*y+VP[8]*z+VP[12],cy=VP[1]*x+VP[5]*y+VP[9]*z+VP[13],w=VP[3]*x+VP[7]*y+VP[11]*z+VP[15];
+  return[(cx/w+1)/2*cw,(1-cy/w)/2*ch];
+}
+function local(e){var r=canvas.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+function pick(pt){
+  var best=-1,bd=1e9;
+  for(var k=0;k<COUNT;k++){var s=project([pos[k*3],pos[k*3+1],pos[k*3+2]]),d=(s[0]-pt[0])*(s[0]-pt[0])+(s[1]-pt[1])*(s[1]-pt[1]);if(d<bd){bd=d;best=k}}
+  var m=(N>>1)*N,s0=project([pos[m*3],pos[m*3+1],pos[m*3+2]]),s1=project([pos[(m+N-1)*3],pos[(m+N-1)*3+1],pos[(m+N-1)*3+2]]);
+  var cell=Math.hypot(s1[0]-s0[0],s1[1]-s0[1])/(N-1);
+  return Math.sqrt(bd)<=Math.max(14,cell*1.6)?best:-1;
+}
+function rayPlane(pt,origin){
+  var nx=pt[0]/cw*2-1,ny=1-pt[1]/ch*2,t=Math.tan(FOV/2);
+  var d=norm3([fwd[0]+right[0]*nx*t*aspect+up[0]*ny*t,fwd[1]+right[1]*nx*t*aspect+up[1]*ny*t,fwd[2]+right[2]*nx*t*aspect+up[2]*ny*t]);
+  var denom=d[0]*fwd[0]+d[1]*fwd[1]+d[2]*fwd[2];if(Math.abs(denom)<1e-6)return null;
+  var s=((origin[0]-eye[0])*fwd[0]+(origin[1]+bobY-eye[1])*fwd[1]+(origin[2]-eye[2])*fwd[2])/denom;
+  return[eye[0]+d[0]*s,eye[1]+d[1]*s-bobY,eye[2]+d[2]*s];
+}
+function startGrab(k){
+  var ci=k%N,cj=(k/N)|0,w=[];
+  for(var dj=-2;dj<=2;dj++)for(var di=-2;di<=2;di++){var ii=ci+di,jj=cj+dj;if(ii<0||jj<0||ii>=N||jj>=N)continue;w.push([jj*N+ii,Math.exp(-(di*di+dj*dj)/(2*1.55*1.55))])}
+  grab={w:w,start:new Float32Array(pos),origin:[pos[k*3],pos[k*3+1],pos[k*3+2]],delta:[0,0,0],last:[0,0,0],vel:[0,0,0],t:performance.now()};
+  canvas.classList.add("grabbing");
+}
+function moveGrab(pt){
+  var p=rayPlane(pt,grab.origin);if(!p)return;
+  var d=[p[0]-grab.origin[0],p[1]-grab.origin[1],p[2]-grab.origin[2]],l=Math.hypot(d[0],d[1],d[2]);
+  if(l>2.6){d=[d[0]*2.6/l,d[1]*2.6/l,d[2]*2.6/l]}
+  var now=performance.now(),dt=Math.max(1,now-grab.t)/1000;
+  grab.vel=[(d[0]-grab.last[0])/dt,(d[1]-grab.last[1])/dt,(d[2]-grab.last[2])/dt];
+  grab.last=d;grab.t=now;grab.delta=d;
+}
+function endGrab(flick){
+  if(grab&&flick){
+    var v=grab.vel,l=Math.hypot(v[0],v[1],v[2]);if(l>6)v=[v[0]*6/l,v[1]*6/l,v[2]*6/l];
+    grab.w.forEach(function(wt){var o=wt[0]*3,f=wt[1]/60;prev[o]-=v[0]*f;prev[o+1]-=v[1]*f;prev[o+2]-=v[2]*f});
   }
+  grab=null;canvas.classList.remove("grabbing");
+}
+function resetCloth(){pos.set(rest);prev.set(rest);tAz=-.30;tPol=1.42;userZoomed=false;tDist=fitDistance();endGrab(false);syncGeometry()}
+document.getElementById("clothReset").addEventListener("click",resetCloth);
 
-  /* ── apariciones ── */
-  var els=d.querySelectorAll('.rv');
-  if('IntersectionObserver' in w){
-    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -60px 0px'});
-    els.forEach(function(e){io.observe(e)});
-  } else els.forEach(function(e){e.classList.add('on')});
-
-  /* ── línea de tiempo que se llena ── */
-  var tlEl=d.getElementById('timeline');
-  function tl(){ if(!tlEl)return; var r=tlEl.getBoundingClientRect(),vh=innerHeight;
-    var p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35))); tlEl.style.setProperty('--tl',(p*100).toFixed(1)+'%') }
-  onScroll();
-
-  /* ── calculadora ── */
-  var q=d.getElementById('c-q'),p=d.getElementById('c-p'),v=d.getElementById('c-v'),wa=d.getElementById('calc-wa'),out=d.getElementById('o-total');
-  var fmt=new Intl.NumberFormat('es-ES',{maximumFractionDigits:0}),shown=520,target=520,raf;
-  function fill(i){i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%')}
-  function anim(){ shown+= (target-shown)*.18; if(Math.abs(target-shown)<1)shown=target; out.textContent=fmt.format(Math.round(shown/10)*10)+' €'; if(shown!==target)raf=requestAnimationFrame(anim) }
-  function calc(){
-    var Q=+q.value,P=+p.value,V=+v.value,lost=Q*4.3*P/10,total=Math.round(lost*V/10)*10,nl=Math.round(lost);
-    d.getElementById('o-q').textContent=Q; d.getElementById('o-p').textContent=P; d.getElementById('o-v').textContent=fmt.format(V)+' €';
-    d.getElementById('o-lost').textContent=nl===1?'1 cliente':fmt.format(nl)+' clientes';
-    [q,p,v].forEach(fill); target=total; cancelAnimationFrame(raf); if(reduce){shown=target;out.textContent=fmt.format(total)+' €'} else anim();
-    wa.href='https://wa.me/34676085750?text='+encodeURIComponent('Hola MontAI, he hecho el cálculo en la web: unas '+Q+' consultas a la semana sin contestar a tiempo, se van '+P+' de cada 10 y un cliente me deja unos '+fmt.format(V)+' €. Me salen unos '+fmt.format(total)+' € al mes. ¿Lo vemos?');
+var pointers=new Map(),orbiting=false,lastX=0,lastY=0,pinchD=0,lastTap=0,lastTapX=0,lastTapY=0;
+canvas.addEventListener("pointerdown",function(e){
+  try{canvas.setPointerCapture(e.pointerId)}catch(_){}
+  pointers.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pointers.size===2){endGrab(false);orbiting=false;var p=Array.from(pointers.values());pinchD=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]);return}
+  var now=performance.now();
+  if(now-lastTap<300&&Math.hypot(e.clientX-lastTapX,e.clientY-lastTapY)<44){lastTap=0;resetCloth();return}
+  lastTap=now;lastTapX=e.clientX;lastTapY=e.clientY;
+  var k=pick(local(e));
+  if(k>=0)startGrab(k);else{orbiting=true;lastX=e.clientX;lastY=e.clientY;canvas.classList.add("grabbing")}
+});
+canvas.addEventListener("pointermove",function(e){
+  if(!pointers.has(e.pointerId))return;
+  pointers.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pointers.size===2){
+    var p=Array.from(pointers.values()),d=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]);
+    if(pinchD>0){userZoomed=true;tDist=Math.min(8.8,Math.max(2.8,tDist*pinchD/Math.max(1,d)))}
+    pinchD=d;return;
   }
-  [q,p,v].forEach(function(i){i.addEventListener('input',calc)}); calc();
+  if(grab)moveGrab(local(e));
+  else if(orbiting){tAz-=(e.clientX-lastX)*.0052;tPol=Math.min(2.55,Math.max(.45,tPol-(e.clientY-lastY)*.0042));lastX=e.clientX;lastY=e.clientY}
+});
+function pointerEnd(e){
+  pointers.delete(e.pointerId);if(pointers.size<2)pinchD=0;
+  if(pointers.size===0){if(grab)endGrab(e.type==="pointerup");orbiting=false;canvas.classList.remove("grabbing")}
+}
+canvas.addEventListener("pointerup",pointerEnd);canvas.addEventListener("pointercancel",pointerEnd);
+canvas.addEventListener("wheel",function(e){
+  if(!(e.ctrlKey||e.metaKey))return;
+  e.preventDefault();userZoomed=true;tDist=Math.min(8.8,Math.max(2.8,tDist*Math.exp(e.deltaY*.0016)));
+},{passive:false});
+
+/* ---------- física ---------- */
+var DAMP=.972,STIFF=.22,PASSES=6;
+function step(){
+  var k,o,a;
+  for(k=0;k<COUNT*3;k++){var p=pos[k],vv=(p-prev[k])*DAMP;prev[k]=p;pos[k]=p+vv+(rest[k]-p)*.0026}
+  if(grab){grab.w.forEach(function(wt){var oo=wt[0]*3,f=.31*wt[1];
+    pos[oo]+=(grab.start[oo]+grab.delta[0]-pos[oo])*f;pos[oo+1]+=(grab.start[oo+1]+grab.delta[1]-pos[oo+1])*f;pos[oo+2]+=(grab.start[oo+2]+grab.delta[2]-pos[oo+2])*f})}
+  for(var pass=0;pass<PASSES;pass++)for(var c=0;c<NC;c++){
+    var oa=CA[c]*3,ob=CB[c]*3,dx=pos[ob]-pos[oa],dy=pos[ob+1]-pos[oa+1],dz=pos[ob+2]-pos[oa+2];
+    var d=Math.sqrt(dx*dx+dy*dy+dz*dz)||1e-6,f=(1-restLen[c]/d)*.5*STIFF;
+    pos[oa]+=dx*f;pos[oa+1]+=dy*f;pos[oa+2]+=dz*f;pos[ob]-=dx*f;pos[ob+1]-=dy*f;pos[ob+2]-=dz*f;
+  }
+}
+
+/* ---------- bucle ---------- */
+var inView=true;
+if("IntersectionObserver" in window)new IntersectionObserver(function(en){inView=en[0].isIntersecting},{threshold:.02}).observe(stage);
+var acc=0,last=performance.now(),t0=last;
+function frame(now){
+  requestAnimationFrame(frame);
+  var dt=Math.min(.25,(now-last)/1000);last=now;
+  if(document.hidden||!inView||!texReady)return;
+  acc+=dt;var steps=0;
+  while(acc>=1/60&&steps<3){step();acc-=1/60;steps++}
+  if(steps===3)acc=0;
+  if(steps)syncGeometry();
+  var t=(now-t0)/1000;
+  if(!reduced&&!grab&&!orbiting)tAz+=.00006;
+  bobY=reduced?0:Math.sin(t*2*Math.PI/70)*.045;
+  az+=(tAz-az)*.084;pol+=(tPol-pol)*.084;dist+=(tDist-dist)*.084;
+  updateCamera();
+  gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.uniformMatrix4fv(loc.vp,false,VP);gl.uniform1f(loc.y,bobY);gl.uniform1f(loc.time,reduced?0:t);gl.uniform3f(loc.cam,eye[0],eye[1],eye[2]);
+  gl.drawElements(gl.TRIANGLES,idx.length,gl.UNSIGNED_SHORT,0);
+}
+updateCamera();requestAnimationFrame(frame);
+canvas.addEventListener("webglcontextlost",function(e){e.preventDefault();fail()});
 })();
 </script>
 
