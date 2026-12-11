@@ -81,3 +81,8 @@
 .related .post-list{margin-top:10px}
 .related .post-row h2,.related .post-list li:first-child .post-row h2{font-size:clamp(1.6rem,2.6vw,2rem)}
 
+
+/* enlaces a sectores (índice del blog y artículos de sector) */
+.blog-sectors{margin-top:22px;color:var(--muted);font-size:.98rem}
+.blog-sectors a,.sector-link a{color:var(--amber);text-decoration:underline;text-underline-offset:3px}
+.sector-link{margin:0 0 34px;padding:18px 22px;border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:12px;background:var(--panel);color:var(--ink);font-weight:600}

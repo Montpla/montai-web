@@ -8,3 +8,6 @@ _blog-topics.md
 # Documentacion privada: IDs de infraestructura. El repo es PUBLICO.
 _INFRA-PRIVADO.md
 _*PRIVADO*.md
+
+# caché de Python de los generadores
+__pycache__/
