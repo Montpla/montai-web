@@ -124,48 +124,54 @@ Ya ha pasado que un artículo quedara commiteado pero sin subir y nadie se enter
 
 ## 3. Reglas de diseño (no negociables)
 
-Rediseño de diciembre de 2026, dirección **cinematográfica nocturna** elegida por el dueño:
-la web cuenta «una noche cualquiera» de un negocio cerrado cuyo WhatsApp sigue contestando.
+Portada de diciembre de 2026 hecha sobre **una maqueta que diseñó el propio dueño** («La IA, puesta a
+trabajar en tu negocio») y adaptada a MontAI. Noche cálida: negro tostado, ámbar y naranja, un bloque
+crema para sectores y una lámina holográfica interactiva en el héroe. El blog, los sectores y la
+privacidad siguen con `css/montai.css` (misma tipografía, ámbar algo más claro).
 
-- Fondo noche `#070809`, texto `#F2EEE6`, acento **ámbar de farola** `#FFB547`.
-  El verde de WhatsApp `#25D366` solo en los botones de contacto.
-- Tipografía: **Archivo** (eje de anchura: titulares condensados en mayúsculas, `font-stretch:62–72%`)
-  + **IBM Plex Mono** para horas, etiquetas y «código de tiempo». Google Fonts.
-- **Fotografía real** de Pexels (licencia libre, sin atribución obligatoria; se cita en el pie),
-  en `img/`, en WebP. No uses fotos generadas por IA: el dueño quiere que la web no «parezca hecha con IA».
-- Grano de película sutil por encima de todo (`.grain`) y lluvia en el héroe (canvas). Ambos se
-  desactivan con `prefers-reduced-motion`.
+- Portada: fondo `#0b0a09`, texto `#f6f0e3`, acentos **ámbar** `#ffa028` y **naranja** `#ff6b1a`,
+  bloque crema `#f3ead9`. El verde de WhatsApp `#25D366` solo en botones/enlaces de WhatsApp.
+- Tipografía: **Archivo** (titulares condensados en mayúsculas, `font-stretch:70%`) + **IBM Plex Mono**
+  (400/500/700) para reloj, etiquetas y la lámina. Google Fonts.
+- **Sin fotos en la portada** (las de `img/` las usan las páginas de sector y el blog). No uses
+  imágenes generadas por IA: el dueño no quiere que la web «parezca hecha con IA».
+- CSS y JS de la portada van **en línea** en `index.html`; no hay librerías.
 
 Decisiones deliberadas. **No las "simplifiques":**
 
-1. **El botón de WhatsApp es SÓLIDO y el único verde.** Es el que convierte.
-2. **La historia `#historia`** es un escenario fijo (`position:sticky`) con 4 capítulos que cambian al
-   hacer scroll (23:40 → 23:40:03 → 23:41 → 08:30). Lleva la nota «Recreación con un negocio ficticio»:
-   no la quites, el negocio y la clienta no existen.
-3. **Las animaciones de aparición solo se activan si hay JS** (`html.js`, lo añade un script del `<head>`).
-4. **El reloj del héroe muestra la hora real de España** (`Europe/Madrid`); el titular dice 23:40 a propósito.
+1. **Los botones de WhatsApp son SÓLIDOS y verdes.** Son los que convierten.
+2. **La lámina del héroe (`#clothStage`) es WebGL nativo, sin Three.js** (la maqueta traía 865 KB de
+   Three.js; se reescribió en ~250 líneas con el mismo sombreado). Si no hay WebGL se ve el póster
+   `.poster`. En móvil el lienzo usa `touch-action:pan-y` para que el dedo siga desplazando la página.
+3. **La historia `#historia`**: 4 capítulos (08:12 → 11:40 → 16:20 → 23:47) y un móvil `sticky` que
+   va mostrando mensajes (array `STORY` del primer script). Lleva «Recreación con un negocio ficticio».
+4. **El reloj del héroe y el del cierre muestran la hora real de España** (`Europe/Madrid`).
+5. **`#orientacion` («¿Por dónde empiezo?») son respuestas escritas a mano**, no una IA, y así lo dice
+   la nota. Cada respuesta termina con un enlace a WhatsApp con el problema del usuario precargado.
+   El agente real se prueba en `#probar` (número + QR + 3 pruebas).
 
 ### Contraste (medido)
 
-`--tx3 #948E84` sobre `#070809` 6,17 · `--tx2 #BDB7AC` sobre `#0D0F12` 9,63 · ámbar sobre fondo 11,4 ·
-texto del botón verde 7,08. Si cambias colores, vuelve a medir.
+`--faint #8f826d` sobre `#0b0a09` 5,26 · `--muted #b9ab94` sobre `#100e0c` 8,55 · ámbar sobre fondo 9,71 ·
+texto del botón verde 7,76 · texto `#5d4f3a` sobre crema 6,65. Si cambias colores, vuelve a medir.
 
 ### Rendimiento
 
-HTML ~75 KB (mucho es JSON-LD). Imágenes ~860 KB en total, pero solo el héroe carga de entrada
-(`fetchpriority="high"`, 1200/1920 px en escritorio, 900 px en móvil); el resto es `loading="lazy"`.
-**No vuelvas a meter Tailwind por CDN.** Si añades fotos: WebP, calidad ~65, como mucho 1800 px de ancho.
+HTML ~105 KB (mucho es JSON-LD y el QR en SVG), sin imágenes de entrada. La lámina se pausa fuera de
+pantalla y con la pestaña oculta. **No metas Three.js ni Tailwind por CDN.**
 
 ### Piezas interactivas de la home
 
-- **Historia por capítulos**: textos en `.caption p`, horas en `CH` del script final, mensajes del
-  teléfono con `data-s` (capítulo en el que aparecen).
-- **Calculadora** `#calculadora`: consultas/semana × 4,3 × proporción que se va × valor medio.
+- **Servicios** `#servicios`: 4 `article.svc`, el primero `.featured` con un chat de ejemplo.
+  WebMCP lee `#servicios h3`: deben ser exactamente los 4 servicios.
+- **Calculadora** `#calculadora`: horas/semana × 4,33 × % automatizable × coste/hora.
   El botón abre WhatsApp con los números escritos.
-- **Pruebas** de `#probar`: cada una abre WhatsApp con su pregunta escrita. **QR** solo en escritorio
+- **Pruebas** de `#probar`: cada una abre WhatsApp con su pregunta escrita. **QR** oculto en móvil
   (generado con `segno`; si cambia el número, regenéralo).
-- **Sectores**: paneles con foto que se expanden al pasar el ratón; los tres primeros son `a.card`
-  (los lee WebMCP).
+- **Sectores** `#sectores`: tarjetas crema `a.sector.card` que enlazan a las páginas de sector
+  (las lee WebMCP).
+- **FAQ** `#faq`: acordeón; cada `.faq-item` lleva `h3 > button.faq-q` y `.body`. El texto debe
+  coincidir con el `FAQPage` del JSON-LD.
 
 ## 4. Reglas de contenido (no negociables)
 
@@ -179,7 +185,7 @@ https://wa.me/34676085750?text=Hola%20MontAI%2C%20vengo%20de%20la%20web%20y%20qu
 - Los CTA específicos (pruebas de `#probar`, calculadora, diagnóstico, «mi sector no está») llevan
   **su propio texto precargado** a propósito: así se sabe desde dónde escribe cada persona, igual
   que en las páginas de sector. No los unifiques.
-- El icono es el símbolo SVG `#wa-icon`; el botón flotante usa la clase `wa-float` (home) o `float` (sectores).
+- El icono es el símbolo SVG `#wa-icon`; en sectores y blog el botón flotante usa la clase `float`; la portada no lleva flotante (el botón «Hablemos» de la barra fija hace ese papel).
 - **Nunca** introduzcas enlaces `t.me` ni clases `tg-icon` / `tg-float`. La web usó Telegram hasta
   julio de 2026 y quedan referencias en documentación antigua: ignóralas.
 - Matiz: en el **texto** de un artículo sí se puede mencionar Telegram como tema (el bot también lo
