@@ -130,6 +130,11 @@ Nacen de la auditoría SEO de diciembre de 2026: Google no tenía una URL propia
 `servicios/*.html` y `agencia-ia-caceres.html` **están generadas** por `_generar-servicios.py`:
 edita los textos allí y ejecuta `python _generar-servicios.py && python _generar-sitemap.py`.
 
+- Los textos siguen el documento «Textos SEO para MontAI» (dic. 2026), adaptados a «solo WhatsApp»:
+  el documento decía «WhatsApp, web y correo» para el agente y eso NO se publica. Los campos de
+  cada página (problema, incluye, ejemplo, extra, como, precio, encaja, faq) están descritos en
+  el propio generador. Las URL del documento (`/servicios/agentes-ia/`, `/servicios/x/`) redirigen
+  a las reales en `vercel.json`.
 - Cada página tiene title (≤ 60), meta description (≤ 160), H1 propio y JSON-LD
   (Service o ProfessionalService + BreadcrumbList + FAQPage que coincide con su FAQ visible).
 - **Sin precios** ni `"price"` en los datos estructurados (ni siquiera `"price": "0"`: Google lo

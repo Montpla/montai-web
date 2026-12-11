@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Agente de IA para WhatsApp para tu negocio | MontAI</title>
-<meta name="description" content="Un agente de IA atiende el WhatsApp de tu negocio a cualquier hora: resuelve dudas, da citas en tu Google Calendar y te pasa lo importante." />
+<meta name="description" content="Un agente de IA atiende el WhatsApp de tu negocio, da citas y hace seguimiento con tu información real. Diagnóstico gratuito de 30 minutos." />
 <meta name="author" content="MontAI" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#0b0a09" />
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.montai.es/servicios/agentes-de-ia.html" />
 <meta property="og:title" content="Agente de IA para WhatsApp para tu negocio | MontAI" />
-<meta property="og:description" content="Un agente de IA atiende el WhatsApp de tu negocio a cualquier hora: resuelve dudas, da citas en tu Google Calendar y te pasa lo importante." />
+<meta property="og:description" content="Un agente de IA atiende el WhatsApp de tu negocio, da citas y hace seguimiento con tu información real. Diagnóstico gratuito de 30 minutos." />
 <meta property="og:image" content="https://www.montai.es/og-image.png" />
 <meta property="og:locale" content="es_ES" />
 <meta property="og:site_name" content="MontAI" />
@@ -24,7 +24,7 @@
  "@id": "https://www.montai.es/servicios/agentes-de-ia.html#servicio",
  "name": "Agentes de IA para WhatsApp",
  "serviceType": "Agente de IA para WhatsApp",
- "description": "Un agente de IA atiende el WhatsApp de tu negocio a cualquier hora: resuelve dudas, da citas en tu Google Calendar y te pasa lo importante.",
+ "description": "Un agente de IA atiende el WhatsApp de tu negocio, da citas y hace seguimiento con tu información real. Diagnóstico gratuito de 30 minutos.",
  "url": "https://www.montai.es/servicios/agentes-de-ia.html",
  "provider": {
   "@type": "ProfessionalService",
@@ -33,6 +33,7 @@
   "url": "https://www.montai.es/",
   "address": {
    "@type": "PostalAddress",
+   "streetAddress": "Calle Marqués de Oquendo",
    "addressLocality": "Cáceres",
    "addressRegion": "Extremadura",
    "addressCountry": "ES"
@@ -77,26 +78,34 @@
  "mainEntity": [
   {
    "@type": "Question",
+   "name": "¿Solo hacéis agentes de WhatsApp?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "El agente atiende solo WhatsApp: preferimos hacer una cosa y hacerla bien. Pero MontAI no hace solo agentes: también desarrollamos herramientas a medida, hacemos consultoría y formamos a tu equipo."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "¿Atiende también llamadas, la web o las redes sociales?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Trabajamos solo con WhatsApp, que es el canal donde ya te escriben tus clientes. Preferimos hacer una cosa y hacerla bien."
+    "text": "No. Trabajamos solo con WhatsApp, que es el canal donde ya te escriben tus clientes."
    }
   },
   {
    "@type": "Question",
-   "name": "¿El cliente sabrá que habla con una IA?",
+   "name": "¿El agente se hace pasar por una persona?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No lo escondemos, pero tampoco lo disfrazamos de persona. El agente se presenta como asistente y resuelve en segundos. Cuando la conversación necesita a alguien de tu equipo, te la pasa con el contexto ya resumido."
+    "text": "No. Se presenta como asistente y resuelve en segundos. Cuando la conversación necesita a alguien de tu equipo, te la pasa con el contexto ya resumido."
    }
   },
   {
    "@type": "Question",
-   "name": "¿Qué pasa si no sabe responder algo?",
+   "name": "¿Tengo que instalar o configurar algo?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No se lo inventa. Le dice al cliente que lo consulta con el equipo y te pasa la conversación con un resumen, para que contestes tú."
+    "text": "No. Nosotros lo montamos, lo conectamos a tu WhatsApp y a tu agenda, y te lo entregamos funcionando. Tú solo revisas las conversaciones si te apetece."
    }
   },
   {
@@ -112,7 +121,23 @@
    "name": "¿Cuánto tarda en estar funcionando?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Un agente de WhatsApp suele estar en marcha en 7–14 días laborables, con pruebas contigo antes de que hable con ningún cliente."
+    "text": "Un agente suele estar en marcha en 7–14 días laborables, con pruebas contigo incluidas. El diagnóstico previo son 30 minutos y puede ser esta misma semana."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Se conecta con mi agenda y mi CRM?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Se conecta con Google Calendar, tu CRM, hojas de cálculo, correo y la mayoría de aplicaciones con API. Si usas algo poco común, lo miramos en el diagnóstico."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Puedo probarlo antes de contratar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Escríbele a nuestro propio agente por WhatsApp al +34 676 08 57 50: es el mismo tipo de sistema que instalaríamos en tu negocio."
    }
   }
  ]
@@ -158,10 +183,10 @@
       <nav class="crumb" aria-label="Ruta"><a href="/">Inicio</a> / <a href="/#servicios">Servicios</a> / <span>Agentes de IA para WhatsApp</span></nav>
       <p class="badge"><span class="dot"></span> Servicio 01 · WhatsApp</p>
       <h1>Agentes de IA que atienden a tus clientes <span class="grad">a cualquier hora</span></h1>
-      <p class="sub">Un agente que conoce tus servicios, tus precios y tu agenda atiende tu <strong>WhatsApp</strong>: resuelve dudas, da y cambia citas y hace seguimiento de cada cliente. Cuando hace falta una persona, te pasa la conversación ya resumida.</p>
+      <p class="sub">En MontAI instalamos agentes de IA para negocios pequeños que atienden tu <strong>WhatsApp</strong> con la información real de tu negocio: tus servicios, tus horarios, tu agenda y tu forma de hablar. Resuelven lo repetitivo en segundos, dan citas y hacen seguimiento. Y cuando la conversación necesita a una persona, te la pasan ya resumida, con todo el contexto.</p>
       <div class="cta-row">
-        <a class="btn btn-wa btn-full" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20me%20interesa%20un%20agente%20de%20IA%20para%20mi%20WhatsApp" target="_blank" rel="noopener">
-          <svg aria-hidden="true"><use href="#wa-icon"/></svg> Quiero un agente para mi WhatsApp</a>
+        <a class="btn btn-wa btn-full" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito%20para%20un%20agente%20de%20IA%20en%20WhatsApp" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#wa-icon"/></svg> Pide tu diagnóstico gratuito</a>
         <a class="btn btn-gh btn-full" href="/#probar">Prueba nuestro agente →</a>
       </div>
       <p class="micro">Diagnóstico gratuito de 30 minutos · <b>sin compromiso</b></p>
@@ -178,15 +203,30 @@
   </div>
 </header>
 
+<section>
+  <div class="wrap narrow">
+    <p class="eyebrow">El punto de partida</p>
+    <h2>El problema: <span class="grad">mensajes que llegan cuando no puedes contestar</span></h2>
+    <div class="texto">
+      <p>Tu cliente no escribe solo en horario de oficina. Escribe a las 23:47 para pedir cita, el domingo para preguntar un precio o justo cuando estás con otro cliente y no puedes coger el móvil. Si nadie contesta, muchas veces no espera: busca a otro.</p>
+      <p>En un negocio pequeño, atender mensajes compite con atender clientes. Cada interrupción te saca de lo que estás haciendo, y cada mensaje sin responder es una cita, un presupuesto o una venta que puede irse a la competencia.</p>
+      <p>El problema no es falta de ganas: es que el día no da para todo. Un agente de IA se queda con esa primera capa de atención —las preguntas de siempre, las citas, los recordatorios— para que tú y tu equipo os dediquéis a lo que de verdad necesita criterio.</p>
+    </div>
+  </div>
+</section>
+
 <section class="alt">
   <div class="wrap">
     <p class="eyebrow">Qué incluye</p>
-    <h2>Lo que hace <span class="grad">por ti, cada día</span></h2>
+    <h2>Qué hace un agente de IA <span class="grad">de MontAI</span></h2>
+    <p class="lead">No es un robot de respuestas enlatadas ni un menú de «pulsa 1, pulsa 2». Es un asistente entrenado con tu negocio, que conversa en lenguaje natural y actúa: consulta tu agenda, reserva, confirma y registra.</p>
     <div class="g2">
-      <div class="card rv"><span class="n">01</span><h3>Responde las dudas de siempre</h3><p>Horarios, servicios, precios que tú nos indiques, dónde estás y cómo llegar. Con tu información real y tu forma de hablar, no con respuestas genéricas.</p></div>
-      <div class="card rv"><span class="n">02</span><h3>Da, cambia y anula citas</h3><p>Consulta los huecos reales de tu Google Calendar, deja la reserva hecha y envía el recordatorio. Sin que nadie tenga que coger el teléfono.</p></div>
-      <div class="card rv"><span class="n">03</span><h3>Hace seguimiento</h3><p>Vuelve a escribir a quien preguntó y no reservó, o a quien tiene una revisión pendiente, cuando y como tú decidas.</p></div>
-      <div class="card rv"><span class="n">04</span><h3>Te pasa lo que necesita una persona</h3><p>Una queja, una urgencia o un caso fuera de lo habitual llegan a tu equipo con un resumen de la conversación. El agente no improvisa.</p></div>
+      <div class="card rv"><span class="n">01</span><h3>Atiende tu WhatsApp a cualquier hora</h3><p>También de noche, en festivos y mientras estás con otro cliente, en el canal donde ya te escriben tus clientes.</p></div>
+      <div class="card rv"><span class="n">02</span><h3>Responde con tu información real</h3><p>Servicios, los precios que tú decidas mostrar, horarios, ubicación y normas de tu negocio. Con tu forma de hablar, no con respuestas genéricas.</p></div>
+      <div class="card rv"><span class="n">03</span><h3>Da, cambia y cancela citas</h3><p>Sobre tu agenda real: Google Calendar u otra herramienta que ya uses. La reserva queda hecha sin que nadie coja el teléfono.</p></div>
+      <div class="card rv"><span class="n">04</span><h3>Confirma y recuerda</h3><p>Envía confirmaciones y recordatorios para reducir ausencias y huecos vacíos en la agenda.</p></div>
+      <div class="card rv"><span class="n">05</span><h3>Hace seguimiento</h3><p>De presupuestos y de clientes que quedaron a medias, cuando y como tú decidas, sin que tengas que acordarte tú.</p></div>
+      <div class="card rv"><span class="n">06</span><h3>Te pasa lo que necesita una persona</h3><p>Una queja, una urgencia o un caso fuera de lo habitual llegan a tu equipo con un resumen de qué pide el cliente y qué se ha hablado.</p></div>
     </div>
   </div>
 </section>
@@ -194,10 +234,32 @@
 <section class="cream" id="ejemplo">
   <div class="wrap narrow">
     <p class="eyebrow">Un caso concreto</p>
-    <h2>Un mensaje <span class="grad">a las 23:47</span></h2>
+    <h2>Un ejemplo, <span class="grad">tal y como pasa</span></h2>
     <div class="story-text">
-      <p>Una clienta escribe a las 23:47 pidiendo cita. El agente le ofrece los huecos reales del jueves y el viernes, deja la reserva hecha en tu calendario y le envía el recordatorio el mismo día.</p>
-      <p>Por la mañana no tienes un mensaje pendiente: tienes una cita. Si la clienta hubiera pedido algo fuera de lo habitual, te habría llegado la conversación con un resumen para que contestaras tú.</p>
+      <p>Una clienta escribe a las 23:47 pidiendo cita para esta semana. El agente le ofrece los huecos reales del jueves y el viernes, deja la reserva hecha en tu agenda y le envía el recordatorio el mismo día. Tú te enteras por la mañana, con la cita ya en el calendario.</p>
+      <p>Si esa misma clienta pide algo fuera de lo habitual —un caso delicado, una queja, algo que no está en tu información—, el agente no se lo inventa: te pasa la conversación resumida para que respondas tú. Esa es la diferencia entre automatizar y perder el control.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <p class="eyebrow">Integraciones</p>
+    <h2>Conectado <span class="grad">a lo que ya usas</span></h2>
+    <div class="texto">
+      <p>El agente no vive aislado. Se conecta con tu WhatsApp, tu Google Calendar, tu CRM, tus hojas de cálculo y tu correo, para que los datos no haya que copiarlos a mano entre pantallas. Si un cliente reserva, la cita aparece donde ya miras tu agenda; si deja sus datos, quedan registrados donde ya guardas tus clientes.</p>
+      <p>Trabajamos con las herramientas que ya tienes, y si usas algo poco común, lo miramos en el diagnóstico antes de prometerte nada. Si además quieres que otros procesos se hagan solos, eso es <a href="/servicios/desarrollo-a-medida.html">desarrollo a medida y automatización</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap narrow">
+    <p class="eyebrow">Confianza</p>
+    <h2>Transparente <span class="grad">con tus clientes</span></h2>
+    <div class="texto">
+      <p>El agente se presenta como asistente, no se disfraza de persona. Resuelve en segundos lo que puede resolver y deriva lo demás. Un cliente que descubre un engaño pierde la confianza; uno al que le resuelven en diez segundos, la gana.</p>
+      <p>Los datos de tus clientes se tratan conforme al RGPD, con finalidad clara y borrado a petición. No compartimos ni vendemos datos a terceros.</p>
     </div>
   </div>
 </section>
@@ -205,25 +267,38 @@
 <section id="como">
   <div class="wrap">
     <p class="eyebrow">Cómo trabajamos</p>
-    <h2>Sin sorpresas, <span class="grad">de principio a fin</span></h2>
+    <h2>Cómo lo ponemos <span class="grad">en marcha</span></h2>
+    <p class="lead">Si todavía no sabes si lo que necesitas es un agente, empieza por la <a href="/servicios/consultoria-ia.html">consultoría de IA</a>: te decimos qué automatizar primero.</p>
     <div class="steps">
       <div class="step rv"><h3>Diagnóstico gratuito</h3>
         <p>Treinta minutos para mirar cómo trabajáis hoy: dónde se va el tiempo y qué te compensa quitarte de encima. Si no creemos que te compense, te lo decimos.</p>
         <span class="when">30 min · Sin compromiso</span></div>
       <div class="step rv"><h3>Lo configuramos con tus datos</h3>
-        <p>Servicios, precios, horarios y tono. Lo conectamos a tu WhatsApp y a tu calendario, y lo pruebas tú antes que nadie.</p>
+        <p>Servicios, precios, horarios y tono. Lo conectamos a tu WhatsApp y a tu agenda, y lo pruebas tú antes que nadie, con casos reales.</p>
         <span class="when">7–14 días laborables</span></div>
       <div class="step rv"><h3>En marcha y afinado</h3>
-        <p>Empieza a atender de verdad. Revisamos conversaciones reales y lo ajustamos, con soporte y revisiones mensuales.</p>
+        <p>Empieza a atender de verdad. Lo seguimos afinando con las conversaciones reales, con soporte y revisiones mensuales.</p>
         <span class="when">Después del arranque</span></div>
     </div>
   </div>
 </section>
 
 <section class="alt">
+  <div class="wrap narrow">
+    <p class="eyebrow">Precio</p>
+    <h2>¿Cuánto cuesta <span class="grad">un agente de IA?</span></h2>
+    <div class="texto">
+      <p>Depende de tu negocio: de las integraciones y de lo que tenga que hacer el agente. Quien te dé un precio cerrado sin conocerte se lo está inventando. Lo que sí te garantizamos es el cómo: presupuesto cerrado antes de empezar, sin cuotas sorpresa ni letra pequeña, y diagnóstico gratuito y sin compromiso.</p>
+      <p>La referencia útil no es el precio, sino lo que te cuesta hoy el problema: mensajes sin responder, citas que no se dan y horas de tu equipo en lo repetitivo.</p>
+    </div>
+  </div>
+</section>
+
+<section>
   <div class="wrap">
     <p class="eyebrow">¿Es para ti?</p>
     <h2>Te encaja si… <span class="grad">y si no, te lo decimos</span></h2>
+
     <div class="g2">
       <div class="card fit yes rv"><h3>Encaja si</h3>
         <ul>
@@ -242,21 +317,24 @@
   </div>
 </section>
 
-<section>
+<section class="alt" id="preguntas">
   <div class="wrap narrow">
-    <p class="eyebrow">Preguntas frecuentes</p>
-    <h2>Lo que nos <span class="grad">preguntáis</span></h2>
+    <p class="eyebrow">Dudas habituales</p>
+    <h2>Preguntas <span class="grad">frecuentes</span></h2>
     <div class="faq-list">
-<details><summary>¿Atiende también llamadas, la web o las redes sociales?</summary><div class="body">No. Trabajamos solo con WhatsApp, que es el canal donde ya te escriben tus clientes. Preferimos hacer una cosa y hacerla bien.</div></details>
-<details><summary>¿El cliente sabrá que habla con una IA?</summary><div class="body">No lo escondemos, pero tampoco lo disfrazamos de persona. El agente se presenta como asistente y resuelve en segundos. Cuando la conversación necesita a alguien de tu equipo, te la pasa con el contexto ya resumido.</div></details>
-<details><summary>¿Qué pasa si no sabe responder algo?</summary><div class="body">No se lo inventa. Le dice al cliente que lo consulta con el equipo y te pasa la conversación con un resumen, para que contestes tú.</div></details>
+<details><summary>¿Solo hacéis agentes de WhatsApp?</summary><div class="body">El agente atiende solo WhatsApp: preferimos hacer una cosa y hacerla bien. Pero MontAI no hace solo agentes: también desarrollamos herramientas a medida, hacemos consultoría y formamos a tu equipo.</div></details>
+<details><summary>¿Atiende también llamadas, la web o las redes sociales?</summary><div class="body">No. Trabajamos solo con WhatsApp, que es el canal donde ya te escriben tus clientes.</div></details>
+<details><summary>¿El agente se hace pasar por una persona?</summary><div class="body">No. Se presenta como asistente y resuelve en segundos. Cuando la conversación necesita a alguien de tu equipo, te la pasa con el contexto ya resumido.</div></details>
+<details><summary>¿Tengo que instalar o configurar algo?</summary><div class="body">No. Nosotros lo montamos, lo conectamos a tu WhatsApp y a tu agenda, y te lo entregamos funcionando. Tú solo revisas las conversaciones si te apetece.</div></details>
 <details><summary>¿Puedo usar mi número de WhatsApp actual?</summary><div class="body">Lo vemos en el diagnóstico: depende de cómo uses hoy WhatsApp en tu negocio. Te explicamos las opciones antes de empezar, sin sorpresas.</div></details>
-<details><summary>¿Cuánto tarda en estar funcionando?</summary><div class="body">Un agente de WhatsApp suele estar en marcha en 7–14 días laborables, con pruebas contigo antes de que hable con ningún cliente.</div></details>
+<details><summary>¿Cuánto tarda en estar funcionando?</summary><div class="body">Un agente suele estar en marcha en 7–14 días laborables, con pruebas contigo incluidas. El diagnóstico previo son 30 minutos y puede ser esta misma semana.</div></details>
+<details><summary>¿Se conecta con mi agenda y mi CRM?</summary><div class="body">Sí. Se conecta con Google Calendar, tu CRM, hojas de cálculo, correo y la mayoría de aplicaciones con API. Si usas algo poco común, lo miramos en el diagnóstico.</div></details>
+<details><summary>¿Puedo probarlo antes de contratar?</summary><div class="body">Sí. Escríbele a nuestro propio agente por WhatsApp al +34 676 08 57 50: es el mismo tipo de sistema que instalaríamos en tu negocio.</div></details>
     </div>
   </div>
 </section>
 
-<section class="alt explore">
+<section class="explore">
   <div class="wrap explore-grid">
     <div class="explore-col"><p class="eyebrow">Otros servicios</p>
     <ul class="links">
@@ -286,11 +364,11 @@
 <section class="final">
   <div class="wrap">
     <p class="badge"><span class="dot"></span> Sin formularios · sin compromiso</p>
-    <h2>Deja de contestar lo mismo cada día</h2>
-    <p class="lead">Cuéntanos cómo te escriben hoy tus clientes y te decimos qué podría resolver un agente. El diagnóstico es gratis.</p>
-    <a class="btn btn-wa btn-full" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20me%20interesa%20un%20agente%20de%20IA%20para%20mi%20WhatsApp" target="_blank" rel="noopener">
-      <svg aria-hidden="true"><use href="#wa-icon"/></svg> Escríbenos por WhatsApp</a>
-    <p class="micro" style="margin-top:14px">O por correo: <a href="mailto:montai@montai.es" style="color:var(--amber)">montai@montai.es</a></p>
+    <h2>Cuéntanos qué mensajes se te quedan sin responder</h2>
+    <p class="lead">Pide tu diagnóstico gratuito de 30 minutos. Miramos tu caso y te decimos, sin compromiso, si un agente te compensa y por dónde empezar.</p>
+    <a class="btn btn-wa btn-full" href="https://wa.me/34676085750?text=Hola%20MontAI%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito%20para%20un%20agente%20de%20IA%20en%20WhatsApp" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#wa-icon"/></svg> Pedir mi diagnóstico gratuito</a>
+    <p class="micro" style="margin-top:14px">Por WhatsApp al +34 676 08 57 50 o por correo: <a href="mailto:montai@montai.es" style="color:var(--amber)">montai@montai.es</a></p>
   </div>
 </section>
 </main>

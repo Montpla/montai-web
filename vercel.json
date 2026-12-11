@@ -1317,6 +1317,41 @@
       "permanent": true
     },
     {
+      "source": "/servicios/agentes-ia",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/agentes-ia/",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/agentes-ia.html",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/agentes",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/agentes/",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/agentes.html",
+      "destination": "/servicios/agentes-de-ia.html",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/:slug([a-z0-9-]+)/",
+      "destination": "/servicios/:slug.html",
+      "permanent": true
+    },
+    {
       "source": "/servicios/:slug([a-z0-9-]+)",
       "destination": "/servicios/:slug.html",
       "permanent": true

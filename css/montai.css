@@ -236,3 +236,11 @@ a.card .more{margin-top:auto;padding-top:16px}
 .links a:hover{color:var(--amber);padding-left:6px}
 .links b{font-weight:600}
 .links span{display:block;color:var(--muted);font-weight:400;font-size:.94rem;margin-top:2px}
+/* Secciones de texto corrido (páginas de servicio y de Cáceres) */
+.texto{margin-top:26px;display:grid;gap:18px;max-width:44em}
+.texto p{color:var(--muted);font-size:clamp(1.02rem,1.5vw,1.14rem);line-height:1.75}
+.texto a,.lead a{color:var(--amber);text-decoration:underline;text-underline-offset:3px}
+.texto strong{color:var(--ink)}
+.story-text a{color:#8f4700;text-decoration:underline;text-underline-offset:3px}
+.card .when{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#cdbb9c;margin-top:10px}
+.g2+.g2,.lead+.lead{margin-top:16px}
